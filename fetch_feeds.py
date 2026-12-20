@@ -217,6 +217,72 @@ def fetch_arxiv(n, start=0):
     return parse_arxiv(body) if body else []
 
 
+ARXIV_HTML_DELAY = 15  # arxiv.org/robots.txt 對一般爬蟲要求的 Crawl-delay
+
+
+def arxiv_figure(aid):
+    """讀 arXiv 的 HTML 版論文（/html 在 robots.txt 允許之列），回傳第一張 figure 圖片的網址。
+    沒有 HTML 版或沒有圖時回傳空字串。"""
+    url = f"https://arxiv.org/html/{aid}"
+    body = get(url, delay=ARXIV_HTML_DELAY, tries=2)
+    if not body:
+        return ""
+    m = re.search(r'<base\s+href="([^"]+)"', body)
+    base = urllib.parse.urljoin(url + "/", html.unescape(m.group(1))) if m else url.rstrip("/") + "/"
+    for fm in re.finditer(r'<figure\b[^>]*class="[^"]*\bltx_figure\b[^"]*"[^>]*>(.*?)</figure>', body, re.S):
+        for im in re.finditer(r"<img\b[^>]*>", fm.group(1)):
+            tag = im.group(0)
+            src = re.search(r'\bsrc="([^"]+)"', tag)
+            if not src or src.group(1).startswith("data:"):
+                continue
+            w = re.search(r'\bwidth="(\d+)', tag)
+            if w and int(w.group(1)) < 80:  # 跳過小圖示
+                continue
+            u = urllib.parse.urljoin(base, html.unescape(src.group(1)))
+            return u if u.startswith("https://") else ""
+    return ""
+
+
+def fill_figures(out, ids, lock=None, on_write=None, batch=5):
+    """逐篇找縮圖並寫回 data.json。找圖不占用 lock，只有寫檔時才取得，
+    所以本機網頁在找圖期間仍可「載入更多」。"""
+    found = {}
+
+    def flush():
+        if not found:
+            return
+        if lock:
+            lock.acquire()
+        try:
+            data = json.loads((out / "data.json").read_text(encoding="utf-8"))
+            for x in data.get("arxiv", {}).get("items", []):
+                if x["id"] in found:
+                    x["figure"] = found[x["id"]]
+            write_outputs(data, out, quiet=True)
+        finally:
+            if lock:
+                lock.release()
+        found.clear()
+        if on_write:
+            on_write()
+
+    if ids:
+        log(f"arXiv 縮圖：逐篇讀 HTML 版，共 {len(ids)} 篇，每篇間隔 {ARXIV_HTML_DELAY} 秒")
+    for i, aid in enumerate(ids, 1):
+        if "arxiv.org" in BLOCKED:
+            log("  arxiv.org 拒絕存取，停止找縮圖")
+            break
+        found[aid] = arxiv_figure(aid)
+        if i % batch == 0:
+            flush()
+    flush()
+
+
+def figure_todo(items, limit):
+    """還沒找過縮圖的論文（新到舊），最多 limit 篇。figure 為空字串代表找過但沒有。"""
+    return [x["id"] for x in items if "figure" not in x][:max(limit, 0)]
+
+
 # ---------------- 誠品 ----------------
 ESLITE = "https://www.eslite.com"
 ESLITE_CATS = {"3": "中文書", "42401": "外文書", "42507": "日文書", "42187": "電子書", "42637": "童書"}
@@ -496,7 +562,7 @@ def fetch_jellycat(store, max_pages, delay):
 
 
 # ---------------- 輸出 ----------------
-def write_outputs(data, outdir):
+def write_outputs(data, outdir, quiet=False):
     outdir.mkdir(parents=True, exist_ok=True)
     js = json.dumps(data, ensure_ascii=False, indent=1)
     (outdir / "data.json").write_text(js, encoding="utf-8")
@@ -505,7 +571,8 @@ def write_outputs(data, outdir):
     page = re.sub(r'(<script id="data" type="application/json">)[\s\S]*?(</script>)',
                   lambda m: m.group(1) + safe + m.group(2), tpl, count=1)
     (outdir / "dashboard.html").write_text(page, encoding="utf-8")
-    log(f"完成：{outdir/'data.json'}、{outdir/'dashboard.html'}")
+    if not quiet:
+        log(f"完成：{outdir/'data.json'}、{outdir/'dashboard.html'}")
 
 
 def run_fetch(a, progress=None):
@@ -536,7 +603,19 @@ def _run_fetch(a, progress):
 
     hosts = {"arxiv": "export.arxiv.org", "eslite": "www.eslite.com", "jellycat": "", "eslite_jc": "www.eslite.com"}
 
+    def safe(key, fn):
+        """單一來源出錯時記錄原因、保留上次資料，不讓整次更新中斷。"""
+        try:
+            return fn()
+        except Exception as e:
+            import traceback
+            log(f"  {key} 出錯：{e!r}")
+            traceback.print_exc()
+            return None
+
     def put(key, block):
+        if block is None:
+            block = {"fetched": now, "source": "", "items": []}
         blocked = (hosts[key] in BLOCKED) if hosts[key] else any("jellycat" in h for h in BLOCKED)
         if block["items"] or not old.get(key, {}).get("items"):
             data[key] = block
@@ -549,19 +628,30 @@ def _run_fetch(a, progress):
         if progress:
             progress(key)
 
-    if "arxiv" in want:
-        put("arxiv", {"fetched": now, "source": "arXiv API（export.arxiv.org）", "items": fetch_arxiv(a.arxiv_max),
-                      "cat_names": CS_NAMES})
-    if "eslite" in want:
+    def do_arxiv():
+        papers = fetch_arxiv(a.arxiv_max)
+        figs = {x["id"]: x["figure"] for x in old.get("arxiv", {}).get("items", []) if "figure" in x}
+        for x in papers:
+            if x["id"] in figs:
+                x["figure"] = figs[x["id"]]
+        return {"fetched": now, "source": "arXiv API（export.arxiv.org）", "items": papers, "cat_names": CS_NAMES}
+
+    def do_eslite():
         cats = [c.strip() for c in a.eslite_cats.split(",") if c.strip()]
         books, pending = fetch_eslite(cats, a.eslite_limit, a.delay, a.eslite_per_cat)
-        put("eslite", {"fetched": now, "source": "誠品線上分類頁與商品頁", "items": books, "pending": pending,
-                       "categories": [n for _, n in BOOK_CATS]})
-    if "jellycat" in want:
+        return {"fetched": now, "source": "誠品線上分類頁與商品頁", "items": books, "pending": pending,
+                "categories": [n for _, n in BOOK_CATS]}
+
+    def do_jellycat():
         items, base = fetch_jellycat(a.jellycat_store, a.jellycat_pages, max(a.delay, 10))
-        put("jellycat", {"fetched": now, "source": base, "items": items})
-    if "eslite_jc" in want:
-        put("eslite_jc", {"fetched": now, "source": "誠品線上搜尋服務與商品頁門市庫存", "items": fetch_eslite_jc(a.eslite_jc_pages, a.delay)})
+        return {"fetched": now, "source": base, "items": items}
+
+    def do_eslite_jc():
+        return {"fetched": now, "source": "誠品線上搜尋服務與商品頁門市庫存", "items": fetch_eslite_jc(a.eslite_jc_pages, a.delay)}
+
+    for key, fn in (("arxiv", do_arxiv), ("eslite", do_eslite), ("jellycat", do_jellycat), ("eslite_jc", do_eslite_jc)):
+        if key in want:
+            put(key, safe(key, fn))
     write_outputs(data, out)
     return failed
 
@@ -591,6 +681,28 @@ def serve(a):
         st["done"].append(key)
         st["rev"] += 1
 
+    figq = {"busy": False}
+
+    def figs_later():
+        """背景替還沒有縮圖的 arXiv 論文找圖；找到一批就更新 data.json，頁面會自動換上。"""
+        if figq["busy"] or a.arxiv_figs <= 0:
+            return
+        figq["busy"] = True
+
+        def run():
+            try:
+                while True:
+                    data = json.loads((out / "data.json").read_text(encoding="utf-8"))
+                    todo = figure_todo(data.get("arxiv", {}).get("items", []), 10 ** 6)
+                    if not todo or "arxiv.org" in BLOCKED:
+                        break
+                    fill_figures(out, todo[:5], lock=lock, on_write=lambda: st.__setitem__("rev", st["rev"] + 1))
+            except Exception as e:
+                log(f"找縮圖失敗：{e}")
+            finally:
+                figq["busy"] = False
+        threading.Thread(target=run, daemon=True).start()
+
     def job(min_age=0):
         """開始一次完整更新。min_age 秒內剛更新過就不再更新（避免重複開頁時一直重抓）。"""
         if min_age and time.time() - last_ts[0] < min_age:
@@ -611,6 +723,7 @@ def serve(a):
             finally:
                 st["running"] = False
                 lock.release()
+            figs_later()
         threading.Thread(target=work, daemon=True).start()
         return "started"
 
@@ -697,6 +810,8 @@ def serve(a):
             items.extend(new)
             data[src] = blk
             write_outputs(data, out)
+            if src == "arxiv":
+                threading.Timer(1, figs_later).start()
             return {"items": new, "more": blk["more"], "pending": blk.get("pending")}
         except Exception as e:
             log(f"載入更多失敗：{e}")
@@ -708,6 +823,8 @@ def serve(a):
     threading.Thread(target=scheduler, daemon=True).start()
     if not (out / "data.json").exists():
         job()
+    else:
+        figs_later()
     srv = ThreadingHTTPServer(("127.0.0.1", a.port), H)
     log(f"本機網頁：http://127.0.0.1:{a.port}　每天台灣時間 {a.daily_at} 自動更新（Ctrl+C 結束）")
     if getattr(a, "open", False):
@@ -727,6 +844,8 @@ def main():
     ap.add_argument("--eslite-per-cat", type=int, default=6,
                     help="中文書每個主類別取最新幾本（0 = 改用 --eslite-cats 的舊做法）")
     ap.add_argument("--arxiv-max", type=int, default=100)
+    ap.add_argument("--arxiv-figs", type=int, default=100,
+                    help="每次最多替幾篇還沒有縮圖的論文找圖（每篇間隔 15 秒；0 = 不找）")
     ap.add_argument("--eslite-cats", default="3,42401,42187,42637",
                     help="誠品分類代號，逗號分隔；1 層分類填代號（3=中文書），其他層填 2/137 這種形式")
     ap.add_argument("--eslite-limit", type=int, default=40, help="最多抓幾本書的明細")
@@ -753,6 +872,13 @@ def main():
         serve(a)
     else:
         run_fetch(a)
+        if not a.only or "arxiv" in a.only:
+            out = Path(a.out)
+            data = json.loads((out / "data.json").read_text(encoding="utf-8"))
+            try:
+                fill_figures(out, figure_todo(data.get("arxiv", {}).get("items", []), a.arxiv_figs))
+            except Exception as e:
+                log(f"找縮圖出錯：{e!r}")
 
 
 if __name__ == "__main__":
