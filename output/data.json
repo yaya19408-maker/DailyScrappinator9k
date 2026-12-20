@@ -1,6 +1,6 @@
 {
  "arxiv": {
-  "fetched": "2026-12-20 23:27",
+  "fetched": "2026-12-21 03:42",
   "source": "arXiv API（export.arxiv.org）",
   "items": [
    {
@@ -8895,7 +8895,7 @@
   }
  },
  "eslite": {
-  "fetched": "2026-12-20 23:27",
+  "fetched": "2026-12-21 03:42",
   "source": "誠品線上分類頁與商品頁",
   "items": [],
   "pending": [],
@@ -8923,7 +8923,7 @@
   ]
  },
  "jellycat": {
-  "fetched": "2026-12-20 23:27",
+  "fetched": "2026-12-21 03:42",
   "source": "https://eu.jellycat.com",
   "items": [
    {
@@ -9494,17 +9494,17 @@
     "status": "in"
    },
    {
-    "name": "Ghost Bob",
-    "url": "https://eu.jellycat.com/ghost-bob/",
-    "price": "€30.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4502/124191/GH3B__30818.1785165968.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Luxe Bunny Phillipa",
     "url": "https://eu.jellycat.com/luxe-bunny-phillipa/",
     "price": "€48.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4581/125267/BAS3FLUFF__89580.1797547484.png?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Ghost Bob",
+    "url": "https://eu.jellycat.com/ghost-bob/",
+    "price": "€30.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4502/124191/GH3B__30818.1785165968.jpg?c=1",
     "status": "in"
    },
    {
@@ -9585,17 +9585,17 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Mullover Spiced Drink",
-    "url": "https://eu.jellycat.com/amuseables-mullover-spiced-drink/",
-    "price": "€40.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4513/125250/A4VINC__05860.1797517174.png?c=1",
-    "status": "in"
-   },
-   {
     "name": "Bisoux Poodle",
     "url": "https://eu.jellycat.com/bisoux-poodle/",
     "price": "€48.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4585/125323/PDL6DOG__16100.1797547694.png?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Amuseables Mullover Spiced Drink",
+    "url": "https://eu.jellycat.com/amuseables-mullover-spiced-drink/",
+    "price": "€40.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4513/125250/A4VINC__05860.1797517174.png?c=1",
     "status": "in"
    },
    {
@@ -9662,17 +9662,17 @@
     "status": "in"
    },
    {
-    "name": "Bashful Rufferty Black & Cream Puppy Soother",
-    "url": "https://eu.jellycat.com/bashful-black-cream-puppy-soother/",
-    "price": "€35.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3851/116816/STH4BCP__01107.1727978376.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Vallay Sheep",
     "url": "https://eu.jellycat.com/vallay-sheep/",
     "price": "€54.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4590/125313/VAL2SH__69039.1797547687.png?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Bashful Rufferty Black & Cream Puppy Soother",
+    "url": "https://eu.jellycat.com/bashful-black-cream-puppy-soother/",
+    "price": "€35.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3851/116816/STH4BCP__01107.1727978376.jpg?c=1",
     "status": "in"
    },
    {
@@ -9725,6 +9725,13 @@
     "status": "in"
    },
    {
+    "name": "Schmoo Poodle",
+    "url": "https://eu.jellycat.com/schmoo-poodle/",
+    "price": "€66.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4587/125318/PDL3DOG__84764.1797547690.png?c=1",
+    "status": "in"
+   },
+   {
     "name": "Amuseables Jellysaucer",
     "url": "https://eu.jellycat.com/amuseables-jellysaucer/",
     "price": "€75.00",
@@ -9743,13 +9750,6 @@
     "url": "https://eu.jellycat.com/amuseables-croque-madame/",
     "price": "€42.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4576/125303/A4CRMD__68669.1797547664.png?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Schmoo Poodle",
-    "url": "https://eu.jellycat.com/schmoo-poodle/",
-    "price": "€66.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4587/125318/PDL3DOG__84764.1797547690.png?c=1",
     "status": "in"
    },
    {
@@ -9839,7 +9839,7 @@
   ]
  },
  "eslite_jc": {
-  "fetched": "2026-12-20 23:27",
+  "fetched": "2026-12-21 03:42",
   "source": "誠品線上搜尋服務與商品頁門市庫存",
   "items": [
    {
