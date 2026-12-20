@@ -2,8 +2,8 @@ name: 更新資料
 
 on:
   schedule:
-    - cron: "0 16 * * *"
-  workflow_dispatch:
+    - cron: "0 16 * * *"   # 每天 UTC 16:00 = 台灣時間 00:00（GitHub 排程可能延後幾分鐘以上）
+  workflow_dispatch:       # 在 Actions 分頁按 Run workflow 可手動更新
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,7 +28,8 @@ jobs:
           pip install playwright
           python -m playwright install --with-deps chromium
       - name: 抓資料
-        run: python fetch_feeds.py --merge --arxiv-max 300 --eslite-per-cat 12
+        # --merge：某來源這次抓不到時沿用上次的資料；--arxiv-figs：替新論文找縮圖（每篇間隔 15 秒）
+        run: python fetch_feeds.py --merge --arxiv-max 300 --arxiv-figs 300 --eslite-per-cat 12
       - name: 保存 data.json 供下次沿用
         run: |
           git config user.name "github-actions[bot]"
