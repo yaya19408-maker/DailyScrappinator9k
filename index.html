@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DailyScrappinator9k</title>
+<meta name="claude:search" content="一頁看三種新上架資訊：書店新進書籍、arXiv 電腦科學最新論文、絨毛玩偶官網現貨。可搜尋、篩選並排序，也能載入自行抓取的 data.json 更新內容。版面為分頁卡片牆與論文清單，類似個人閱讀與選購摘要。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:var(--ld0);--card:var(--ld1);--raise:var(--ld2);
+--ink:var(--ld3);--sec:var(--ld4);--mute:var(--ld5);
+--line:var(--ld6);--line2:var(--ld7);
+--ac:var(--ld8);
+--sans:"Noto Sans TC","PingFang TC","Hiragino Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+--ease:cubic-bezier(.22,1,.36,1)}
+:root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
+:root{--ld0:#fafafa;--ld1:#ffffff;--ld2:#f4f4f5;--ld3:#171717;--ld4:#525252;--ld5:#737373;--ld6:rgba(23,23,23,.08);--ld7:rgba(23,23,23,.14);--ld8:#2f4a7a;--ld9:#e3f3e8;--ld10:#1d6b3c;--ld11:#fbf0cf;--ld12:#7a5300}
+:root[data-mode=dark]{--ld0:#141415;--ld1:#19191b;--ld2:#232325;--ld3:#ededed;--ld4:#a1a1a6;--ld5:#85858b;--ld6:rgba(237,237,237,.08);--ld7:rgba(237,237,237,.14);--ld8:#9db4e0;--ld9:#16301f;--ld10:#7fd6a1;--ld11:#3a2e10;--ld12:#f1c75a}
+@media(prefers-color-scheme:dark){:root:not([data-mode=light]){--ld0:#141415;--ld1:#19191b;--ld2:#232325;--ld3:#ededed;--ld4:#a1a1a6;--ld5:#85858b;--ld6:rgba(237,237,237,.08);--ld7:rgba(237,237,237,.14);--ld8:#9db4e0;--ld9:#16301f;--ld10:#7fd6a1;--ld11:#3a2e10;--ld12:#f1c75a}}
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans);line-break:strict;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+@media(max-width:600px){.wrap{padding:0 16px}header .wrap{height:auto;flex-wrap:wrap;gap:0}h1{flex:1 1 auto;padding:16px 0 4px}.theme{order:2;margin-top:8px}nav{order:3;width:100%;height:44px;margin:0 -12px}}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:32px;height:56px}
+h1{margin:0;font-size:16px;line-height:1;font-weight:700;letter-spacing:0;white-space:nowrap}
+nav{display:flex;gap:4px;height:100%;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;font:inherit;font-size:14px;font-weight:500;border:0;background:none;color:var(--sec);padding:0 12px;height:100%;cursor:pointer;box-shadow:inset 0 -2px 0 transparent;transition:color .15s var(--ease),box-shadow .15s var(--ease)}
+nav button:hover{color:var(--ink)}
+.theme{flex:none;margin-left:auto;position:relative;width:52px;height:28px;padding:0;border:1px solid var(--line2);border-radius:14px;background:var(--raise);color:var(--mute);cursor:pointer;transition:background-color .15s var(--ease)}
+.theme svg{position:absolute;top:6px;width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{left:6px}.theme .moon{right:6px}
+.theme .knob{position:absolute;top:2px;left:2px;width:22px;height:22px;border-radius:50%;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.15);transition:transform .18s var(--ease)}
+.theme[aria-checked=true] .knob{transform:translateX(24px)}
+.seg{display:inline-flex;gap:2px;padding:2px;margin-bottom:16px;background:var(--raise);border-radius:8px}
+.seg button{height:28px;padding:0 12px;border:0;border-radius:6px;background:none;color:var(--sec);font:inherit;font-size:13px;font-weight:500;cursor:pointer;transition:color .15s var(--ease),background-color .15s var(--ease)}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+nav .logo{display:block;height:20px;width:auto;opacity:.5;filter:grayscale(1);transition:opacity .15s var(--ease),filter .15s var(--ease)}
+nav button:hover .logo,nav button[aria-selected=true] .logo{opacity:1;filter:none}
+@media(prefers-color-scheme:dark){:root:not([data-mode=light]) nav .logo{background:#fff;border-radius:6px;padding:2px 6px;height:24px;box-sizing:border-box}}
+:root[data-mode=dark] nav .logo{background:#fff;border-radius:6px;padding:2px 6px;height:24px;box-sizing:border-box}
+nav button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ac)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+nav button:focus-visible{outline-offset:-4px;border-radius:8px}
+main{padding-top:24px;padding-bottom:64px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:24px}
+.bar input,.bar select{font:inherit;font-size:14px;height:36px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink);transition:border-color .15s var(--ease)}
+.bar input:hover,.bar select:hover{border-color:var(--mute)}
+.bar input::placeholder{color:var(--mute)}
+.bar input[type=search]{flex:0 1 280px}
+.count{margin-left:auto;font:12px/16px var(--mono);color:var(--mute);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:32px 24px}
+.book,.plush{display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.cover{aspect-ratio:3/4;border-radius:8px;background:var(--raise);overflow:hidden;display:grid;place-items:center;position:relative;margin-bottom:4px}
+.cover img{width:100%;height:100%;object-fit:contain}
+.ph{position:absolute;inset:0;display:grid;place-items:center;align-content:center;padding:16px;text-align:center;font-weight:700;font-size:16px;line-height:1.4;color:var(--sec);text-wrap:balance}
+.ph small{display:block;font-weight:400;font-size:12px;color:var(--mute);margin-top:8px}
+.book h3,.plush h3{margin:0;font-size:15px;line-height:1.45;font-weight:700;text-wrap:pretty;transition:color .15s var(--ease)}
+.book:hover h3,.plush:hover h3{color:var(--ac)}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;font-size:13px;line-height:20px;color:var(--mute)}
+.meta span{color:var(--sec)}
+.meta .dt{font-family:var(--mono);font-size:12px;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.tag{font-size:12px;line-height:20px;padding:0 6px;border-radius:4px;background:var(--raise);color:var(--sec);white-space:nowrap}
+.tag.ac{color:var(--ac)}
+.price{font-size:15px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--ink)}
+.price s{font-weight:400;font-size:12px;color:var(--mute);margin-left:8px}
+.papers{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.papers li{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px}
+.papers .d{font:12px/20px var(--mono);color:var(--mute);font-variant-numeric:tabular-nums}
+.papers .d b{display:block;font-weight:500;color:var(--ac);font-size:13px}
+.papers h3{margin:0 0 4px;font-size:16px;line-height:1.5;font-weight:700;text-wrap:pretty}
+.papers h3 a{text-decoration:none;transition:color .15s var(--ease)}.papers h3 a:hover{color:var(--ac)}
+.au{font-size:13px;color:var(--sec);margin-bottom:8px}
+.kw{font-size:13px;color:var(--mute);margin-top:8px}
+.kw em{font-style:normal;color:var(--sec)}
+details.abs summary{cursor:pointer;font-size:13px;color:var(--sec);margin-top:8px;width:max-content}
+details.abs summary:hover{color:var(--ink)}
+details.abs p{font-size:14px;line-height:1.7;color:var(--sec);margin:8px 0 0;max-width:72ch}
+@media(max-width:600px){.papers li{grid-template-columns:minmax(0,1fr);gap:4px}.papers .d b{display:inline;margin-right:8px}}
+.plush .cover{aspect-ratio:1;background:#fff}
+.plush>a{display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.plush:hover h3{color:var(--ink)}.plush>a:hover h3{color:var(--ac)}
+.tag.ok{background:var(--ld9);color:var(--ld10)}
+.tag.on{background:var(--ld11);color:var(--ld12)}
+.stk{position:relative;cursor:default;outline:none}
+.stk:focus-visible{box-shadow:0 0 0 2px var(--ac)}
+.stk .pop{display:none;position:absolute;left:0;bottom:calc(100% + 6px);z-index:5;min-width:180px;max-width:260px;max-height:240px;overflow:auto;padding:8px 10px;border:1px solid var(--line2);border-radius:8px;background:var(--card);box-shadow:0 6px 24px rgb(0 0 0/.12);color:var(--ink);font-size:13px;line-height:1.6;white-space:normal}
+.stk .pop b{display:block;font-size:12px;font-weight:500;color:var(--mute);margin-bottom:2px}
+.stk:hover .pop,.stk:focus .pop{display:block}
+.btn{font:inherit;font-size:13px;font-weight:500;height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer;transition:background-color .15s var(--ease),transform .12s var(--ease)}
+.btn:hover{background:var(--raise)}.btn:active{transform:scale(.98)}
+.btn:disabled{color:var(--mute);cursor:default;transform:none}
+.live{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px;font-size:13px;color:var(--mute)}
+.more{padding:32px 0;text-align:center;font-size:13px;color:var(--mute)}
+.empty{padding:48px 0;text-align:center;color:var(--mute);list-style:none}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-tab="eslite">
+<header><div class="wrap">
+<h1>DailyScrappinator9k</h1>
+<nav role="tablist" aria-label="資料來源">
+<button role="tab" id="t-eslite" aria-selected="true" data-tab="eslite" title="誠品新書"><img class="logo" src="img/logo-eslite.png" alt="誠品新書" height="20"></button>
+<button role="tab" id="t-arxiv" aria-selected="false" data-tab="arxiv" title="arXiv CS"><img class="logo" src="img/logo-arxiv.png" alt="arXiv CS" height="20"></button>
+<button role="tab" id="t-jellycat" aria-selected="false" data-tab="jellycat" title="Jellycat 現貨"><img class="logo" src="img/logo-jellycat.png" alt="Jellycat 現貨" height="20"></button>
+</nav>
+<button class="theme" id="theme" type="button" role="switch" aria-checked="false" aria-label="夜間模式" title="日間／夜間模式"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span class="knob"></span></button>
+</div></header>
+<main class="wrap">
+<div class="live" id="live" hidden><span id="live-msg"></span><button class="btn" id="live-btn" type="button">立即更新</button></div>
+<section id="p-eslite" role="tabpanel" aria-labelledby="t-eslite">
+
+<div class="bar">
+<input type="search" id="q-eslite" placeholder="搜尋" aria-label="搜尋書籍">
+<select id="f-format" aria-label="紙本或電子書"><option value="">紙本與電子書</option><option>紙本</option><option>電子書</option></select>
+<select id="f-subj" aria-label="類別"><option value="">所有類別</option></select>
+<select id="f-lang" aria-label="語言"><option value="">所有語言</option></select>
+<select id="s-eslite" aria-label="排序"><option value="published">出版日期新到舊</option><option value="price">價格低到高</option></select>
+<span class="count" id="c-eslite"></span>
+</div>
+<div class="grid" id="g-eslite"></div>
+<div class="more" id="m-eslite"></div>
+</section>
+<section id="p-arxiv" role="tabpanel" aria-labelledby="t-arxiv" hidden>
+
+<div class="bar">
+<input type="search" id="q-arxiv" placeholder="搜尋" aria-label="搜尋論文">
+<select id="f-cat" aria-label="主分類"><option value="">所有分類</option></select>
+<span class="count" id="c-arxiv"></span>
+</div>
+<ul class="papers" id="g-arxiv"></ul>
+<div class="more" id="m-arxiv"></div>
+</section>
+<section id="p-jellycat" role="tabpanel" aria-labelledby="t-jellycat" hidden>
+<div class="seg" role="tablist" aria-label="Jellycat 現貨來源"><button type="button" role="tab" data-jc="official" aria-selected="true">官網現貨</button><button type="button" role="tab" data-jc="eslite" aria-selected="false">誠品現貨</button></div>
+
+<div class="bar">
+<input type="search" id="q-jellycat" placeholder="搜尋" aria-label="搜尋玩偶">
+<select id="s-jellycat" aria-label="排序"><option value="">網站順序</option><option value="asc">價格低到高</option><option value="desc">價格高到低</option></select>
+<span class="count" id="c-jellycat"></span>
+</div>
+<div class="grid" id="g-jellycat"></div>
+<div class="more" id="m-jellycat"></div>
+</section>
+</main>
+<script id="data" type="application/json">{}</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+document.querySelectorAll('nav .logo').forEach(i=>{const f=()=>i.replaceWith(document.createTextNode(i.alt));if(i.complete&&!i.naturalWidth)f();else i.addEventListener('error',f)});
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?esc(u):'';
+let D={};
+try{D=JSON.parse($('#data').textContent||'{}')}catch(e){D={}}
+const joinP=a=>(a&&a.length)?a.join('、'):'';
+const top=s=>String(s||'').split('>')[0].trim();
+const num=p=>{const m=String(p||'').match(/[\d.,]+/);return m?parseFloat(m[0].replace(/,/g,'')):Infinity};
+
+function cover(src,title,sub){
+  const ph=`<div class="ph">${esc(title.slice(0,28))}${sub?`<small>${esc(sub)}</small>`:''}</div>`;
+  const u=/^img\/[\w.-]+$/.test(src||'')?src:safeUrl(src);
+  return `<div class="cover">${ph}${u?`<img src="${u}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}</div>`;
+}
+function hookImgs(root){root.querySelectorAll('img').forEach(i=>{i.addEventListener('error',()=>i.remove());i.addEventListener('load',()=>{const p=i.previousElementSibling;if(p)p.remove()})})}
+
+const STEP={eslite:12,arxiv:15,jellycat:12},shown={...STEP},tot={eslite:0,arxiv:0,jellycat:0},filtered={};
+let LIVE=false,busy=false,moreErr='',JC='official';
+const BOOK_CATS=['文學','心理勵志','商業財經','人文史哲','社會科學','藝術設計','語言學習','考試用書','國高中技職考用','生活風格','飲食','旅遊','醫學保健','自然科普','電腦','動漫畫／圖文','輕小說','親子教養','青少年','簡體書'];
+const page=(t,it)=>{tot[t]=it.length;return it.slice(0,shown[t])};
+function renderEslite(){
+  const S=D.eslite||{items:[]},q=$('#q-eslite').value.trim().toLowerCase(),f=$('#f-format').value,l=$('#f-lang').value,sj=$('#f-subj').value,s=$('#s-eslite').value;
+  let it=S.items.filter(b=>(!f||b.format===f)&&(!l||b.language===l)&&(!sj||top(b.subject)===sj)&&(!q||[b.title,joinP(b.authors),joinP(b.translators),joinP(b.illustrators),b.publisher,b.subject].join(' ').toLowerCase().includes(q)));
+  it=[...it].sort(s==='price'?(a,b)=>(a.price??1e9)-(b.price??1e9):(a,b)=>(b.published||'').localeCompare(a.published||''));
+  $('#c-eslite').textContent=`${it.length} 本`;filtered.eslite=!!(q||f||l);it=page('eslite',it);
+  const g=$('#g-eslite');
+  g.innerHTML=it.length?it.map(b=>`<a class="book" href="${safeUrl(b.url)}" target="_blank" rel="noopener">
+${cover(b.cover_local||b.cover,b.title,joinP(b.authors))}
+<h3>${esc(b.title)}</h3>
+<div class="row"><span class="tag">${esc(b.format||'紙本')}</span>${b.language?`<span class="tag">${esc(b.language)}</span>`:''}${b.binding?`<span class="tag">${esc(b.binding)}</span>`:''}</div>
+<div class="meta">${b.authors?.length?`作者<span>${esc(joinP(b.authors))}</span>`:''}${b.translators?.length?`譯者<span>${esc(joinP(b.translators))}</span>`:''}${b.illustrators?.length?`繪者<span>${esc(joinP(b.illustrators))}</span>`:''}${b.subject?`題材<span>${esc(b.subject)}</span>`:''}${b.publisher?`出版<span>${esc(b.publisher)}</span>`:''}出版日期<span class="dt">${esc(b.published||'未知')}</span></div>
+<div class="price">${b.price!=null?'NT$ '+esc(b.price.toLocaleString()):'價格未取得'}${b.list_price&&b.list_price!==b.price?`<s>NT$ ${esc(b.list_price.toLocaleString())}</s>`:''}</div>
+</a>`).join(''):'<p class="empty">沒有符合的書</p>';
+  hookImgs(g);
+}
+function renderArxiv(){
+  const S=D.arxiv||{items:[]},names=S.cat_names||{},q=$('#q-arxiv').value.trim().toLowerCase(),c=$('#f-cat').value;
+  const it=S.items.filter(p=>(!c||p.primary===c)&&(!q||[p.title,p.authors.join(' '),(p.keywords||[]).join(' '),(p.keywords_auto||[]).join(' '),p.abstract].join(' ').toLowerCase().includes(q)));
+  $('#c-arxiv').textContent=`${it.length} 篇`;filtered.arxiv=!!(q||c);
+  $('#g-arxiv').innerHTML=it.length?page('arxiv',it).map(p=>{
+    const n=p.author_count||p.authors.length,au=n>8?p.authors.slice(0,8).join(', ')+` 等 ${n} 人`:p.authors.join(', ');
+    const kw=p.keywords?.length?`作者關鍵字 <em>${esc(p.keywords.join('、'))}</em>`:`自動擷取 <em>${esc((p.keywords_auto||[]).join('、'))}</em>`;
+    return `<li><div class="d"><b>${esc(p.primary)}</b>${esc(p.published)}</div><div>
+<h3><a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
+<div class="au">${esc(au)}</div>
+<div class="row">${p.categories.map(k=>`<span class="tag${k===p.primary?' ac':''}">${esc(k)}${names[k]?' '+esc(names[k]):''}</span>`).join('')}</div>
+<div class="kw">${kw}</div>
+${p.abstract?`<details class="abs"><summary>摘要</summary><p>${esc(p.abstract)}</p></details>`:''}</div></li>`}).join(''):'<li class="empty">沒有符合的論文</li>';
+}
+function renderJelly(){
+  const S=(JC==='eslite'?D.eslite_jc:D.jellycat)||{items:[]},q=$('#q-jellycat').value.trim().toLowerCase(),s=$('#s-jellycat').value;
+  let it=S.items.filter(p=>!q||p.name.toLowerCase().includes(q));
+  if(s)it=[...it].sort((a,b)=>s==='asc'?num(a.price)-num(b.price):num(b.price)-num(a.price));
+  $('#c-jellycat').textContent=`${it.length} 款`;filtered.jellycat=!!q;it=page('jellycat',it);
+  const g=$('#g-jellycat');
+  const tags=p=>{if(JC!=='eslite')return '';const st=p.stores||[];
+    return (st.length?`<span class="tag ok stk" tabindex="0">門市有現貨 ${st.length}<span class="pop" role="tooltip"><b>有現貨的門市</b>${st.map(esc).join('<br>')}</span></span>`:'')+(p.online?'<span class="tag on">可訂購</span>':'')};
+  g.innerHTML=it.length?it.map(p=>`<div class="plush"><a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${cover(p.image_local||p.image,p.name,'')}<h3>${esc(p.name)}</h3></a>${JC==='eslite'?`<div class="row">${tags(p)}</div>`:''}<div class="price">${typeof p.price==='number'?'NT$ '+esc(p.price.toLocaleString()):esc(p.price||'')}</div></div>`).join(''):'<p class="empty">沒有符合的玩偶</p>';
+  hookImgs(g);
+}
+function notes(){
+  const e=D.eslite,a=D.arxiv;
+  const n={};(e?.items||[]).forEach(b=>{const t=top(b.subject);if(t)n[t]=(n[t]||0)+1});
+  const subs=[...new Set([...(e?.categories||BOOK_CATS),...Object.keys(n)])],cur=$('#f-subj').value;
+  $('#f-subj').innerHTML='<option value="">所有類別</option>'+subs.map(x=>`<option value="${esc(x)}"${x===cur?' selected':''}>${esc(x)}${n[x]?'　'+n[x]:''}</option>`).join('');
+  const langs=[...new Set((e?.items||[]).map(b=>b.language).filter(Boolean))];
+  $('#f-lang').innerHTML='<option value="">所有語言</option>'+langs.map(x=>`<option>${esc(x)}</option>`).join('');
+  const cats=[...new Set((a?.items||[]).map(p=>p.primary).filter(Boolean))].sort();
+  $('#f-cat').innerHTML='<option value="">所有分類</option>'+cats.map(x=>`<option value="${esc(x)}">${esc(x)}${a.cat_names?.[x]?' '+esc(a.cat_names[x]):''}</option>`).join('');
+}
+const R={eslite:()=>renderEslite(),arxiv:()=>renderArxiv(),jellycat:()=>renderJelly()};
+const pend=()=>{const c=$('#f-subj').value;return (D.eslite?.pending||[]).filter(p=>!c||(Array.isArray(p)?p[1]:'')===c)};
+const canMore=t=>LIVE&&t!=='jellycat'&&D[t]&&D[t].more!==false&&(t==='eslite'?!filtered.eslite&&pend().length>0:!filtered[t]);
+function foot(t){
+  const m=$('#m-'+t);if(!m)return;
+  if(busy===t)m.textContent='正在載入更早的資料…';
+  else if(moreErr)m.innerHTML=`${esc(moreErr)} <button class="btn" type="button" id="retry">再試一次</button>`;
+  else if(shown[t]<tot[t]||canMore(t))m.textContent='往下捲載入更多';
+  else m.textContent='';
+  const r=$('#retry');if(r)r.onclick=()=>{moreErr='';more(t)};
+}
+function more(t){
+  if(busy||moreErr)return;
+  if(shown[t]<tot[t]){shown[t]+=STEP[t];R[t]();foot(t);setTimeout(check,50);return}
+  if(!canMore(t))return foot(t);
+  busy=t;foot(t);
+  fetch('/api/more?src='+t+(t==='eslite'&&$('#f-subj').value?'&cat='+encodeURIComponent($('#f-subj').value):''),{method:'POST'}).then(r=>r.json()).then(x=>{
+    busy=false;
+    if(x.busy){moreErr='正在更新全部資料，稍後再試';return foot(t)}
+    if(x.error){moreErr='載入失敗';return foot(t)}
+    const seen=new Set(D[t].items.map(i=>i.id));
+    D[t].items=D[t].items.concat((x.items||[]).filter(i=>!seen.has(i.id)));D[t].more=x.more;
+    if(t==='eslite'&&x.pending)D[t].pending=x.pending;
+    shown[t]+=STEP[t];R[t]();foot(t);setTimeout(check,50);
+  }).catch(()=>{busy=false;moreErr='載入失敗';foot(t)});
+}
+function check(){const t=document.body.dataset.tab,m=$('#m-'+t);if(m&&m.getBoundingClientRect().top<innerHeight+200)more(t)}
+addEventListener('scroll',()=>requestAnimationFrame(check),{passive:true});addEventListener('resize',check);
+function all(){notes();renderEslite();renderArxiv();renderJelly();['eslite','arxiv','jellycat'].forEach(foot)}
+function show(t){
+  document.body.dataset.tab=t;
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===t)));
+  ['eslite','arxiv','jellycat'].forEach(x=>$('#p-'+x).hidden=x!==t);
+  if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);
+  moreErr='';foot(t);setTimeout(check,50);
+  try{localStorage.setItem('feeds-tab',t)}catch(e){}
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+$('nav').addEventListener('keydown',ev=>{if(!['ArrowLeft','ArrowRight'].includes(ev.key))return;const bs=[...document.querySelectorAll('nav button')],i=bs.findIndex(b=>b.dataset.tab===document.body.dataset.tab),n=bs[(i+(ev.key==='ArrowRight'?1:bs.length-1))%bs.length];show(n.dataset.tab);n.focus()});
+const re=t=>()=>{shown[t]=STEP[t];moreErr='';R[t]();foot(t);setTimeout(check,50)};
+['#q-eslite','#f-subj','#f-format','#f-lang','#s-eslite'].forEach(s=>$(s).addEventListener('input',re('eslite')));
+['#q-arxiv','#f-cat'].forEach(s=>$(s).addEventListener('input',re('arxiv')));
+['#q-jellycat','#s-jellycat'].forEach(s=>$(s).addEventListener('input',re('jellycat')));
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{JC=b.dataset.jc;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-selected',String(x===b)));re('jellycat')();try{localStorage.setItem('feeds-jc',JC)}catch(e){}}));
+try{const j=localStorage.getItem('feeds-jc');if(j==='eslite'){JC=j;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.jc===j)))}}catch(e){}
+{const tb=$('#theme'),mq=matchMedia('(prefers-color-scheme: dark)');let pref=null;try{pref=localStorage.getItem('feeds-theme')}catch(e){}
+ const apply=()=>{const dark=pref?pref==='dark':mq.matches;document.documentElement.dataset.mode=dark?'dark':'light';tb.setAttribute('aria-checked',String(dark))};
+ apply();mq.addEventListener?.('change',()=>{if(!pref)apply()});
+ tb.addEventListener('click',()=>{pref=tb.getAttribute('aria-checked')==='true'?'light':'dark';try{localStorage.setItem('feeds-theme',pref)}catch(e){}apply()})}
+all();
+let start=(location.hash||'').slice(1);
+if(!['eslite','arxiv','jellycat'].includes(start)){try{start=localStorage.getItem('feeds-tab')||'eslite'}catch(e){start='eslite'}}
+show(['eslite','arxiv','jellycat'].includes(start)?start:'eslite');
+// 由 fetch_feeds.py --serve 提供時：開頁就更新、顯示進度、可按「立即更新」
+if(location.protocol.startsWith('http')&&/^(127\.0\.0\.1|localhost)$/.test(location.hostname)){
+  const live=$('#live'),msg=$('#live-msg'),btn=$('#live-btn'),NM={arxiv:'arXiv',eslite:'誠品',jellycat:'Jellycat',eslite_jc:'誠品 Jellycat'};let rev=null,tm=0;
+  const pull=()=>fetch('/data.json',{cache:'no-store'}).then(r=>r.json()).then(n=>{D=n;all()}).catch(()=>{});
+  const st=()=>fetch('/api/status',{cache:'no-store'}).then(r=>r.json()).then(x=>{
+    if(!LIVE){LIVE=true;['eslite','arxiv','jellycat'].forEach(foot);check()}
+    live.hidden=false;btn.disabled=x.running;btn.textContent=x.running?'更新中…':'立即更新';
+    const done=(x.done||[]).map(k=>NM[k]||k).join('、');
+    msg.textContent=(x.running?`正在更新最新資料${done?`（已完成：${done}）`:''}，完成的來源會直接換上。`:`上次更新 ${x.last_ok||'尚無'}`)+(!x.running&&x.last_error?`（沒抓到：${x.last_error}）`:'')+`・下次自動更新 ${x.next_run||''}`;
+    if(rev!==null&&x.rev!==rev)pull();rev=x.rev;
+    clearTimeout(tm);tm=setTimeout(st,x.running?3000:60000);
+  }).catch(()=>{clearTimeout(tm);tm=setTimeout(st,10000)});
+  const go=auto=>fetch('/api/refresh'+(auto?'?auto=1':''),{method:'POST'}).then(()=>setTimeout(st,500)).catch(()=>{});
+  btn.addEventListener('click',()=>{btn.disabled=true;go(false)});
+  st();go(true);
+}
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(['eslite','arxiv','jellycat'].includes(h))show(h)});
+}
+</script>
+</body>
+</html>
