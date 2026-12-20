@@ -2,8 +2,8 @@ name: 更新資料
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # 每天 UTC 16:00 = 台灣時間 00:00（GitHub 排程可能延後幾分鐘以上）
-  workflow_dispatch:       # 在 Actions 分頁按 Run workflow 可手動更新
+    - cron: "0 16 * * *"   # 每天 UTC 16:00 = 台灣時間 00:00（GitHub 排程可能延後）
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -15,9 +15,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 第一段：抓資料並上線（約 30 分鐘）
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,9 +29,8 @@ jobs:
           pip install playwright
           python -m playwright install --with-deps chromium
       - name: 抓資料
-        # --merge：某來源這次抓不到時沿用上次的資料；--arxiv-figs：替新論文找縮圖（每篇間隔 15 秒）
-        run: python fetch_feeds.py --merge --arxiv-max 300 --arxiv-figs 300 --eslite-per-cat 12
-      - name: 保存 data.json 供下次沿用
+        run: python fetch_feeds.py --merge --arxiv-max 300 --arxiv-figs 0 --eslite-per-cat 12
+      - name: 保存 data.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
@@ -55,3 +55,46 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # 第二段：網頁上線後再替 arXiv 論文找縮圖（arxiv.org 要求每次間隔 15 秒，100 篇約 25 分鐘），找完再更新一次網頁
+  figures:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 找縮圖
+        run: python fetch_feeds.py --figs-only --arxiv-figs 100
+      - name: 保存 data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add output/data.json
+          git diff --cached --quiet || git commit -m "更新縮圖 $(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M')"
+          git push
+      - name: 準備網頁
+        run: |
+          mkdir site
+          cp output/dashboard.html site/index.html
+          touch site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-figures
+          path: site
+
+  deploy-figures:
+    needs: figures
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-figures
