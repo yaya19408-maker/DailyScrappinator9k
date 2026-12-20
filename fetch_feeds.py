@@ -59,6 +59,7 @@ def get(url, delay=0.0, tries=3):
         except urllib.error.HTTPError as e:
             log(f"  HTTP {e.code} {url}")
             if e.code in BLOCK_CODES:
+                log(f"  停止讀取這個網站 {host_of(url)}")
                 BLOCKED.add(host_of(url))
                 return ""
             if e.code in (404, 410):
@@ -104,6 +105,7 @@ class Renderer:
         try:
             r = page.goto(url, wait_until="networkidle", timeout=60000)
             if r is not None and r.status in BLOCK_CODES:
+                log(f"  瀏覽器載入回應 HTTP {r.status}，停止讀取這個網站 {url}")
                 BLOCKED.add(host_of(url))
                 return ""
             body = page.content()
@@ -222,11 +224,11 @@ ARXIV_HTML_DELAY = 15  # arxiv.org/robots.txt 對一般爬蟲要求的 Crawl-del
 
 def arxiv_figure(aid):
     """讀 arXiv 的 HTML 版論文（/html 在 robots.txt 允許之列），回傳第一張 figure 圖片的網址。
-    沒有 HTML 版或沒有圖時回傳空字串。"""
+    有 HTML 版但沒有圖時回傳空字串；還沒有 HTML 版（剛投稿的論文常見）或讀取失敗時回傳 None，下次再試。"""
     url = f"https://arxiv.org/html/{aid}"
     body = get(url, delay=ARXIV_HTML_DELAY, tries=2)
     if not body:
-        return ""
+        return None
     m = re.search(r'<base\s+href="([^"]+)"', body)
     base = urllib.parse.urljoin(url + "/", html.unescape(m.group(1))) if m else url.rstrip("/") + "/"
     for fm in re.finditer(r'<figure\b[^>]*class="[^"]*\bltx_figure\b[^"]*"[^>]*>(.*?)</figure>', body, re.S):
@@ -256,7 +258,13 @@ def fill_figures(out, ids, lock=None, on_write=None, batch=5):
         try:
             data = json.loads((out / "data.json").read_text(encoding="utf-8"))
             for x in data.get("arxiv", {}).get("items", []):
-                if x["id"] in found:
+                if x["id"] not in found:
+                    continue
+                if found[x["id"]] is None:  # 還沒有 HTML 版：記次數，試滿 FIG_TRIES 次就不再找
+                    x["figure_tries"] = x.get("figure_tries", 0) + 1
+                    if x["figure_tries"] >= FIG_TRIES:
+                        x["figure"] = ""
+                else:
                     x["figure"] = found[x["id"]]
             write_outputs(data, out, quiet=True)
         finally:
@@ -276,6 +284,9 @@ def fill_figures(out, ids, lock=None, on_write=None, batch=5):
         if i % batch == 0:
             flush()
     flush()
+
+
+FIG_TRIES = 4  # 每天一次，約試四天
 
 
 def figure_todo(items, limit):
@@ -630,10 +641,11 @@ def _run_fetch(a, progress):
 
     def do_arxiv():
         papers = fetch_arxiv(a.arxiv_max)
-        figs = {x["id"]: x["figure"] for x in old.get("arxiv", {}).get("items", []) if "figure" in x}
+        prev = {x["id"]: x for x in old.get("arxiv", {}).get("items", [])}
         for x in papers:
-            if x["id"] in figs:
-                x["figure"] = figs[x["id"]]
+            for k in ("figure", "figure_tries"):
+                if k in prev.get(x["id"], {}):
+                    x[k] = prev[x["id"]][k]
         return {"fetched": now, "source": "arXiv API（export.arxiv.org）", "items": papers, "cat_names": CS_NAMES}
 
     def do_eslite():
@@ -690,12 +702,14 @@ def serve(a):
         figq["busy"] = True
 
         def run():
+            tried = set()  # 這一輪找過的論文不再重找，還沒有 HTML 版的留到下次更新
             try:
                 while True:
                     data = json.loads((out / "data.json").read_text(encoding="utf-8"))
-                    todo = figure_todo(data.get("arxiv", {}).get("items", []), 10 ** 6)
+                    todo = [i for i in figure_todo(data.get("arxiv", {}).get("items", []), 10 ** 6) if i not in tried]
                     if not todo or "arxiv.org" in BLOCKED:
                         break
+                    tried.update(todo[:5])
                     fill_figures(out, todo[:5], lock=lock, on_write=lambda: st.__setitem__("rev", st["rev"] + 1))
             except Exception as e:
                 log(f"找縮圖失敗：{e}")
@@ -844,6 +858,7 @@ def main():
     ap.add_argument("--eslite-per-cat", type=int, default=6,
                     help="中文書每個主類別取最新幾本（0 = 改用 --eslite-cats 的舊做法）")
     ap.add_argument("--arxiv-max", type=int, default=100)
+    ap.add_argument("--figs-only", action="store_true", help="只替 output/data.json 裡還沒有縮圖的論文找圖")
     ap.add_argument("--arxiv-figs", type=int, default=100,
                     help="每次最多替幾篇還沒有縮圖的論文找圖（每篇間隔 15 秒；0 = 不找）")
     ap.add_argument("--eslite-cats", default="3,42401,42187,42637",
@@ -870,6 +885,10 @@ def main():
         DUMP = Path(a.dump_html); DUMP.mkdir(parents=True, exist_ok=True)
     if a.serve:
         serve(a)
+    elif a.figs_only:
+        out = Path(a.out)
+        data = json.loads((out / "data.json").read_text(encoding="utf-8"))
+        fill_figures(out, figure_todo(data.get("arxiv", {}).get("items", []), a.arxiv_figs))
     else:
         run_fetch(a)
         if not a.only or "arxiv" in a.only:
