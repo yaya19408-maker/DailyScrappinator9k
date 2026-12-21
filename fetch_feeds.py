@@ -280,7 +280,8 @@ def fill_figures(out, ids, lock=None, on_write=None, batch=5):
         if "arxiv.org" in BLOCKED:
             log("  arxiv.org 拒絕存取，停止找縮圖")
             break
-        found[aid] = arxiv_figure(aid)
+        found[aid] = r = arxiv_figure(aid)
+        log(f"  {i}/{len(ids)} {aid}：" + ("找到縮圖" if r else "沒有圖" if r == "" else "還沒有 HTML 版，下次再試"))
         if i % batch == 0:
             flush()
     flush()

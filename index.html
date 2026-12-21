@@ -105,6 +105,19 @@ details.abs p{font-size:14px;line-height:1.7;color:var(--sec);margin:8px 0 0;max
 .empty{padding:48px 0;text-align:center;color:var(--mute);list-style:none}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.carousel{position:relative;height:clamp(320px,34vw,460px);margin:8px -32px 0;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;outline:none}
+.carousel.dragging{cursor:grabbing}
+.carousel:focus-visible{box-shadow:inset 0 0 0 2px var(--ac)}
+.carousel .card{position:absolute;left:0;top:0;display:block;overflow:hidden;background:#fff;will-change:transform,clip-path;visibility:hidden}
+.carousel .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+.carousel .card .ph{position:absolute;inset:0;display:grid;place-items:center;padding:12px;text-align:center;font-size:13px;color:#6b6b6b}
+.carousel .empty{position:absolute;inset:0;display:grid;place-items:center}
+.cap{min-height:92px;margin-top:12px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.cap h3{margin:0;font-size:17px;line-height:1.45;font-weight:700;text-wrap:balance;max-width:40ch}
+.cap h3 a{text-decoration:none;transition:color .15s var(--ease)}.cap h3 a:hover{color:var(--ac)}
+.cap .row{justify-content:center}
+@media(max-width:600px){.carousel{margin:8px -16px 0;height:300px}}
+@media(prefers-reduced-motion:reduce){.carousel .card{transition:none}}
 </style>
 </head>
 <body data-tab="eslite">
@@ -150,7 +163,8 @@ details.abs p{font-size:14px;line-height:1.7;color:var(--sec);margin:8px 0 0;max
 <select id="s-jellycat" aria-label="排序"><option value="">網站順序</option><option value="asc">價格低到高</option><option value="desc">價格高到低</option></select>
 <span class="count" id="c-jellycat"></span>
 </div>
-<div class="grid" id="g-jellycat"></div>
+<div class="carousel" id="g-jellycat" tabindex="0" role="region" aria-roledescription="輪播" aria-label="Jellycat 玩偶，可拖曳或用左右方向鍵瀏覽"></div>
+<div class="cap" id="cap-jellycat" aria-live="polite"></div>
 <div class="more" id="m-jellycat"></div>
 </section>
 </main>
@@ -213,13 +227,86 @@ function renderJelly(){
   const S=(JC==='eslite'?D.eslite_jc:D.jellycat)||{items:[]},q=$('#q-jellycat').value.trim().toLowerCase(),s=$('#s-jellycat').value;
   let it=S.items.filter(p=>!q||p.name.toLowerCase().includes(q));
   if(s)it=[...it].sort((a,b)=>s==='asc'?num(a.price)-num(b.price):num(b.price)-num(a.price));
-  $('#c-jellycat').textContent=`${it.length} 款`;filtered.jellycat=!!q;it=page('jellycat',it);
-  const g=$('#g-jellycat');
-  const tags=p=>{if(JC!=='eslite')return '';const st=p.stores||[];
-    return (st.length?`<span class="tag ok stk" tabindex="0">門市有現貨 ${st.length}<span class="pop" role="tooltip"><b>有現貨的門市</b>${st.map(esc).join('<br>')}</span></span>`:'')+(p.online?'<span class="tag on">可訂購</span>':'')};
-  g.innerHTML=it.length?it.map(p=>`<div class="plush"><a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${cover(p.image_local||p.image,p.name,'')}<h3>${esc(p.name)}</h3></a>${JC==='eslite'?`<div class="row">${tags(p)}</div>`:''}<div class="price">${typeof p.price==='number'?'NT$ '+esc(p.price.toLocaleString()):esc(p.price||'')}</div></div>`).join(''):'<p class="empty">沒有符合的玩偶</p>';
-  hookImgs(g);
+  $('#c-jellycat').textContent=`${it.length} 款`;filtered.jellycat=!!q;tot.jellycat=0;
+  const g=$('#g-jellycat'),img=u=>/^img\/[\w.-]+$/.test(u||'')?u:safeUrl(u);
+  g.innerHTML=it.length?it.map(p=>{const u=img(p.image_local||p.image);return `<a class="card" href="${safeUrl(p.url)}" target="_blank" rel="noopener" draggable="false" tabindex="-1" aria-label="${esc(p.name)}"><span class="ph">${esc(p.name)}</span>${u?`<img src="${u}" alt="" referrerpolicy="no-referrer" draggable="false">`:''}</a>`}).join(''):'<p class="empty">沒有符合的玩偶</p>';
+  g.querySelectorAll('img').forEach(i=>{i.addEventListener('load',()=>{const p=i.previousElementSibling;if(p)p.remove()});i.addEventListener('error',()=>i.remove())});
+  Object.assign(CAR,{items:it,offset:0,vel:0,goal:0,focus:-1});
+  if(!it.length)$('#cap-jellycat').innerHTML='';
+  carStart();
 }
+// Jellycat 弧形輪播：自動由右往左捲，可拖曳（有慣性）、方向鍵移動；滑鼠移入或取得焦點時暫停
+const CAR={items:[],offset:0,vel:0,goal:0,drag:null,moved:0,lastT:null,raf:0,focus:-1,pos:[],hold:0,wheelT:0};
+const carTags=p=>{if(JC!=='eslite')return '';const st=p.stores||[];
+  return (st.length?`<span class="tag ok stk" tabindex="0">門市有現貨 ${st.length}<span class="pop" role="tooltip"><b>有現貨的門市</b>${st.map(esc).join('<br>')}</span></span>`:'')+(p.online?'<span class="tag on">可訂購</span>':'')};
+function carCaption(i){
+  const p=CAR.items[i];if(!p)return;
+  const tg=carTags(p),pr=typeof p.price==='number'?'NT$ '+esc(p.price.toLocaleString()):esc(p.price||'');
+  $('#cap-jellycat').innerHTML=`<h3><a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>${tg?`<div class="row">${tg}</div>`:''}<div class="price">${pr}</div>`;
+}
+function carRQ(p,r){let d='';const n=p.length;
+  for(let i=0;i<=n;i++){const c=p[i%n],a=p[(i+n-1)%n],b=p[(i+1)%n];
+    const la=Math.hypot(a[0]-c[0],a[1]-c[1]),lb=Math.hypot(b[0]-c[0],b[1]-c[1]),k=Math.min(r,la/2,lb/2);
+    const p1=[c[0]+(a[0]-c[0])/la*k,c[1]+(a[1]-c[1])/la*k],p2=[c[0]+(b[0]-c[0])/lb*k,c[1]+(b[1]-c[1])/lb*k];
+    d+=(i?'L':'M')+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+'Q'+c[0].toFixed(1)+' '+c[1].toFixed(1)+' '+p2[0].toFixed(1)+' '+p2[1].toFixed(1)}
+  return 'path("'+d+'Z")'}
+const carReduce=matchMedia('(prefers-reduced-motion: reduce)');
+function carStart(){if(!CAR.raf)CAR.raf=requestAnimationFrame(carFrame)}
+function carFrame(t){
+  CAR.raf=0;
+  const g=$('#g-jellycat');
+  if(document.body.dataset.tab!=='jellycat'||document.hidden||!g){CAR.lastT=null;return}
+  const cards=g.querySelectorAll('.card'),N=cards.length;
+  if(!N){CAR.lastT=null;return}
+  const dt=CAR.lastT==null?0:Math.min(.1,(t-CAR.lastT)/1000);CAR.lastT=t;
+  const Rw=g.clientWidth,Rh=g.clientHeight,u=Rw<700?Rw/640:Rw/1440,cx=Rw/2,cy=Rh/2,span=706*u,pitch=CAR_PITCH*u;
+  const loop=N*pitch>=Rw+4*pitch;
+  if(!CAR.drag){
+    if(Math.abs(CAR.vel)>1){CAR.offset+=CAR.vel*dt;CAR.vel*=Math.pow(.05,dt)}else CAR.vel=0;
+    if(CAR.goal){const d=CAR.goal*Math.min(1,dt*9);CAR.offset+=d;CAR.goal-=d;if(Math.abs(CAR.goal)<.5)CAR.goal=0}
+    // 沒有操作時自動由右往左慢慢捲；滾輪、拖曳或方向鍵之後停 4 秒再繼續
+    if(loop&&!carReduce.matches&&!CAR.vel&&!CAR.goal&&performance.now()>CAR.hold)CAR.offset+=40*u*dt;
+  }
+  if(!loop){const m=(N-1)*pitch/2;CAR.offset=Math.max(-m,Math.min(m,CAR.offset))}
+  const L=pitch*N,H=x=>{const q=Math.min(1.25,Math.abs(x-cx)/span);return (230+50*Math.pow(q,2.6))*u};
+  let best=-1,bd=1e9;
+  for(let i=0;i<N;i++){
+    const c0=loop?((i*pitch-CAR.offset)%L+L)%L-pitch*2.5:cx+(i-(N-1)/2)*pitch-CAR.offset;
+    CAR.pos[i]=c0-cx;
+    const tt=c0-cx,x=cx+tt*(1+.06*(tt/span)*(tt/span)),d=Math.min(1.2,Math.abs(x-cx)/span);
+    // 越靠近正中間越大，正中間那張放大到 1.4 倍
+    const k=Math.max(0,1-Math.abs(x-cx)/(pitch*1.15)),sc=1+.4*k*k*(3-2*k);
+    const W=(196+30*d*d)*u*sc,xl=x-W/2,el=cards[i];
+    if(xl>Rw||xl+W<0){el.style.visibility='hidden';continue}
+    const hl=H(xl)*sc,hr=H(xl+W)*sc,hm=Math.max(hl,hr),yc=cy-10*d*d*u;
+    el.style.visibility='visible';el.style.width=W+'px';el.style.height=hm+'px';el.style.zIndex=String(100+Math.round(k*100));
+    el.style.transform='translate('+xl.toFixed(2)+'px,'+(yc-hm/2).toFixed(2)+'px)';
+    el.style.clipPath=carRQ([[0,(hm-hl)/2],[W,(hm-hr)/2],[W,(hm+hr)/2],[0,(hm+hl)/2]],15*u*sc);
+    el.classList.toggle('mid',k>.5);
+    if(Math.abs(x-cx)<bd){bd=Math.abs(x-cx);best=i}
+  }
+  if(best!==CAR.focus){CAR.focus=best;carCaption(best)}
+  CAR.raf=requestAnimationFrame(carFrame);
+}
+const CAR_PITCH=250;
+{const g=$('#g-jellycat'),unit=()=>{const w=g.clientWidth;return (w<700?w/640:w/1440)*CAR_PITCH},hold=()=>CAR.hold=performance.now()+4000;
+ // 拖曳：按下時先不攔截指標，移動超過 6px 才算拖曳，這樣點擊才會落在卡片上
+ g.addEventListener('pointerdown',e=>{if(e.button)return;CAR.drag={x:e.clientX,t:performance.now(),id:e.pointerId,on:false};CAR.moved=0});
+ g.addEventListener('pointermove',e=>{const D=CAR.drag;if(!D)return;const dx=e.clientX-D.x;
+   if(!D.on){if(Math.abs(dx)<6)return;D.on=true;CAR.vel=0;CAR.goal=0;try{g.setPointerCapture(D.id)}catch(_){}g.classList.add('dragging')}
+   const tt=performance.now(),dtt=Math.max(1,tt-D.t);CAR.offset-=dx;CAR.vel=-dx/dtt*1000;D.x=e.clientX;D.t=tt;CAR.moved+=Math.abs(dx);hold()});
+ const end=()=>{if(!CAR.drag)return;g.classList.remove('dragging');if(!CAR.drag.on)CAR.vel=0;CAR.drag=null};
+ g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);
+ // 點擊卡片直接開商品頁；拖曳後放開不算點擊
+ g.addEventListener('click',e=>{if(CAR.moved>5&&e.target.closest('.card'))e.preventDefault()},true);
+ // 滑鼠移到輪播上捲動：往上捲卡片往左移，往下捲往右移；停下後對齊最近的一張
+ g.addEventListener('wheel',e=>{const dy=e.deltaMode===1?e.deltaY*30:e.deltaMode===2?e.deltaY*g.clientHeight:e.deltaY;
+   const dx=e.deltaMode===1?e.deltaX*30:e.deltaX,v=Math.abs(dy)>=Math.abs(dx)?-dy:dx;if(!v)return;
+   e.preventDefault();CAR.vel=0;CAR.goal=0;CAR.offset+=v;hold();
+   clearTimeout(CAR.wheelT);CAR.wheelT=setTimeout(()=>{const i=CAR.focus;if(i>=0&&CAR.pos[i]!=null)CAR.goal=CAR.pos[i]},140)},{passive:false});
+ g.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();
+   CAR.vel=0;CAR.goal+=(e.key==='ArrowRight'?1:-1)*unit();hold()});
+ document.addEventListener('visibilitychange',carStart);}
 function notes(){
   const e=D.eslite,a=D.arxiv;
   const n={};(e?.items||[]).forEach(b=>{const t=top(b.subject);if(t)n[t]=(n[t]||0)+1});
@@ -264,7 +351,7 @@ function show(t){
   document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===t)));
   ['eslite','arxiv','jellycat'].forEach(x=>$('#p-'+x).hidden=x!==t);
   if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);
-  moreErr='';foot(t);setTimeout(check,50);
+  moreErr='';foot(t);setTimeout(check,50);if(t==='jellycat')carStart();
   try{localStorage.setItem('feeds-tab',t)}catch(e){}
 }
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));

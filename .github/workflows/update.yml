@@ -41,6 +41,7 @@ jobs:
         run: |
           mkdir site
           cp output/dashboard.html site/index.html
+          cp -r img site/
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -81,6 +82,7 @@ jobs:
         run: |
           mkdir site
           cp output/dashboard.html site/index.html
+          cp -r img site/
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
