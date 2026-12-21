@@ -451,7 +451,7 @@ def fetch_eslite(cats, limit, delay, per_cat=0):
 
 
 def tag_subject(book, cat):
-    if cat and not book["subject"].startswith(cat):
+    if cat and book["subject"].split(" > ")[0] != cat:
         book["subject"] = cat + (" > " + book["subject"] if book["subject"] else "")
     return book
 
@@ -529,10 +529,12 @@ def store_stock(pid, delay):
     try:
         r = page.goto(f"{ESLITE}/product/{pid}", wait_until="networkidle", timeout=60000)
         if r is not None and r.status in BLOCK_CODES:
+            log(f"  門市庫存：商品頁回應 HTTP {r.status}，停止讀取 {host_of(ESLITE)}")
             BLOCKED.add(host_of(ESLITE))
             return None
         btn = page.get_by_text("查詢門市庫存", exact=True)
         if not btn.count():
+            log(f"  門市庫存：頁面沒有查詢按鈕（HTTP {r.status if r else '?'}，標題「{page.title()[:40]}」）")
             return None
         btn.first.click()
         page.get_by_text("庫存狀態").first.wait_for(timeout=15000)
