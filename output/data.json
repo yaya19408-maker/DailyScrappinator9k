@@ -1,6 +1,6 @@
 {
  "arxiv": {
-  "fetched": "2026-12-21 15:54",
+  "fetched": "2026-12-21 18:32",
   "source": "arXiv API（export.arxiv.org）",
   "items": [
    {
@@ -8760,7 +8760,7 @@
   }
  },
  "eslite": {
-  "fetched": "2026-12-21 15:54",
+  "fetched": "2026-12-21 18:32",
   "source": "誠品線上資料服務（athena.eslite.com）",
   "items": [
    {
@@ -8822,6 +8822,120 @@
     "isbn": "9789864065608",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/8141_085019227_769_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012030392683284936005"
+   },
+   {
+    "id": "10012015932683285267009",
+    "title": "今天, 用美味料理寵愛自己: 獻給在現實生活中感到疲憊的各位",
+    "authors": [
+     "上田淳子"
+    ],
+    "translators": [
+     "徐承義"
+    ],
+    "illustrators": [],
+    "publisher": "三悅文化圖書事業有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "飲食 > 主題料理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 284,
+    "list_price": 360,
+    "isbn": "9786269332724",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/9002_092811410_443_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012015932683285267009"
+   },
+   {
+    "id": "10012171212683276110000",
+    "title": "愛慾 2 (特裝版)",
+    "authors": [
+     "Majjip"
+    ],
+    "translators": [],
+    "illustrators": [
+     "Majjip"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 韓國BL",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 830,
+    "list_price": 830,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179514862479120261120122347/mainCoverImage1_1750735.jpg",
+    "url": "https://www.eslite.com/product/10012171212683276110000"
+   },
+   {
+    "id": "10012171212683256408004",
+    "title": "靈靈總總拍不到 6 (首刷特裝版)",
+    "authors": [
+     "コノシマルカ"
+    ],
+    "translators": [
+     "陳思朵"
+    ],
+    "illustrators": [
+     "コノシマルカ"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系驚悚推理／神怪靈異",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 288,
+    "list_price": 320,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179756458860420261218112955/mainCoverImage1_2683256408004.jpg",
+    "url": "https://www.eslite.com/product/10012171212683256408004"
+   },
+   {
+    "id": "10012171212683254268006",
+    "title": "桀驁不馴辣姊的導正守則 2 (首刷特裝版)",
+    "authors": [
+     "江垣沼"
+    ],
+    "translators": [
+     "提分尼"
+    ],
+    "illustrators": [
+     "江垣沼"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系成人／18禁",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 360,
+    "list_price": 400,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179756458860420261218112955/mainCoverImage1_2683254268006.jpg",
+    "url": "https://www.eslite.com/product/10012171212683254268006"
+   },
+   {
+    "id": "10012171212683249451000",
+    "title": "外送夥伴即將抵達 3 (特裝版)",
+    "authors": [
+     "餅乾"
+    ],
+    "translators": [],
+    "illustrators": [
+     "餅乾"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 台灣BL",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 699,
+    "list_price": 699,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179577090907220261127171511/mainCoverImage1_2683249451000.jpg",
+    "url": "https://www.eslite.com/product/10012171212683249451000"
    },
    {
     "id": "10012150962683273472002",
@@ -8944,6 +9058,54 @@
     "url": "https://www.eslite.com/product/10012011762683279784000"
    },
    {
+    "id": "10012011762683254264008",
+    "title": "小鎮警察與叛逆的我 1",
+    "authors": [
+     "尚騎ユウ"
+    ],
+    "translators": [
+     "吳婕瑄"
+    ],
+    "illustrators": [
+     "尚騎ユウ"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系溫馨療癒／勵志搞笑",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 135,
+    "list_price": 150,
+    "isbn": "9786264687287",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179756458860420261218112955/mainCoverImage1_2683254264008.jpg",
+    "url": "https://www.eslite.com/product/10012011762683254264008"
+   },
+   {
+    "id": "10012011762683249448000",
+    "title": "共舞於似曾相識的春天 (全)",
+    "authors": [
+     "おどる"
+    ],
+    "translators": [
+     "kreuz+"
+    ],
+    "illustrators": [
+     "おどる"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系BL",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 135,
+    "list_price": 150,
+    "isbn": "9786264687478",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179756458860420261218112955/mainCoverImage1_2683249448000.jpg",
+    "url": "https://www.eslite.com/product/10012011762683249448000"
+   },
+   {
     "id": "10012011762683243608004",
     "title": "MIGNON 1-2 (動畫特裝版/2冊合售)",
     "authors": [
@@ -8966,6 +9128,30 @@
     "isbn": "",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179135325623620261007140738/mainCoverImage1_1726490.jpg",
     "url": "https://www.eslite.com/product/10012011762683243608004"
+   },
+   {
+    "id": "10012011762683277085000",
+    "title": "待宵之月物語 一",
+    "authors": [
+     "顎木あくみ"
+    ],
+    "translators": [
+     "江宇婷"
+    ],
+    "illustrators": [
+     "左"
+    ],
+    "publisher": "台灣角川股份有限公司",
+    "published": "2026-12-21",
+    "language": "中文/繁體",
+    "subject": "輕小說 > 日系戀愛故事",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 300,
+    "list_price": 380,
+    "isbn": "9786264686990",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179724050837520261214172833/mainCoverImage1_2683277085000.jpg",
+    "url": "https://www.eslite.com/product/10012011762683277085000"
    },
    {
     "id": "10012127332683281859000",
@@ -9167,156 +9353,6 @@
     "isbn": "9789863129042",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/04/172_160436083_100_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012013492683282292004"
-   },
-   {
-    "id": "10012150962683276882006",
-    "title": "索亞菈與魔物之家 5",
-    "authors": [
-     "山地英功"
-    ],
-    "translators": [
-     "杜信彰"
-    ],
-    "illustrators": [
-     "山地英功"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-18",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系奇幻魔法／科幻冒險",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 127,
-    "list_price": 150,
-    "isbn": "9786260289393",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179549968837420261124135432/mainCoverImage1_1752172.jpg",
-    "url": "https://www.eslite.com/product/10012150962683276882006"
-   },
-   {
-    "id": "10012150962683276880002",
-    "title": "聖哥傳 22",
-    "authors": [
-     "中村光"
-    ],
-    "translators": [
-     "吳勵誠"
-    ],
-    "illustrators": [
-     "中村光"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-18",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系溫馨療癒／勵志搞笑",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 119,
-    "list_price": 140,
-    "isbn": "9786260263546",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179549968837420261124135432/mainCoverImage1_1752170.jpg",
-    "url": "https://www.eslite.com/product/10012150962683276880002"
-   },
-   {
-    "id": "10012150962683276879006",
-    "title": "神劍闖江湖: 明治劍客浪漫傳奇北海道篇 10",
-    "authors": [
-     "和月伸宏",
-     "黒崎薰",
-     "Story協力"
-    ],
-    "translators": [
-     "陳瑞璟"
-    ],
-    "illustrators": [
-     "和月伸宏"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-18",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系冒險武俠／熱血運動",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 93,
-    "list_price": 110,
-    "isbn": "9786260272838",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179549968837420261124135432/mainCoverImage1_1752169.jpg",
-    "url": "https://www.eslite.com/product/10012150962683276879006"
-   },
-   {
-    "id": "10012150962683276878009",
-    "title": "大個子 愛藏版 5",
-    "authors": [
-     "千葉徹彌"
-    ],
-    "translators": [
-     "An Seo Mi"
-    ],
-    "illustrators": [
-     "千葉徹彌"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-18",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系冒險武俠／熱血運動",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 204,
-    "list_price": 240,
-    "isbn": "9786260259624",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179549968837420261124135432/mainCoverImage1_1752168.jpg",
-    "url": "https://www.eslite.com/product/10012150962683276878009"
-   },
-   {
-    "id": "10012150962683273469002",
-    "title": "獸王與藥草 2",
-    "authors": [
-     "坂野旭",
-     "艮田竜和",
-     "原著",
-     "Momochichi",
-     "角色設計"
-    ],
-    "translators": [
-     "叢琳"
-    ],
-    "illustrators": [
-     "坂野旭"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-18",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系奇幻魔法／科幻冒險",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 119,
-    "list_price": 140,
-    "isbn": "9786260278977",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179490130005120261117154125/mainCoverImage1_1748962.jpg",
-    "url": "https://www.eslite.com/product/10012150962683273469002"
-   },
-   {
-    "id": "10012150962683273468005",
-    "title": "皎潔深宵之月 11 (首刷限定版)",
-    "authors": [
-     "山森三香"
-    ],
-    "translators": [
-     "羅筱君"
-    ],
-    "illustrators": [
-     "山森三香"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-18",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系戀愛故事／校園青春",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 195,
-    "list_price": 230,
-    "isbn": "9786260290290",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179490130005120261117154125/mainCoverImage1_1748961.jpg",
-    "url": "https://www.eslite.com/product/10012150962683273468005"
    },
    {
     "id": "10012116312683280795002",
@@ -10263,26 +10299,6 @@
     "url": "https://www.eslite.com/product/10012202482683282291007"
    },
    {
-    "id": "10012171212683277915000",
-    "title": "發現城市韌性: 2026新北市優良建築師暨傑出作品成果展專輯",
-    "authors": [
-     "社團法人新北市建築師公會"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "風和文創事業有限公司",
-    "published": "2026-12-16",
-    "language": "中文/繁體",
-    "subject": "藝術設計 > 建築",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 537,
-    "list_price": 680,
-    "isbn": "9789869346023",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179559577255320261125163614/mainCoverImage1_1753159.jpg",
-    "url": "https://www.eslite.com/product/10012171212683277915000"
-   },
-   {
     "id": "10012026472683284635007",
     "title": "創作者的靈感配色書 2: 來自奇幻國度的色彩提案",
     "authors": [
@@ -10429,7 +10445,7 @@
     "publisher": "崧燁文化事業有限公司",
     "published": "2026-12-16",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 442,
@@ -10628,28 +10644,6 @@
     "isbn": "9786264686587",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179724050837520261214172833/mainCoverImage1_2683277469008.jpg",
     "url": "https://www.eslite.com/product/10012011762683277469008"
-   },
-   {
-    "id": "10012011762683270311007",
-    "title": "我們在白日夢裡墜落",
-    "authors": [
-     "非逆"
-    ],
-    "translators": [],
-    "illustrators": [
-     "Tji"
-    ],
-    "publisher": "台灣角川股份有限公司",
-    "published": "2026-12-16",
-    "language": "中文/繁體",
-    "subject": "輕小說 > 台灣BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 268,
-    "list_price": 340,
-    "isbn": "9786264687034",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/04/8113_164409474_652_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012011762683270311007"
    },
    {
     "id": "10012010632683276873004",
@@ -11193,7 +11187,7 @@
     "publisher": "碁峰資訊股份有限公司",
     "published": "2026-12-14",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 357,
@@ -11831,6 +11825,206 @@
     "url": "https://www.eslite.com/product/10012022712683286390003"
    },
    {
+    "id": "10012022712683285826008",
+    "title": "2027餐旅群升科大四技統一入學測驗課文版套書 (108課綱/升科大/四技二專/3冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：家政／餐旅",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1242,
+    "list_price": 1380,
+    "isbn": "9786264278454",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760015.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285826008"
+   },
+   {
+    "id": "10012022712683285825001",
+    "title": "2027外語群英語類升科大四技統一入學測驗題庫版套書 (108課綱/升科大/四技二專/3冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：語言／管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1179,
+    "list_price": 1310,
+    "isbn": "9786264278508",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760014.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285825001"
+   },
+   {
+    "id": "10012022712683285824004",
+    "title": "2027外語群英語類升科大四技統一入學測驗課文版套書 (108課綱/升科大/四技二專/3冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：語言／管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1102,
+    "list_price": 1225,
+    "isbn": "9786264278447",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760013.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285824004"
+   },
+   {
+    "id": "10012022712683285823007",
+    "title": "2027商業與管理群升科大四技題庫版套書 (108課綱/升科大/四技二專/4冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：語言／管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1548,
+    "list_price": 1720,
+    "isbn": "9786264278492",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760012.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285823007"
+   },
+   {
+    "id": "10012022712683285812001",
+    "title": "2027商業與管理群升科大四技統一入學測驗課文版套書 (108課綱/升科大/四技二專/4冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：語言／管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1435,
+    "list_price": 1595,
+    "isbn": "9786264278430",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760011.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285812001"
+   },
+   {
+    "id": "10012022712683285811004",
+    "title": "2027電機與電子群電機類升科大四技統一入學測驗題庫版套書 (108課綱/升科大/四技二專/3冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：電子／電機",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1129,
+    "list_price": 1255,
+    "isbn": "9786264278485",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760010.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285811004"
+   },
+   {
+    "id": "10012022712683285810007",
+    "title": "2027機械群升科大四技統一入學測驗題庫版套書 (108課綱/升科大/四技二專/4冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：電子／電機",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1471,
+    "list_price": 1635,
+    "isbn": "9786264278478",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760009.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285810007"
+   },
+   {
+    "id": "10012022712683285809001",
+    "title": "2027機械群升科大四技課文版套書 (108課綱/升科大/四技二專/5冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：電子／電機",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 2101,
+    "list_price": 2335,
+    "isbn": "9786264278423",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760008.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285809001"
+   },
+   {
+    "id": "10012022712683285808004",
+    "title": "2027共同科目商職升科大四技題庫版套書 (108課綱/升科大/四技二專/3冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：其他科目",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1206,
+    "list_price": 1340,
+    "isbn": "9786264278461",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760007.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285808004"
+   },
+   {
+    "id": "10012022712683285807007",
+    "title": "2027共同科目升科大四技統一入學測驗課文版套書 (108課綱/升科大/四技二專/3冊合售)",
+    "authors": [
+     "名師作者群"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "千華數位文化股份有限公司",
+    "published": "2026-12-10",
+    "language": "中文/繁體",
+    "subject": "國高中技職考用 > 升科大：其他科目",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1084,
+    "list_price": 1205,
+    "isbn": "9786264278416",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179680625621620261209165054/mainCoverImage1_1760006.jpg",
+    "url": "https://www.eslite.com/product/10012022712683285807007"
+   },
+   {
     "id": "10012242572683265588001",
     "title": "召喚幸運! 祈福達摩羊毛氈: DIY羊毛氈材料套組 (含完整影音教學)",
     "authors": [
@@ -12215,7 +12409,7 @@
     "publisher": "財經錢線文化有限公司",
     "published": "2026-12-09",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 442,
@@ -12450,7 +12644,7 @@
     "publisher": "博碩文化股份有限公司",
     "published": "2026-12-08",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 586,
@@ -12458,26 +12652,6 @@
     "isbn": "9786264146678",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179557840431620261125114646/mainCoverImage1_1752672.jpg",
     "url": "https://www.eslite.com/product/10012011762683277074004"
-   },
-   {
-    "id": "10012011762683277073007",
-    "title": "Vibe Coding量化交易實戰: 用AI做投資研究, 打造可自動選股、分析驗證、推播運作的台股量化系統",
-    "authors": [
-     "劉承彥"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "博碩文化股份有限公司",
-    "published": "2026-12-08",
-    "language": "中文/繁體",
-    "subject": "電腦資訊總論",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 561,
-    "list_price": 660,
-    "isbn": "9786264146661",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179557840431620261125114646/mainCoverImage1_1752671.jpg",
-    "url": "https://www.eslite.com/product/10012011762683277073007"
    },
    {
     "id": "10012011762683277072000",
@@ -12490,7 +12664,7 @@
     "publisher": "博碩文化股份有限公司",
     "published": "2026-12-08",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 578,
@@ -12564,28 +12738,6 @@
     "url": "https://www.eslite.com/product/10012010292683279738003"
    },
    {
-    "id": "10012015932683277802003",
-    "title": "多蔬少油! 10分鐘平底鍋蒸煮料理",
-    "authors": [
-     "山本りい子"
-    ],
-    "translators": [
-     "徐承義"
-    ],
-    "illustrators": [],
-    "publisher": "瑞昇文化事業股份有限公司",
-    "published": "2026-12-07",
-    "language": "中文/繁體",
-    "subject": "飲食 > 器具料理",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 316,
-    "list_price": 400,
-    "isbn": "9789864019373",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/25/9002_102950561_381_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012015932683277802003"
-   },
-   {
     "id": "10012020052683281442004",
     "title": "南京CITYWALK: 河畔城垣古今行",
     "authors": [
@@ -12618,7 +12770,7 @@
     "publisher": "深智數位股份有限公司",
     "published": "2026-12-07",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 552,
@@ -12640,7 +12792,7 @@
     "publisher": "碁峰資訊股份有限公司",
     "published": "2026-12-07",
     "language": "中文/繁體",
-    "subject": "電腦資訊總論",
+    "subject": "電腦 > 電腦資訊總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 552,
@@ -12798,66 +12950,6 @@
     "url": "https://www.eslite.com/product/10012012142683282660001"
    },
    {
-    "id": "10012012142683282656004",
-    "title": "統測國文歷5歷屆試題與模擬試題含解析 (附MOSME ALE自適應學習)",
-    "authors": [
-     "勁園統測中心"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-12-04",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：共同科目",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 270,
-    "list_price": 300,
-    "isbn": "9786264810005",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179638022054320261204183020/mainCoverImage1_1757913.jpg",
-    "url": "https://www.eslite.com/product/10012012142683282656004"
-   },
-   {
-    "id": "10012012142683282655007",
-    "title": "丙級電腦輔助機械設計製圖學科題庫解析 (最新版/附MOSME ALE自適應學習)",
-    "authors": [
-     "TERA工作室"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-12-04",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：電子／電機",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 270,
-    "list_price": 300,
-    "isbn": "9786263919273",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179638022054320261204183020/mainCoverImage1_1757912.jpg",
-    "url": "https://www.eslite.com/product/10012012142683282655007"
-   },
-   {
-    "id": "10012012032683277710001",
-    "title": "國寫作文新配方",
-    "authors": [
-     "陳漢"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "螢火蟲出版社",
-    "published": "2026-12-04",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升大學：學測",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 342,
-    "list_price": 380,
-    "isbn": "9789864525409",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179556953183020261125091853/mainCoverImage1_1752559.jpg",
-    "url": "https://www.eslite.com/product/10012012032683277710001"
-   },
-   {
     "id": "10012012142683274322009",
     "title": "靈魂的練習曲: 南北月交點行運的靈性鬧鐘",
     "authors": [
@@ -12896,6 +12988,27 @@
     "isbn": "9786264470773",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179638022054320261204183020/mainCoverImage1_1757918.jpg",
     "url": "https://www.eslite.com/product/10012012142683282661008"
+   },
+   {
+    "id": "10012011762683274593003",
+    "title": "Vibe Coding超入門九堂課: 用免費工具做出真正能用的AI生活小工具",
+    "authors": [
+     "丁小宇",
+     "呂子墨"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "博碩文化股份有限公司",
+    "published": "2026-12-04",
+    "language": "中文/繁體",
+    "subject": "電腦 > 電腦資訊總論",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 510,
+    "list_price": 600,
+    "isbn": "9786264146821",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179514862479120261120122347/mainCoverImage1_1750721.jpg",
+    "url": "https://www.eslite.com/product/10012011762683274593003"
    },
    {
     "id": "10012010782683270383004",
@@ -13100,30 +13213,6 @@
     "url": "https://www.eslite.com/product/10012043902683273001004"
    },
    {
-    "id": "10012227022683277805004",
-    "title": "升大學分科測驗解題王: 化學 (116年/108課綱)",
-    "authors": [
-     "江騏",
-     "葉簡捷",
-     "陳世勇",
-     "王昊",
-     "莫旻"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "鶴立文教機構",
-    "published": "2026-12-02",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升大學：分科測驗",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 198,
-    "list_price": 220,
-    "isbn": "9786269333394",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/25/19812_110201361_951_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012227022683277805004"
-   },
-   {
     "id": "10012202482683275461004",
     "title": "印紡工業: 歷代紡織與印染工藝",
     "authors": [
@@ -13185,6 +13274,26 @@
     "isbn": "9786267718681",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/13/250_175359463_744_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012024482683277332005"
+   },
+   {
+    "id": "10012242562683268947003",
+    "title": "K圖會2026作品集C: 建築師考試 敷地計畫及高考題解",
+    "authors": [
+     "陳運賢"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "陳運賢",
+    "published": "2026-12-01",
+    "language": "中文/繁體",
+    "subject": "藝術設計 > 建築",
+    "format": "紙本",
+    "binding": "精裝",
+    "price": 1896,
+    "list_price": 2400,
+    "isbn": "9786269328925",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179445226288720261112105744/mainCoverImage1_1746613.jpg",
+    "url": "https://www.eslite.com/product/10012242562683268947003"
    },
    {
     "id": "10012022902683276758004",
@@ -13355,28 +13464,6 @@
     "url": "https://www.eslite.com/product/10012030392683270424004"
    },
    {
-    "id": "10012011042683271658002",
-    "title": "國中三年的英語題庫一本搞定",
-    "authors": [
-     "濱崎潤之輔"
-    ],
-    "translators": [
-     "陳啟昕"
-    ],
-    "illustrators": [],
-    "publisher": "五南圖書出版股份有限公司",
-    "published": "2026-11-28",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 國中九年級",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 350,
-    "isbn": "9786264429122",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/13/148_192528142_553_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012011042683271658002"
-   },
-   {
     "id": "10012013192683265934006",
     "title": "四國, 深度休日提案: 一張JR PASS玩到底! 香川、愛媛、高知、德島, 行程X交通X景點, 最全面的自助攻略! (暢銷升級版)",
     "authors": [
@@ -13417,106 +13504,6 @@
     "isbn": "9786264427364",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/13/148_161916911_627_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012011042683270901000"
-   },
-   {
-    "id": "10012012142683278805003",
-    "title": "基本電學 上: 主題式學習講義含解析本 (第4版/附MOSME ALE自適應學習)",
-    "authors": [
-     "黃慧容"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-11-27",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：電子／電機",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 350,
-    "isbn": "9786263919747",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179577490180720261127182142/mainCoverImage1_1754473.jpg",
-    "url": "https://www.eslite.com/product/10012012142683278805003"
-   },
-   {
-    "id": "10012012142683278800008",
-    "title": "統測英文歷屆試題與模擬試題含解析歷5 (附MOSME ALE自適應學習)",
-    "authors": [
-     "勁園統測中心"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-11-27",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：共同科目",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 270,
-    "list_price": 300,
-    "isbn": "9786263919464",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179577490180720261127182142/mainCoverImage1_1754472.jpg",
-    "url": "https://www.eslite.com/product/10012012142683278800008"
-   },
-   {
-    "id": "10012012142683278799005",
-    "title": "統測餐旅群歷屆試題含解析歷5: 專業一觀光餐旅業導論; 專業二餐飲服務技術、飲料實務 (附MOSME ALE自適應學習)",
-    "authors": [
-     "勁園統測中心"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-11-27",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：家政／餐旅",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 350,
-    "isbn": "9786263919631",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179577490180720261127182142/mainCoverImage1_1754471.jpg",
-    "url": "https://www.eslite.com/product/10012012142683278799005"
-   },
-   {
-    "id": "10012012142683278791009",
-    "title": "統測商管群歷屆試題含解析歷5: 專業一商業概論、數位科技概論、數位科技應用; 專業二會計學、經濟學 (附MOSME ALE自適應學習)",
-    "authors": [
-     "勁園統測中心"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-11-27",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：語言／管理",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 350,
-    "isbn": "9786263919624",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179577490180720261127182142/mainCoverImage1_1754470.jpg",
-    "url": "https://www.eslite.com/product/10012012142683278791009"
-   },
-   {
-    "id": "10012012142683278787002",
-    "title": "統測資電類歷屆試題含解析歷5: 專業一基本電學、基本電學實習、電子學、電子學實習; 專業二微處理機、數位邏輯設計、程式設計實習 (附MOSME ALE自適應學習)",
-    "authors": [
-     "勁園統測中心"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "台科大圖書股份有限公司",
-    "published": "2026-11-27",
-    "language": "中文/繁體",
-    "subject": "國高中技職考用 > 升科大：電子／電機",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 350,
-    "isbn": "9786263919808",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179577490180720261127182142/mainCoverImage1_1754466.jpg",
-    "url": "https://www.eslite.com/product/10012012142683278787002"
    },
    {
     "id": "10012010302683269124007",
@@ -13620,7 +13607,7 @@
     "publisher": "五南圖書出版股份有限公司",
     "published": "2026-11-25",
     "language": "中文/繁體",
-    "subject": "旅遊觀光總論",
+    "subject": "旅遊 > 旅遊觀光總論",
     "format": "紙本",
     "binding": "平裝",
     "price": 578,
@@ -15176,10 +15163,6 @@
     "商業財經"
    ],
    [
-    "10012202482683278478009",
-    "商業財經"
-   ],
-   [
     "10012117772683278203007",
     "商業財經"
    ],
@@ -15984,10 +15967,6 @@
     "社會科學"
    ],
    [
-    "10012242562683268947003",
-    "藝術設計"
-   ],
-   [
     "10012242562683268946006",
     "藝術設計"
    ],
@@ -16088,10 +16067,6 @@
     "藝術設計"
    ],
    [
-    "10012107272683273069004",
-    "藝術設計"
-   ],
-   [
     "10012010632683258932002",
     "藝術設計"
    ],
@@ -16156,7 +16131,15 @@
     "藝術設計"
    ],
    [
+    "10012015282683261014009",
+    "藝術設計"
+   ],
+   [
     "10012013192683252322007",
+    "藝術設計"
+   ],
+   [
+    "10012107272683266066003",
     "藝術設計"
    ],
    [
@@ -17940,6 +17923,46 @@
     "考試用書"
    ],
    [
+    "10012012142683282656004",
+    "國高中技職考用"
+   ],
+   [
+    "10012012142683282655007",
+    "國高中技職考用"
+   ],
+   [
+    "10012012032683277710001",
+    "國高中技職考用"
+   ],
+   [
+    "10012227022683277805004",
+    "國高中技職考用"
+   ],
+   [
+    "10012011042683271658002",
+    "國高中技職考用"
+   ],
+   [
+    "10012012142683278805003",
+    "國高中技職考用"
+   ],
+   [
+    "10012012142683278800008",
+    "國高中技職考用"
+   ],
+   [
+    "10012012142683278799005",
+    "國高中技職考用"
+   ],
+   [
+    "10012012142683278791009",
+    "國高中技職考用"
+   ],
+   [
+    "10012012142683278787002",
+    "國高中技職考用"
+   ],
+   [
     "10012012142683278786005",
     "國高中技職考用"
    ],
@@ -18004,14 +18027,6 @@
     "國高中技職考用"
    ],
    [
-    "10012022712683255490000",
-    "國高中技職考用"
-   ],
-   [
-    "10012022712683255489004",
-    "國高中技職考用"
-   ],
-   [
     "10012012142683257876000",
     "國高中技職考用"
    ],
@@ -18021,10 +18036,6 @@
    ],
    [
     "10012012142683257859003",
-    "國高中技職考用"
-   ],
-   [
-    "10012022712683255491007",
     "國高中技職考用"
    ],
    [
@@ -18132,14 +18143,6 @@
     "國高中技職考用"
    ],
    [
-    "10012012142683222563003",
-    "國高中技職考用"
-   ],
-   [
-    "10012012142683222562006",
-    "國高中技職考用"
-   ],
-   [
     "10012012032683216091000",
     "國高中技職考用"
    ],
@@ -18165,14 +18168,6 @@
    ],
    [
     "10012012142683213209002",
-    "國高中技職考用"
-   ],
-   [
-    "10012022712683199475002",
-    "國高中技職考用"
-   ],
-   [
-    "10012017492683220897001",
     "國高中技職考用"
    ],
    [
@@ -18217,14 +18212,6 @@
    ],
    [
     "10012012142683194329003",
-    "國高中技職考用"
-   ],
-   [
-    "10012012142683194327009",
-    "國高中技職考用"
-   ],
-   [
-    "10012012142683194326002",
     "國高中技職考用"
    ],
    [
@@ -18325,10 +18312,6 @@
    ],
    [
     "10012012142683169437009",
-    "國高中技職考用"
-   ],
-   [
-    "10012012142683169435005",
     "國高中技職考用"
    ],
    [
@@ -18976,6 +18959,10 @@
     "生活風格"
    ],
    [
+    "10012015932683277802003",
+    "飲食"
+   ],
+   [
     "10012012142683282657001",
     "飲食"
    ],
@@ -19137,10 +19124,6 @@
    ],
    [
     "10012057642683236055006",
-    "飲食"
-   ],
-   [
-    "10012117792683236176008",
     "飲食"
    ],
    [
@@ -19544,6 +19527,10 @@
     "旅遊"
    ],
    [
+    "10012168942683242228005",
+    "旅遊"
+   ],
+   [
     "10012168942683242223000",
     "旅遊"
    ],
@@ -19633,10 +19620,6 @@
    ],
    [
     "10012171212683183387007",
-    "旅遊"
-   ],
-   [
-    "10012043902683182288008",
     "旅遊"
    ],
    [
@@ -20352,15 +20335,15 @@
     "自然科普"
    ],
    [
-    "10012011762683274593003",
-    "電腦"
-   ],
-   [
     "10012016082683274246008",
     "電腦"
    ],
    [
     "10012011762683274591009",
+    "電腦"
+   ],
+   [
+    "10012011762683272564005",
     "電腦"
    ],
    [
@@ -20668,6 +20651,34 @@
     "電腦"
    ],
    [
+    "10012011762683211697009",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683276882006",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683276880002",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683276879006",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683276878009",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683273469002",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683273468005",
+    "動漫畫／圖文"
+   ],
+   [
     "10012150962683269181000",
     "動漫畫／圖文"
    ],
@@ -20844,10 +20855,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012150962683273463000",
-    "動漫畫／圖文"
-   ],
-   [
     "10012150962683273460009",
     "動漫畫／圖文"
    ],
@@ -20885,10 +20892,6 @@
    ],
    [
     "10012023942683284174001",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012023942683284172007",
     "動漫畫／圖文"
    ],
    [
@@ -21052,15 +21055,7 @@
     "動漫畫／圖文"
    ],
    [
-    "10012011762683277526008",
-    "動漫畫／圖文"
-   ],
-   [
     "10012011762683277525001",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012011762683277512001",
     "動漫畫／圖文"
    ],
    [
@@ -21101,10 +21096,6 @@
    ],
    [
     "10012023942683282422005",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012023942683282416004",
     "動漫畫／圖文"
    ],
    [
@@ -21324,10 +21315,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012011762683212268000",
-    "動漫畫／圖文"
-   ],
-   [
     "10012241782683271798005",
     "動漫畫／圖文"
    ],
@@ -21425,10 +21412,6 @@
    ],
    [
     "10012046692683235261002",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012046692683231316003",
     "動漫畫／圖文"
    ],
    [
@@ -21900,6 +21883,10 @@
     "動漫畫／圖文"
    ],
    [
+    "10012011762683270311007",
+    "輕小說"
+   ],
+   [
     "10012171212683242286005",
     "輕小說"
    ],
@@ -22133,10 +22120,6 @@
    ],
    [
     "10012011762683238316006",
-    "輕小說"
-   ],
-   [
-    "10012011762683238311001",
     "輕小說"
    ],
    [
@@ -22940,6 +22923,10 @@
     "輕小說"
    ],
    [
+    "10012012202683274247005",
+    "親子教養"
+   ],
+   [
     "10012013192683265911007",
     "親子教養"
    ],
@@ -22985,10 +22972,6 @@
    ],
    [
     "10012010302683247860002",
-    "親子教養"
-   ],
-   [
-    "10012011042683262034006",
     "親子教養"
    ],
    [
@@ -23448,15 +23431,15 @@
     "青少年"
    ],
    [
+    "1003116042502245",
+    "青少年"
+   ],
+   [
     "1003122422459278",
     "青少年"
    ],
    [
     "1003122422443647",
-    "青少年"
-   ],
-   [
-    "1003122422394690",
     "青少年"
    ],
    [
@@ -23748,7 +23731,7 @@
   ]
  },
  "jellycat": {
-  "fetched": "2026-12-21 15:54",
+  "fetched": "2026-12-21 18:32",
   "source": "https://eu.jellycat.com",
   "items": [
    {
@@ -24074,17 +24057,17 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Peanut ‘Star Student’",
-    "url": "https://eu.jellycat.com/amuseables-peanut-star-student-outfit/",
-    "price": "€30.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4426/123501/A6PSP__75177.1774870019.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Bartholomew Bear 'Alpine'",
     "url": "https://eu.jellycat.com/bartholomew-bear-alpine/",
     "price": "€90.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4537/124643/BARL2SS__78698.1790686723.jpg?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Amuseables Peanut ‘Star Student’",
+    "url": "https://eu.jellycat.com/amuseables-peanut-star-student-outfit/",
+    "price": "€30.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4426/123501/A6PSP__75177.1774870019.jpg?c=1",
     "status": "in"
    },
    {
@@ -24529,13 +24512,6 @@
     "status": "in"
    },
    {
-    "name": "Bashful Luxe Bunny Soother",
-    "url": "https://eu.jellycat.com/bashful-luxe-bunny-soothers/",
-    "price": "€60.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3837/116643/SO4WIL__32999.1727978262.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Amuseables Croque Madame",
     "url": "https://eu.jellycat.com/amuseables-croque-madame/",
     "price": "€42.00",
@@ -24543,17 +24519,17 @@
     "status": "in"
    },
    {
+    "name": "Bashful Luxe Bunny Soother",
+    "url": "https://eu.jellycat.com/bashful-luxe-bunny-soothers/",
+    "price": "€60.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3837/116643/SO4WIL__32999.1727978262.jpg?c=1",
+    "status": "in"
+   },
+   {
     "name": "Amuseables Jellysaucer",
     "url": "https://eu.jellycat.com/amuseables-jellysaucer/",
     "price": "€75.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4418/123108/A2CRAFT__46236.1772468803.jpg?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Amuseables Zapperty Lightning Bolt",
-    "url": "https://eu.jellycat.com/amuseables-zapperty-lightning-bolt/",
-    "price": "€45.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4478/123891/A2BLT__70042.1781272386.png?c=1",
     "status": "in"
    },
    {
@@ -24636,7 +24612,7 @@
   ]
  },
  "eslite_jc": {
-  "fetched": "2026-12-21 15:54",
+  "fetched": "2026-12-21 18:32",
   "source": "誠品線上搜尋服務與商品頁門市庫存",
   "items": [
    {
