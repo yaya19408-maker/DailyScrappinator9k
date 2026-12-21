@@ -1955,7 +1955,8 @@
     "comment": "16 pages, 11 tables. CLiC-it 2026: Twelfth Italian Conference on Computational Linguistics, September 14-16, 2026, Palermo, Italy",
     "abstract": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipeline: the pre-training of a 2.4-billion-parameter base model on 4.4 trillion tokens across three sequential phases; an instruct model obtained via Supervised Fine-Tuning on a curated multilingual mixture of 1.7M instruction-response pairs; and a Vision-Language model trained with a two-stage LLaVA-style recipe spanning general and document VQA, diagram understanding, captioning, and multilingual visual instruction following. A central concern across every stage is licensing compliance: we audit and, where necessary, regenerate training data to exclude content produced by proprietary models whose terms prohibit their use for pre-training, relying only on permissively licensed open-weight models, so that all released checkpoints are suitable for both research and commercial use. Villanova-2B-Base-2603 achieves the highest multilingual benchmark average among open models of comparable size, Villanova-2B-2603 leads all fully open models, and Villanova-2B-VL-2603 constitutes the first European licensing-audited vision-language model at this size. We report the architectural choices, training strategies, and benchmark evaluations for each stage, and release all resulting checkpoints to support transparent reuse and adaptation by the community.",
     "url": "https://arxiv.org/abs/2612.31152",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.31148",
@@ -2008,7 +2009,8 @@
     "comment": "",
     "abstract": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary logits at every cell of the $T \\times U$ alignment lattice, requiring $\\mathcal{O}(BTU(V+H))$ memory, which reaches tens of gigabytes at typical scales. Several operations on these logits, such as the LogSumExp and the logit gradient, are also memory-bandwidth-bound. We introduce FlashTransducer, a family of exact, IO-aware fused kernels for the RNN-T joint network and logit normalisation, which exploit the fact that the loss's dynamic program consumes only three scalars per lattice cell. The deep-fused variant computes the joint network, LogSumExp and logit selection in a single kernel, reducing joint memory to $\\mathcal{O}(BTU)$ at the cost of 33% more GEMM FLOPs from backward recomputation. The shallow-fused variant fuses only the memory-bound operations into the adjacent GEMMs, adding no FLOPs and negligible atomic traffic; its joint network and loss are up to 18% faster than NVIDIA Apex. Combined with memory-aware batch splitting, which decouples joint memory from batch size, shallow-fused matches full-batch Apex training throughput with 33-48% less memory.",
     "url": "https://arxiv.org/abs/2612.31146",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.31145",
@@ -2560,7 +2562,8 @@
     "comment": "Accepted at the 15th International Conference on Learning Representations (ICLR 2027). 52 pages, 9 figures, 35 tables, 6 algorithms, including appendices",
     "abstract": "Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen sparse autoencoder as an edit-specific coordinate system for LoRA optimization. Normalized edit-loss gradients select the smallest bounded latent set covering a target attribution mass; only the edit gradient is routed through this fixed set, while preservation gradients use a separate unmasked pass. On CounterFact, the method retains comparable success to vanilla LoRA (99.6 versus 99.8), improves locality (89.5 versus 63.7), and reduces KL drift (0.16 versus 0.65). Under an objective-matched comparison it gains 7.5 locality points over PCA (95% CI [6.7, 8.3]). It reaches 49.8 exact match and 28.5 micro correct_flip on matched ReCoE and retains 91.8% success after 100 sequential edits, versus 18.2% for MEMIT and 8.4% for vanilla LoRA. Cross-backbone and bypass-path tests support the routing mechanism while delimiting its architectural scope.",
     "url": "https://arxiv.org/abs/2612.31107",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.31106",
@@ -3421,7 +3424,7 @@
     "comment": "",
     "abstract": "Newsrooms are experimenting with audience-facing artificial intelligence (AI), yet little is known about how such applications, for instance, digital journalistic agents, should be designed. We contrast two alternative logics of expectation transfer: interaction transfer, which carries general principles of human-technology interaction, such as humanlike cues raising social presence, over to journalism, and normative transfer, which applies to AI interlocutors the norms audiences hold toward journalism. A survey experiment in the United States, the United Kingdom, and Switzerland (N = 4,062) combined a conjoint task on six agent design attributes with a comparison of a text chatbot and an audiovisual persona. Audiovisual agents were chosen less often than text agents (-4.5 to -8.6 percentage points) and elicited less willingness to interact (Cohen's d -0.15 to -0.62). A persona of a real journalist was favored over an anonymous entity, whereas mood-managing and witty agents were penalized, a pattern more consistent with normative transfer. Audiences appear to want human anchoring rather than human likeness from an audience-facing journalistic AI.",
     "url": "https://arxiv.org/abs/2612.31028",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.31027",
@@ -3452,7 +3455,7 @@
     "comment": "28 pages. Accepted for publication in the Proceedings of the ACM on Management of Data (SIGMOD 2027)",
     "abstract": "Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
     "url": "https://arxiv.org/abs/2612.31027",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.31026",
@@ -4048,7 +4051,7 @@
     "comment": "",
     "abstract": "Aljamiado, Spanish written in Arabic script by the Muslim minorities of late medieval and early modern Iberia, remains difficult for non-specialists to access. Because the Arabic abjad leaves vowels and word boundaries underspecified, rule-based transliteration into Latin script is inherently ambiguous. Due to the lack of a sufficient amount of parallel data, we build synthetic training pairs from early modern Spanish texts, converted into abjad with an expert rule table and a noise model, and evaluate on 823 manually transliterated lines from 16 manuscripts, which we release. We compare a rule-based system, prompted large language models, LoRA-adapted mT5 and ByT5, and a byte-level recurrent model trained from scratch (25.8M parameters). Plain synthetic data does not beat the rule-based system on character error rate (CER, 9.1\\%), but it cuts the word error rate of byte-level models by about 30 points. Writing Aljamiado-specific features into the synthetic data brings byte-level models to 6.0--6.5\\% CER, and feeding them the rule-based output as a second input lowers it to 4.8\\%, below Claude Opus~5.5 (6.2\\%).",
     "url": "https://arxiv.org/abs/2612.30986",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.30975",
@@ -5088,7 +5091,7 @@
     "comment": "",
     "abstract": "Background: Assessing whether behaviour change interventions are delivered as intended is essential to interpreting trials. Large language models (LLMs) could make fidelity assessment scalable, but their reliability is untested. Objective: To develop and evaluate a proof-of-concept pipeline using locally hosted LLMs to score delivery of behaviour change techniques (BCTs) and communication styles, in line with the Behaviour Change Intervention Ontology, and to explore stakeholder views. Methods: We analysed 10 transcribed sessions (5 for development, 5 held out for testing) between men with prostate cancer and exercise professionals from the STAMINA trial. Four BCTs were scored for quality of delivery, with linked communication styles. Two open-weight LLMs (DeepSeek-R1-Distill-Llama-8B, Qwen2-7B-Instruct) ran within a Trusted Research Environment. Scores from several temperatures were combined by majority vote. Positive scores required an automatically checked verbatim quotation. Scores were compared with two trained human raters. Discussion groups explored stakeholder views. Results: On held-out transcripts, agreement with human raters for BCT delivery was 74% (DeepSeek) and 90% (Qwen), versus 75% between raters; for communication styles, 89% and 98%, versus 93%. First-attempt quotations were verbatim in 96.0% (870/906) of cases; all others were corrected on re-prompting, so every positive score rested on verified evidence. Stakeholders were cautiously optimistic but stressed data governance, AI's limits with subtle communication, and human oversight. Conclusions: Locally hosted LLMs can score BCT delivery and communication style at a level comparable to agreement between trained human raters, with every score traceable to the transcript. Larger, more diverse samples, more BCTs and other behaviours are needed before deployment.",
     "url": "https://arxiv.org/abs/2612.30902",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.30897",
@@ -5732,7 +5735,7 @@
     "comment": "",
     "abstract": "A central challenge in unsupervised clustering lies in the heavy dependence of algorithmic performance on hyperparameter configurations. Without external guidance, navigating this parameter selection is non-trivial. Arguably the most crucial choice is the number of clusters $k$, which must be known a priori for many algorithms. Although the optimal $k$ can depend on task-specific factors such as interpretability constraints, it often must be inferred from unlabeled data alone. Solutions to this problem follow two strategies: post-hoc methods that select $k$ from a set of candidate clustering results, and automatic clustering algorithms that determine the number of clusters internally during execution. Existing reviews and benchmarks have focused primarily on post-hoc methods, often evaluating them only on datasets of limited complexity, such as two-dimensional synthetic data. This paper reviews both strategies and evaluates them using an extensive synthetic benchmark that systematically varies essential data-generating factors, complemented by diverse real-world datasets. Our findings demonstrate that no method is universally superior across all data characteristics and that distinct approaches exhibit complementary strengths and weaknesses. Consequently, our analysis provides practical guidance for selecting the most effective $k$-estimation technique, considering specific data properties.",
     "url": "https://arxiv.org/abs/2612.30845",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.30844",
@@ -6237,7 +6240,7 @@
     "comment": "23 pages. Presented at MIRG-ICAIR 2026, International Conference on Artificial Intelligence and Robotics, University of Lagos, Lagos, Nigeria. Reproducibility materials available at https://github.com/dvrvsimi/mac-on-edge-study",
     "abstract": "Floating Point Operations (FLOPs) and Multiply-Accumulate Operations (MACs) are often used as hardware-agnostic measures of neural network efficiency, but represent arithmetic workload instead of the energy implications of execution and data movement. In this paper, the reliability of these proxies is assessed on 43 frozen NNs deployed on a Raspberry Pi 4 and an ESP32-S3. Net board-input energy per inference was estimated using an external INA226 current monitor, repeated-inference windows, and adjacent-idle subtraction. INT8 inference was evaluated across both platforms, with FP32 inference additionally evaluated on the Raspberry Pi. 258 and 129 valid trials were produced on Raspberry Pi and ESP32-S3 respectively. For the primary CIFAR-10 and Speech Commands near-MAC pairs, depthwise models consumed 49.5% and 44.8% more energy on the Raspberry Pi and 82.4% and 88.9% more on the ESP32-S3, respectively, than their standard-convolution counterparts in INT8. For both platforms, measured latency was more strongly correlated with energy than all of the static predictors selected. These results demonstrate that MACs characterize broad energy scaling within a fixed deployment configuration but do not reliably capture energy differences between structurally distinct models across the tested platforms and runtimes.",
     "url": "https://arxiv.org/abs/2612.30823",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.30822",
@@ -6468,7 +6471,7 @@
     "comment": "15 pages, 6 figures, 13 tables. Accepted for publication in Applied Sciences (MDPI), Special Issue \"Research and Applications of Artificial Neural Network\"",
     "abstract": "Studies on SDSS galaxy classification have explored multiple image classification strategies, such as different CNN-based approaches, with increasing levels of detail. However, research in astronomy using CNNs faces several limitations, including a frequent reliance on large pretrained architectures, which require substantial computational resources. In addition, these models tend to achieve extremely low accuracy for similar and underrepresented classes, such as cigar-shaped and edge-on galaxies, which negatively impacts overall model performance. To address these challenges, we propose a hierarchical CNN framework structurally aligned with the data distribution of the Galaxy Zoo 2 (GZ2) dataset. First, a discriminator model predicts the most general morphology, which is then used to determine more detailed classes through two specialized submodels. On the five-class GZ2 task, the framework reaches 96.4% overall accuracy and an F1 score of 0.93 for the underrepresented cigar-shaped class. It outperforms a flat CNN of equal capacity (94.0% and 0.87) and is competitive with a retrained pretrained hierarchical model (97.1% and 0.92), with 2.6 times fewer operations and CPU or GPU training. While developed for galaxy morphology classification, the proposed hierarchical framework (discriminator + specialized models) could be applicable to other image classification problems with a similar hierarchical label structure, although this has not been tested here.",
     "url": "https://arxiv.org/abs/2612.30806",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.30801",
@@ -6613,7 +6616,7 @@
     "comment": "",
     "abstract": "The General Transit Feed Specification (GTFS) is a standard for publishing public transport data, used by transit agencies, researchers, and third-party applications worldwide. Existing semantic representations, most notably LinkedGTFS, demonstrate the potential of RDF-based publication and have subsequently been used by resources such as GTFS-Madrid-Bench. However, LinkedGTFS primarily focuses on translation into an RDF vocabulary rather than the formalisation of the specification semantics. This paper presents a dual-profiled ontology for GTFS, comprising both OWL 2 DL and OWL 2 RL artefacts. The OWL 2 DL variant provides an expressive and formally grounded conceptualisation of the specification, modelling explicit entities, implicit concepts, and documented constraints. We check consistency with HermiT and demonstrate how the ontology can be used to reveal ambiguities in the documentation. To support scalable reasoning over large GTFS datasets, we additionally provide a derived OWL 2 RL variant and accompanying Datalog rules for efficient materialisation. We evaluate this variant through a suite of 80 SPARQL queries. Mappings to LinkedGTFS are declared using SKOS, and we use atomic decomposition to evaluate the structural evolution from the previous work. This work provides a foundation for the development of GTFS knowledge graphs and further research into automated reasoning over public transport data.",
     "url": "https://arxiv.org/abs/2612.30787",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.30779",
@@ -6970,7 +6973,7 @@
     "comment": "20 pages, 1 figure. An earlier version was presented at the IV Seminario Iberoamericano de Ética Tecnológica (Granada, Spain, June 2026). The manuscript has been submitted for consideration as a chapter in an edited volume",
     "abstract": "The increasing automation of academic writing raises ethical and epistemic questions that extend beyond conventional concerns about plagiarism and authorship. Revisiting the concept of meta-authorship introduced in 2016, this chapter examines its relationship to the more recent Senior Author Analogy and argues that the emergence of prompt engineering invites us to reconsider the nature of epistemic participation in the production of academic texts. Even if researchers can legitimately claim authorship of AI-generated papers, questions remain concerning the intellectual capacities traditionally cultivated through writing. Drawing on philosophical reflections on the relationship between writing and thinking, the chapter explores the possible implications of AI-mediated textual production for the acquisition and intergenerational transmission of epistemic competences. It also examines two emerging challenges - data leakage and large language model (LLM) collapse - that may affect the attribution of intellectual contributions and the preservation of epistemic diversity. The chapter argues for a broader understanding of the ethics of AI-generated academic texts, extending beyond authorship to the conditions under which knowledge and understanding are produced.",
     "url": "https://arxiv.org/abs/2612.30748",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.30745",
@@ -7692,7 +7695,7 @@
     "comment": "11 pages (6 pages main text including references + 5 pages appendix), 7 figures, 8 tables",
     "abstract": "Unified omni-modal language models store dense audio streams and sparse video frames in a shared key-value (KV) cache. Existing training-free compressors only prune cached tokens and cannot recover missed visual details. Across three model generations, white-box probes and random-eviction controls reveal the bottleneck: audio tokens occupy 61.9% to 77.8% of audio-visual slots and proportionally crowd out visual attention. To reverse this trade-off, we propose OmniRefill, a training-free framework for active KV budget reallocation. OmniRefill drops low-importance audio tokens in place, refills freed slots with dense local frames in monotonic order, and merges global and local predictions via inverse-entropy fusion. Across three benchmarks, OmniRefill surpasses full-KV accuracy at 0.835x active KV and gains +4.52 points on long videos using only 0.449x KV. It also outperforms three recent omni-modal compressors across all twelve matched-budget settings and accelerates a 30B MoE cascade by 1.42x-1.73x with comparable accuracy.",
     "url": "https://arxiv.org/abs/2612.30684",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.30683",
@@ -8521,7 +8524,8 @@
     ],
     "comment": "",
     "abstract": "Does an agentic design improve the opera- tional performance of an LLM-based customer- support voicebot, and at what cost? Field evi- dence is thin. We answer in production, with a two-week A/B test at IKEA in Australia, Italy, and Sweden. It compares a flow-based baseline, which follows predefined steps, with an agen- tic rebuild in which a language model decides which tool to use at each step. The agentic pipeline lifts the recorded containment rate, the share of calls that end without a handover, er- ror, early hang-up, or repeat contact within 30 minutes, by +148% overall (p<.001), with in- creases in every market. The trade-offs: repeat contact within 30 minutes is 20% higher, me- dian interactions run 67% longer, and median backend response time increases by 110%. A separate cost analysis of the revised combined- judge design finds an agentic turn about 40% cheaper than a flow-based topic turn, but con- versations contain more turns, so model cost per conversation is about 1.8 times as high. The agentic deployment is thus associated with higher containment; whether it improves cus- tomer resolution remains open. Results are relative changes only.",
-    "url": "https://arxiv.org/abs/2612.30628"
+    "url": "https://arxiv.org/abs/2612.30628",
+    "figure": ""
    },
    {
     "id": "2612.30626",
@@ -8545,7 +8549,8 @@
     ],
     "comment": "8 pages, 4 figures, 5 tables. Project page and videos: https://jkyovo.github.io/PhyRes",
     "abstract": "A humanoid commanded into a perfectly balanced single-leg pose can still fall: the compliant whole-body controller that tracks the command never reaches it, but sags under gravity and carries the executed center of mass (CoM) off the stance foot. We argue that the command that keeps the executed robot balanced is neither the kinematic pose targeted by retargeters nor the executed state imitated by distillation-based methods, but a pre-compensated command that deliberately biases the reference against controller sag. We learn this command as a lightweight residual (PhyRes, +104k parameters) on top of a frozen causal kinematic retargeter, leaving the downstream controller untouched. A balance head is trained by short-horizon backpropagation through a frozen world model of the controller, whose zero-order bias is periodically re-anchored to physics rollouts; self-collisions are then resolved in a second stage with balance weights frozen. Across six simulation suites, PhyRes cuts walking slip by up to 59.5% and severe self-collisions by over 50x while preserving human motion fidelity and streaming at > 100 Hz on a CPU, matches or improves upon offline trajectory optimization, and transfers zero-shot to three unseen reinforcement-learning controllers, two public motion datasets, and a physical humanoid, where it completes 7/7 single-leg balance trials (4/4 untethered) on a motion that makes the kinematic baseline fall.",
-    "url": "https://arxiv.org/abs/2612.30626"
+    "url": "https://arxiv.org/abs/2612.30626",
+    "figure": ""
    },
    {
     "id": "2612.30625",
@@ -8573,7 +8578,8 @@
     ],
     "comment": "3 pages, 3 figures, accepted to OFC 2027",
     "abstract": "We show that nonlinear DWDM-induced DAS noise-floor penalties in a 75 km three-ROADM network are larger in counter-propagation, contrary to DAS-induced DWDM impairments, and exhibit a strong dependence on per-channel power and channel count.",
-    "url": "https://arxiv.org/abs/2612.30625"
+    "url": "https://arxiv.org/abs/2612.30625",
+    "figure": ""
    },
    {
     "id": "2612.30624",
@@ -8605,7 +8611,8 @@
     ],
     "comment": "",
     "abstract": "Replacing an arm or gripper can change both the policy's view of the scene and the motion produced by a command. Yet, observations and commands recorded during a robot's own movements reveal how its hardware looks and moves, even if they are task agnostic. We introduce CrossTTT, which uses these records to adapt a pretrained robot policy without downstream task demonstrations. The policy conditions perception and action on a low-dimensional representation of the embodiment. We meta-train the update rule across tasks. For each training robot, we update its embodiment representation by predicting recorded commands from observed transitions. The adapted policy's action-prediction error on separate data from the same robot supervises the update rule. At deployment, we optimize the new robot's representation with all network weights frozen, then hold it fixed during task execution. We evaluate on CrossTTT-Bench, a new benchmark covering 60 pairings of ten arms and six grippers across 11 simulated manipulation tasks. Four updates take 1.14 seconds for eight instances on 8 RTX 5090 GPUs. With an unseen arm and a familiar gripper, closed-loop success rises from 47.73% to 62.12%. Project page: https://crossttt.github.io/",
-    "url": "https://arxiv.org/abs/2612.30624"
+    "url": "https://arxiv.org/abs/2612.30624",
+    "figure": "https://arxiv.org/html/2612.30624/2612.30624v1/teaser.png"
    },
    {
     "id": "2612.30622",
@@ -8634,7 +8641,8 @@
     ],
     "comment": "",
     "abstract": "Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of object motion to control inputs and potentially leading to unreliable gradients for policy optimization. To address this challenge, we propose TacMimic, an MBRL algorithm that learns dexterous hand-object tracking policies through a tactile-aware differentiable world model. We find that tactile signals, particularly local contact force vectors, help the world model more accurately capture the sensitivity of object motion to control inputs. Motivated by this finding, we design a structured tactile encoder that integrates regional contact features across fingers and the palm. The world model jointly predicts motion and contact forces, recursively propagating predicted contact states through imagined rollouts for policy optimization. Crucially, TacMimic leverages tactile information exclusively during training, eliminating the need for tactile sensing at deployment. We evaluate TacMimic on a challenging continuous pen-spinning task in both simulation and the real world. Experimental results demonstrate that TacMimic outperforms a leading MBRL baseline, reducing the mean object center position error by 52.5% and the mean axis angular error by 39.9% across 17 initial placements in simulation. Further analysis reveals that TacMimic achieves more accurate one-step motion predictions and action Jacobian estimates. In a zero-shot deployment on a Wuji Hand~2, TacMimic successfully completes 23 consecutive rotations without any tactile feedback.",
-    "url": "https://arxiv.org/abs/2612.30622"
+    "url": "https://arxiv.org/abs/2612.30622",
+    "figure": "https://arxiv.org/html/2612.30622/2612.30622v1/method.png"
    },
    {
     "id": "2612.30616",
@@ -8666,7 +8674,8 @@
     ],
     "comment": "",
     "abstract": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and unsupported claims; it evaluates what agents write, not their internal states. Across four models, errors vary by model and change type; even explicitly reported changes are sometimes misdescribed. To test whether detected errors hinder progress, we resume execution from identical states and histories, with and without a message describing a selected unreported or misreported change. The intervention improves reporting accuracy for the selected changes and increases aggregate level attainment in both Qwen3.8-Max and Opus5, consistent with the diagnosed errors having limited progress at some of the tested points. Code and data are available at https://github.com/third-intelligence/THIRD-ARC.",
-    "url": "https://arxiv.org/abs/2612.30616"
+    "url": "https://arxiv.org/abs/2612.30616",
+    "figure": "https://arxiv.org/html/2612.30616/2612.30616v1/rq1_profiles_examples_real.png"
    },
    {
     "id": "2612.30614",
@@ -8692,7 +8701,8 @@
     ],
     "comment": "13 pages, 7 figures, 9 tables",
     "abstract": "Long-term electrocardiogram (ECG) monitoring with skin electrodes causes discomfort, whereas frequency-modulated continuous-wave (FMCW) radar can reconstruct the ECG without skin contact. However, body motion easily corrupts the weak cardiac component of the radar signal, and an erroneous reconstruction can look as plausible as a correct one. In this article, we propose a reliability-aware contactless ECG monitoring method, which outputs a continuous ECG together with a calibrated reliability for each second. An end-to-end dual-branch network reconstructs the ECG waveform and detects heartbeats directly from raw radar signals, with a front end that tracks the chest frame by frame and samples multiple points on the chest, and a beat branch that reads the features of the waveform branch to decouple heartbeat detection from waveform reconstruction. Following the beat-by-beat comparison used for medical devices, the detection confidence, missed-beat evidence, and interval deviation in the network's outputs are combined into the probability that each second is reliable. Experiments on seven healthy subjects sitting still or leaning forward give median correlations with the reference ECG of 0.940 and 0.858, respectively. Without body motion, the per-second accuracy is 99.8%, and all erroneous seconds lie among the 5% of these seconds with the lowest reliability. With body motion, the seconds with a reliability of at least 0.9, about 40% of them, reach an accuracy of 98.7%. These results show that the proposed method enables stable ECG monitoring in recordings that include body motion, and that its per-second reliability identifies the erroneous seconds.",
-    "url": "https://arxiv.org/abs/2612.30614"
+    "url": "https://arxiv.org/abs/2612.30614",
+    "figure": "https://arxiv.org/html/2612.30614/2612.30614v1/fig/jia1.png"
    },
    {
     "id": "2612.30613",
@@ -8719,7 +8729,8 @@
     ],
     "comment": "",
     "abstract": "We study how to learn offline a small subset of transmit--receive beam pairs that can be shared across users. Our approach is motivated by the observation that, even when the optimal beam pair varies across users, the same pair can be near-optimal for many of them. Our goal is to minimize the subset size while ensuring that, for a new user, the subset contains a beam pair whose gain is within $ε$ dB of the full codebook optimum with probability at least $1-δ$. We rank beam pairs offline using historical channel data and use conformal calibration to determine the subset size. We establish finite-sample coverage guarantees and derive bounds on the learned subset size. Once deployed, the same subset is probed for every user, requiring neither user-specific side information nor online model inference. In a 28-GHz DeepMIMO study, probing a shared subset of 58 beam pairs with noiseless pilots identified a 1 dB-near-optimal beam pair for 95% of test users, using 98.6% fewer pilots per user than exhaustive search. With noisy pilots at a reference signal-to-noise ratio (SNR) of 10 dB, the same subset yielded such a pair in 63.0% of trials, compared with 53.5% for exhaustive search.",
-    "url": "https://arxiv.org/abs/2612.30613"
+    "url": "https://arxiv.org/abs/2612.30613",
+    "figure": "https://arxiv.org/html/2612.30613/2612.30613v1/figures/near_optimal_pair_frequency.png"
    },
    {
     "id": "2612.30612",
@@ -8747,7 +8758,8 @@
     ],
     "comment": "Accepted in ICPRAM 2027 (the 16th International Conference on Pattern Recognition Applications and Methods)",
     "abstract": "Accurate prediction of chaotic mechanical systems is central to scientific simulation, yet remains difficult because small state errors amplify rapidly, interactions are structured and state-dependent, and generic neural predictors often violate energy consistency. We propose \\emph{Edge-Aware Constrained Graph Hamiltonian Networks (ECGHN)}, a Hamiltonian graph-learning framework that represents physical components as nodes and models pairwise couplings through directed, edge-aware message passing. ECGHN encodes relative displacements for the gravitational three-body problem and angular differences for a real experimental double pendulum, aggregates interactions with sender and receiver incidence matrices, and adds an explicit energy-loss term to regularize the learned dynamics. We evaluate ECGHN on Runge-Kutta (RK4) generated three-body trajectories and real double-pendulum measurements against Hamiltonian Neural Networks (HNN), Hamiltonian Graph Networks (HGN), and HNN-Transformer baselines using different evaluation metrics. The results show that ECGHN improves position prediction and substantially reduces energy error on both chaotic tasks. Ablations further analyze the effect of conservation regularization strength and activation choice. These findings indicate that edge-aware Hamiltonian message passing can improve chaotic dynamics prediction and motivate future work on stronger conservation guarantees and structure-preserving extensions.",
-    "url": "https://arxiv.org/abs/2612.30612"
+    "url": "https://arxiv.org/abs/2612.30612",
+    "figure": "https://arxiv.org/html/2612.30612/2612.30612v1/Model.png"
    },
    {
     "id": "2612.30611",
@@ -8779,7 +8791,8 @@
     ],
     "comment": "Accepted to KDD 2027",
     "abstract": "LLM unlearning aims to remove sensitive or copyrighted knowledge introduced during pretraining without full retraining. However, prior work shows that limited post-unlearning updates may recover supposedly forgotten content. We investigate the mechanism behind this reversibility by tracing target-related signals across layers during generation. Our analysis reveals a clear rise-and-fall pattern in late layers: the target signal builds through late-intermediate layers and peaks just before the final layer, only to be sharply suppressed at the final decoding step. This superficial unlearning effect exposes an inference-time recovery channel. Motivated by this abrupt reversal, we introduce Inter-Layer Guidance Decoding (IGD), which recovers target information by reusing pre-suppression evidence at inference time without parameter updates. We further observe a central-concept recall pattern, with shared target-related concepts emerging in intermediate layers. Building on this observation, we introduce IGD with Concept Injection (IGD-CI) to amplify the intermediate signal and further improve recovery. Experiments across three benchmarks and diverse unlearning paradigms show gains of up to 13.6 percentage points for IGD-base and a further 27.3 points for IGD-CI on Harry Potter. Strong results on TOFU and WMDP support layer-wise inference-time recovery as a practical attack surface for LLM unlearning.",
-    "url": "https://arxiv.org/abs/2612.30611"
+    "url": "https://arxiv.org/abs/2612.30611",
+    "figure": "https://arxiv.org/html/2612.30611/2612.30611v1/intro.png"
    },
    {
     "id": "2612.30606",
@@ -8805,7 +8818,8 @@
     ],
     "comment": "",
     "abstract": "We introduce information-enhanced Stackelberg security games, a framework for choosing security controls using observations about an attacker's state. The defender commits to a sensor and a conditional plan for purchasing controls, while the attacker selects its continuation after observing the deployed protection. We model sensors as channels and interpret their contribution using Quantitative Information Flow. Under a Bayesian risk model and for a fixed feasible set of protective portfolios, the reduction in optimal expected risk is precisely the additive leakage associated with the defender's gain function. The miracle theorem bounds a sensor's possible benefit, Blackwell ordering provides a sufficient condition for sensor dominance, and channel composition combines multiple sensors. We also distinguish this setting from sequential intervention, where purchases between observations may change the continuation problem. For the attack-graph class considered here, we provide a mixed-integer linear programming formulation with report-dependent controls and shared disruption costs. We evaluate the framework in a containerised model of collaborating machine-learning services, covering data disclosure, model tampering and unauthorised compute allocation. Experiments with local language-model agents demonstrate that under the same disruption budget, sensor-informed portfolios reduce risk compared with protections without sensor information. We verify that the controls enforce the restrictions represented in the attack graph and show that capable autonomous agents achieve the predicted attack success. Less capable agents behave as boundedly rational attackers, failing to exploit some available paths. Finally, we compare alternative decision procedures against the MILP optimum. Some heuristics achieve near-optimal protection, while others leave greater exposure.",
-    "url": "https://arxiv.org/abs/2612.30606"
+    "url": "https://arxiv.org/abs/2612.30606",
+    "figure": "https://arxiv.org/html/2612.30606/2612.30606v1/case-study-new-3.png"
    }
   ],
   "cat_names": {
