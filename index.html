@@ -308,9 +308,9 @@ const CAR_PITCH=250,CAR_WHEEL=.3; // CAR_WHEEL：滾輪靈敏度，數字越小�
  g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);
  // 點擊卡片開商品頁；拖曳後放開不算點擊
  g.addEventListener('click',e=>{if(CAR.moved>5&&e.target.closest('.card'))e.preventDefault()},true);
- // 滑鼠在輪播上捲動：往上捲卡片往左移，往下捲往右移
+ // 滑鼠在輪播上捲動：往上捲卡片往右移，往下捲往左移
  g.addEventListener('wheel',e=>{const dy=e.deltaMode===1?e.deltaY*30:e.deltaMode===2?e.deltaY*g.clientHeight:e.deltaY;
-   const dx=e.deltaMode===1?e.deltaX*30:e.deltaX,v=Math.abs(dy)>=Math.abs(dx)?-dy:dx;if(!v)return;
+   const dx=e.deltaMode===1?e.deltaX*30:e.deltaX,v=Math.abs(dy)>=Math.abs(dx)?dy:dx;if(!v)return;
    e.preventDefault();CAR.vel=0;CAR.goal+=v*CAR_WHEEL;hold()},{passive:false});
  g.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();
    CAR.vel=0;CAR.goal+=(e.key==='ArrowRight'?1:-1)*unit();hold()});

@@ -375,30 +375,78 @@ def parse_eslite_product(page, url):
     }
 
 
-def fetch_eslite(cats, limit, delay, per_cat=0):
-    """cats 為分類代號清單。per_cat > 0 時改為逐一讀中文書各主類別頁，每類先取最新 per_cat 本，
-    其餘留在 pending（[商品代號, 類別]），往下捲時再補。"""
-    ids, pending = [], []
-    groups = [(f"2/{cid}", name) for cid, name in BOOK_CATS] if per_cat else [(c, "") for c in cats]
-    for cat, name in groups:
-        path = f"/category/{cat}" if "/" in cat else f"/category/1/{cat}"
-        log(f"誠品：讀分類頁 {path}")
-        page = fetch_page(ESLITE + path, delay, lambda b: bool(re.search(r"/product/\d{18,}", b)))
-        found = []
-        for pid in re.findall(r'/product/(\d{18,})', page):
-            if pid not in found and pid not in [i for i, _ in ids]:
-                found.append(pid)
-        # 貨碼（id 後 13 碼）大致隨建檔時間遞增；先取較新的再抓明細
-        found.sort(key=lambda p: p[-13:], reverse=True)
-        if per_cat:
-            ids += [(pid, name) for pid in found[:per_cat]]
-            pending += [[pid, name] for pid in found[per_cat:]]
+ATHENA_API = "https://athena.eslite.com/api"   # 誠品線上網頁自己用的資料服務（robots.txt：Allow: /api/）
+ATHENA_DELAY = 1.0   # 資料服務每次請求間隔秒數
+_TREE = {}
+
+
+def eslite_leaves(cid, delay):
+    """分類代號底下的第 3 層分類。誠品書單只掛在第 3 層，第 1、2 層直接查會是 0 本。"""
+    if not _TREE:
+        tree = get_json(f"{ATHENA_API}/v1/categories", delay)
+        nodes = tree if isinstance(tree, list) else (tree.get("data") or tree.get("categories") or [])
+        def walk(ns):
+            for n in ns or []:
+                if isinstance(n, dict) and "id" in n:
+                    _TREE[str(n["id"])] = n
+                    walk(n.get("children"))
+        walk(nodes)
+        log(f"誠品：分類樹 {len(_TREE)} 個節點")
+    node = _TREE.get(str(cid))
+    if not node:
+        return [str(cid)]
+    out = []
+    def walk3(n):
+        kids = [k for k in n.get("children") or [] if isinstance(k, dict)]
+        if int(n.get("depth") or 0) >= 3 or not kids:
+            out.append(str(n["id"]))
         else:
-            ids += [(pid, "") for pid in found]
+            for k in kids:
+                walk3(k)
+    walk3(node)
+    return out
+
+
+def eslite_list(cid, n, delay):
+    """第 3 層分類最新上架的 n 本（依出版日期新到舊）。"""
+    q = urllib.parse.urlencode({"page_no": 1, "sort_type": "date", "sort_order": "desc",
+                                "page_size": n, "is_available": "true"})
+    return (get_json(f"{ATHENA_API}/v1/categories/{cid}/products?{q}", delay) or {}).get("products") or []
+
+
+def fetch_eslite(cats, limit, delay, per_cat=0):
+    """per_cat > 0：中文書各主類別（BOOK_CATS）各取最新 per_cat 本；否則從 cats 各分類合計取最新 limit 本。
+    其餘留在 pending（[商品代號, 類別]），往下捲時再補。出版日期晚於今天的預購書不列。"""
+    delay = max(ATHENA_DELAY, 0) if delay else 0
+    today = dt.datetime.now(TZ).strftime("%Y-%m-%d")
+    groups = [(cid, name) for cid, name in BOOK_CATS] if per_cat else [(c.split("/")[-1], "") for c in cats]
+    n = per_cat or limit
+    ids, pending, seen = [], [], set()
+    pool_all = []
+    for cid, name in groups:
+        if host_of(ATHENA_API) in BLOCKED:
+            break
+        leaves = eslite_leaves(cid, delay)
+        log(f"誠品：{name or cid}，{len(leaves)} 個子分類")
+        pool = []
+        for leaf in leaves:
+            if host_of(ATHENA_API) in BLOCKED:
+                break
+            for c in eslite_list(leaf, n, delay):
+                g, d = str(c.get("guid") or ""), str(c.get("manufacturer_date") or "")[:10]
+                if g and g not in seen and (not d or d <= today):
+                    seen.add(g)
+                    pool.append((d, g))
+        pool.sort(reverse=True)
+        if per_cat:
+            ids += [(g, name) for _, g in pool[:per_cat]]
+            pending += [[g, name] for _, g in pool[per_cat:]]
+        else:
+            pool_all += pool
     if not per_cat:
-        ids.sort(key=lambda x: x[0][-13:], reverse=True)
-        pending = [[pid, ""] for pid, _ in ids[limit:]]
-        ids = ids[:limit]
+        pool_all.sort(reverse=True)
+        ids = [(g, "") for _, g in pool_all[:limit]]
+        pending = [[g, ""] for _, g in pool_all[limit:]]
     return fetch_eslite_products(ids, delay), pending
 
 
@@ -408,21 +456,50 @@ def tag_subject(book, cat):
     return book
 
 
+def _names(v):
+    return [x.strip() for x in re.split(r"[、,，;；/]", v or "") if x.strip()]
+
+
+def eslite_book(info, guid):
+    spec = {s.get("tag"): re.sub(r"^\w+:", "", str(s.get("name") or "")).strip()
+            for s in info.get("product_specifications") or [] if isinstance(s, dict)}
+    prices = [int(float(info[k])) for k in ("final_price", "retail_price") if info.get(k)]
+    photos = sorted([p for p in info.get("photos") or [] if isinstance(p, dict)], key=lambda p: p.get("position") or 0)
+    cover = (photos[0].get("large_path") or photos[0].get("original_path")) if photos else ""
+    return {
+        "id": guid,
+        "title": (info.get("name") or "").strip(),
+        "authors": _names(info.get("author")), "translators": _names(info.get("translator")),
+        "illustrators": _names(info.get("painter")),
+        "publisher": (info.get("supplier") or "").strip(),
+        "published": str(info.get("manufacturer_date") or "")[:10],
+        "language": spec.get("language", ""),
+        "subject": (info.get("level3_name") or "").strip(),
+        "format": "電子書" if info.get("is_ebook") else "紙本",
+        "binding": spec.get("coverType", ""),
+        "price": min(prices) if prices else None,
+        "list_price": max(prices) if prices else None,
+        "isbn": info.get("isbn13") or "",
+        "cover": img_url(cover),
+        "url": f"{ESLITE}/product/{guid}",
+    }
+
+
 def fetch_eslite_products(pids, delay):
-    """pids：商品代號，或 (代號, 類別)。"""
+    """pids：商品代號，或 (代號, 類別)。明細來自誠品線上的商品資料服務。"""
+    delay = max(ATHENA_DELAY, 0) if delay else 0
     books = []
     for pid in pids:
         pid, cat = (pid if isinstance(pid, (list, tuple)) else (pid, ""))
-        url = f"{ESLITE}/product/{pid}"
-        log(f"  商品 {pid}")
-        if host_of(url) in BLOCKED:
+        if host_of(ATHENA_API) in BLOCKED:
             break
-        page = fetch_page(url, delay, lambda b: "ISBN" in b or "出版日期" in b)
-        if page:
+        log(f"  商品 {pid}")
+        info = get_json(f"{ATHENA_API}/v1/products/{pid}?datetime={dt.datetime.now(TZ).strftime('%Y%m%d%H%M%S')}", delay)
+        if info and info.get("name"):
             try:
-                books.append(tag_subject(parse_eslite_product(page, url), cat))
+                books.append(tag_subject(eslite_book(info, str(pid)), cat))
             except Exception as e:
-                log(f"  解析失敗 {pid}: {e}")
+                log(f"  解析失敗 {pid}: {e!r}")
     books.sort(key=lambda b: b["published"] or "", reverse=True)
     return books
 
@@ -652,7 +729,7 @@ def _run_fetch(a, progress):
     def do_eslite():
         cats = [c.strip() for c in a.eslite_cats.split(",") if c.strip()]
         books, pending = fetch_eslite(cats, a.eslite_limit, a.delay, a.eslite_per_cat)
-        return {"fetched": now, "source": "誠品線上分類頁與商品頁", "items": books, "pending": pending,
+        return {"fetched": now, "source": "誠品線上資料服務（athena.eslite.com）", "items": books, "pending": pending,
                 "categories": [n for _, n in BOOK_CATS]}
 
     def do_jellycat():
