@@ -91,7 +91,8 @@
     "comment": "",
     "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
     "url": "https://arxiv.org/abs/2612.41455",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41454",
@@ -1053,7 +1054,8 @@
     "comment": "15 pages, 1 figure",
     "abstract": "Li and Gambhir recently announced that satisfiability of word equations with length constraints is undecidable. We give an alternative proof that aims to be more intuitive and not reliant on computer calculations. It has three steps: (a) We consider a \"Euclidean algorithm\" Euc3 that, given a triple $\\mathbf{v}$ of positive integers, repeatedly subtracts the smallest entry from the other two until an entry becomes zero (ties are broken by choosing the leftmost minimum). We define $P_{\\mathrm{Euc3}}(\\mathbf{v},h)$ as the predicate that holds exactly when Euc3 returns $(h,0,0)$ on input $\\mathbf{v}$. (b) Following Castelli, Mignosi and Restivo, we show that $P_{\\mathrm{Euc3}}$ is the length abstraction of a word equation with length constraints, over an alphabet of at least two symbols. (c) We show that existential Presburger arithmetic ($\\exists$PA) extended by $P_{\\mathrm{Euc3}}$ defines multiplication. We first prove a general result on undecidability of $\\exists$PA expanded with the ordinary divisibility predicate and a sparse divisibility predicate, which restricts the quotient to an infinite sparse set $Λ$. Taking $Λ$ to be the set of Tribonacci numbers, we then define both predicates using $P_{\\mathrm{Euc3}}$.",
     "url": "https://arxiv.org/abs/2612.41401",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41400",
@@ -1196,7 +1198,8 @@
     "comment": "In Proceedings ThEdu'25/'26, arXiv:2612.39040",
     "abstract": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
     "url": "https://arxiv.org/abs/2612.41392",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41391",
@@ -1222,7 +1225,8 @@
     "comment": "In Proceedings ThEdu'25/'26, arXiv:2612.39040",
     "abstract": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
     "url": "https://arxiv.org/abs/2612.41391",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41388",
@@ -1248,7 +1252,8 @@
     "comment": "In Proceedings ThEdu'25/'26, arXiv:2612.39040",
     "abstract": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL. It offers powerful proof automation (among a plethora of other features). Ordinarily, this is a strong advantage of Isabelle in its use as a tool. However, at the same time it presents a challenge for teaching its use in formalising mathematics: powerful automation can easily obscure the basic underlying mechanics of a proof assistant, and thus lead a beginner's still-developing understanding astray. Likewise, Isabelle's version of HOL has evolved significantly compared to the original to the formulation it inherited from the formulations of Church's Simple Types through Gordon's HOL, so referring to standard literature when discussing the behaviour of Isabelle/HOL can sometimes raise more questions than it will answer. To address both these issues, we introduce MiniHOL, a smaller, readable-for-beginners version of the relevant low-level theory development in the actual object logic implemented in Isabelle/HOL's core theory HOL.thy, and report on its initial use in teaching and answering unexpected questions from students.",
     "url": "https://arxiv.org/abs/2612.41388",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41386",
@@ -1276,7 +1281,8 @@
     "comment": "In Proceedings ThEdu'25/'26, arXiv:2612.39040",
     "abstract": "Waterproof is a proof assistant-based educational tool that is intended to help students with acquiring the skills of producing and writing mathematical proofs. This article analyzes the handwritten proofs by students who worked with Waterproof in terms of proof structure, comparing them with the proofs of those who did not use the software. The notion of proof structure is operationalized by means of a coding scheme that combines the concepts of proof framework and logical deduction rules to label the individual steps in a proof according to their role in the structure. Students who used Waterproof were shown to more often introduce their variables and to more often signpost their proofs. The results also exposed that they were more likely to omit a specific logical step, which was addressed in a successive version of the tool thanks to this research. Overall, the results suggest that students become skilled in the particular type of behavior that gets trained with the educational software.",
     "url": "https://arxiv.org/abs/2612.41386",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41384",
@@ -1302,7 +1308,8 @@
     "comment": "In Proceedings ThEdu'25/'26, arXiv:2612.39040",
     "abstract": "The use of Large Language Models (LLMs) is increasing in educational settings. This includes applications such as the creation of teaching material, assistance with assignments, or solving exercises. At the same time these new possibilities bring new challenges in regards to the understanding of the capabilities of LLMs for solving exercises directly. To gather insights on how efficiently LLMs can solve our coursework, we developed a set of questions from our Bachelor's course Formal Models, which we give to different LLMs to solve. The responses are manually evaluated using five criteria we developed that not only take into account the final result, but also intermediate steps and the exhibited understanding of a given task. With this work we give a first overview over what some simple models without vision capabilities can solve. Additionally, we want to highlight some interesting results from our analysis of the responses. Some of the results are presented on an interactive website, where one can compare results between models and question types. Learning what can be \"out-sourced\" to LLMs is critical in adjusting our coursework, letting us adapt our course design, and improve our teaching overall.",
     "url": "https://arxiv.org/abs/2612.41384",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41380",
@@ -1329,7 +1336,8 @@
     "comment": "In Proceedings ThEdu'25/'26, arXiv:2612.39040",
     "abstract": "In German secondary education, students' exposure to proof-writing is typically limited to simple term rewriting, informal arguments, and the use of computer algebra systems. The Deutsche SchuelerAkademie is a program offering intensive academic level summer courses to secondary-school students in their final two years before graduation. Within this context, a course aimed at teaching students the basics of Isabelle/HOL was conducted, culminating in the formalization of the students' own correctness proof of the RSA cryptosystem. The authors participated in this course, one as a student and the other as an instructor. In this paper, we describe the aims and the framework of the course as well as the resulting curriculum. Furthermore, we discuss the difficulties faced by the students and how these were addressed. Finally, we reflect on the students' achievements and possibilities for further improvement.",
     "url": "https://arxiv.org/abs/2612.41380",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41375",
@@ -2388,7 +2396,8 @@
     "comment": "6 pages, published in IEEE WiPDA 2026",
     "abstract": "The metal-oxide-semiconductor capacitor (MOSCAP) is one of the most extensively studied and well-understood devices in semiconductor physics, especially for silicon (Si). However, practical MOSCAPs, especially non-silicon ones often exhibit non-ideal behaviors due to fabrication processes, oxide interfaces, material properties, measurement-related anomalies, interface trapping, and material defects etc are still not explored thoroughly. Efforts have been made to model MOSCAP for both Silicon and SiC based devices which generally ignore non-ideal scenarios. In this study, A surface potential based analytical model has been developed to accommodate different non-ideal effects. This study illustrates how interface trap density, fixed oxide charge, terminal impedance, and minority carrier generation lifetime influence capacitance-voltage (C-V) characteristics and overall device behavior. An interactive visualization tool has been developed to simulate the model. The visualization tool provides valuable insights into the impact of these non-ideal effects and can aid in the analysis, design, and optimization of SiC-based MOS devices",
     "url": "https://arxiv.org/abs/2612.41289",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41284",
@@ -2825,7 +2834,8 @@
     "comment": "",
     "abstract": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical imaging distribution shifts and four same-source controls. All experiments used noiseless simulations, with preprocessing fitted exclusively on source data and hyperparameters selected through source validation. Across all three shifts, both kernel families exhibited bandwidth overshoot. The source-selected bandwidth exceeded the best-performing target bandwidth within the tested grid. The resulting loss in area under the receiver operating characteristic curve (AUC) ranged from 0.004 to 0.010 for the Organ view shifts and from 0.080 to 0.111 for the external oral-lesion cohort. At source-selected bandwidths, Gram matrices exhibited substantially higher effective ranks than at target-optimal bandwidths, consistent with a preference for smoother representations under shift. Trained four-qubit $R_Y$ and instantaneous quantum polynomial-time (IQP) circuits exhibited the same overshoot direction across five random seeds on the oral task. A retrospective $R_Y$-kernel probe closely tracked the trained circuit's target AUC across bandwidths (Spearman correlation = 0.964), although it required target labels. Logistic regression on the same frozen features outperformed both source-selected quantum kernels across all three shifts. These findings reveal a limitation of source validation for quantum encoding-scale selection. Bandwidths that perform well in distribution can produce overly sharp representations under distribution shift.",
     "url": "https://arxiv.org/abs/2612.41253",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41252",
@@ -3031,7 +3041,8 @@
     "comment": "",
     "abstract": "Alignment based metagenomic profilers such as Metalign are accurate but slow. Building a containment MinHash database over about 200,000 reference genomes takes half a day, and profiling the high complexity CAMI sample takes more than an hour. Much of that time goes to stages that run on one core while the rest of the node waits, and the pipeline writes large temporary files on the assumption of a fast local filesystem. We present Metalign-on-Steroids, which parallelizes the two slowest parts of Metalign, building the database and profiling, and leaves the code that computes the result unchanged. The Bloom prefilter is built in shards and merged with a bitwise OR, which gives the same filter, bit for bit, as the serial builder. The taxonomy harvest and the per sample reference build run in parallel. A dispatcher splits the minimap2 output by read across several copies of the unmodified alignment consumer, which removes the single core bottleneck in profiling. A memory aware runtime sets its concurrency from the scheduler's memory budget and keeps scratch files in RAM. On a 64 core node with 256~GB of RAM, building the 199,807 genome database takes 6 hours 48 minutes instead of 12 hours 9 minutes (1.78times faster), with 18% lower peak memory (58.8GB) and no swap (avoiding slow disk paging). Profiling that sample takes 34.4 minutes instead of 68.1 (about $2\\times$ faster), and its slowest phase, mapping and read processing, is 3.7times faster (44.9 to 12.2 minutes). On that sample, OPAL reports the same true positives as Metalign and fewer false positives (797 against 833), because a single part minimap2 index stops reads from being counted twice.",
     "url": "https://arxiv.org/abs/2612.41242",
-    "figure_tries": 3
+    "figure_tries": 4,
+    "figure": ""
    },
    {
     "id": "2612.41241",
@@ -3453,7 +3464,7 @@
     "comment": "",
     "abstract": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a reusable lesson emerges only after many remarks are aggregated. It is mixed because a single remark may point to a flawed procedure, a missing fact, or a skill applied where it does not belong. Existing methods each maintain a single kind of store and therefore absorb only part of this signal. Memory systems retain facts but never distill them into procedures, while skill-evolution methods distill procedures but discard the facts and never learn when a skill should not be applied. To address this, we present SkillWeave, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill. Logs are processed in batches. Each batch first extracts missing facts, then groups logs into task topics, and finally creates or revises one skill per topic together with the conditions that govern its use. On user-feedback benchmarks covering legal, academic, and open-domain tasks, SkillWeave outperforms up to eight memory and skill-evolution baselines across three backbone LLMs, and it stays competitive on long-document tasks. Code is available at https://github.com/bebr2/SkillWeave .",
     "url": "https://arxiv.org/abs/2612.41207",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.41206",
@@ -3508,7 +3519,7 @@
     "comment": "Submitted to the ASCE Journal of Computing in Civil Engineering as a Forum paper and currently under review. The abstract provided here is not included in the submitted manuscript, as the journal's Forum format does not require an abstract",
     "abstract": "Public infrastructure agencies can benefit from commercial cloud computing but face concerns about data privacy and confidentiality during computation. This Forum discusses homomorphic encryption (HE) as a promising approach for computing directly on encrypted infrastructure data. It highlights the communication burden of HE and explains how hybrid homomorphic encryption (HHE) can alleviate this burden by shifting additional computation to the cloud. Using a public water utility as an illustrative example, the Forum discusses the applicability, implementation challenges, and research needs associated with HE and HHE in civil infrastructure systems.",
     "url": "https://arxiv.org/abs/2612.41204",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.41200",
@@ -3813,7 +3824,7 @@
     "comment": "presented in HKSTS26 (not included in the proceedings)",
     "abstract": "The growing low-altitude economy makes unmanned aerial vehicle (UAV) operations pivotal to urban mobility, yet sharing airspace among competing operators poses a challenge to commercial privacy. While centralized strategic management ensures flight safety, a single cost model cannot satisfy operators' distinct commercial preferences. This study proposes a two-tier decentralized strategic management aligned with the FAA's concept of operations. Operators plan locally via a cooperative heuristic shaped by their own commercial preferences, while a service provider arbitrates cross-operator conflicts through a rule-based protocol without observing those preferences. In a city-scale simulation with three heterogeneous operators, no uniformly imposed weight profile under centralized management can satisfy all operators, whereas the decentralized one satisfies each. To our knowledge, this is among the first frameworks in which operators generate trajectories under their undisclosed commercial objectives while cross-operator conflicts are blindly arbitrated, thereby bridging engineering feasibility and commercial viability for future UAV traffic management.",
     "url": "https://arxiv.org/abs/2612.41175",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.41174",
@@ -4628,7 +4639,7 @@
     "comment": "",
     "abstract": "Clinical decision support systems (CDSSs) can facilitate shared decision-making, but many effective CDSSs never reach clinical practice. This study aims to explore if and how the SNOWDROP CDSS can be sustainably implemented in general practice, and to derive a blueprint for similar innovative healthcare solutions. A two-part qualitative study examined implementation requirements (part one), and feasibility (part two). In part one, the TELOS framework guided interviews with ten stakeholders. In part two, we conducted ten interviews (seven GPs and four nurse specialists), plus seven interviews with the two main Dutch providers of clinical decision support for GPs. Interviews were transcribed verbatim and analyzed using ATLAS.ti. Participants considered integration into existing decision support systems feasible, but long-term maintenance of the prediction model and knowledge base was a central concern. One of the two providers had the in-house expertise to maintain both. This provider proposed phased regional implementation, supported by an implementation team and an advisory board. GPs and nurse specialists were receptive, provided the system could be fully integrated into their electronic medical record, requires little time to use, and provides concrete, actionable advice. Proactive screening was considered appropriate only when such advice is available, and reimbursement appeared most feasible within existing medication review structures. Effectiveness alone does not make a CDSS ready for implementation into routine clinical practice. Sustainable implementation depends on maintenance capacity, integration into existing systems and workflows, reimbursement, and regulation. Combining an early assessment of maintenance capacity with phased, actively supported implementation offers a plausible route to sustainable clinical use.",
     "url": "https://arxiv.org/abs/2612.41115",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.41108",
@@ -4990,7 +5001,7 @@
     "comment": "5 pages 6 figures 1 table",
     "abstract": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high levels of coherent speckle noise, large within-class and small between-class variance in backscattering from glacier facies. Though U-Net models have revolutionized image segmentation by automating feature extraction, its training still suffers from lack of massive labelled and balanced dataset from glaciated region due to tough terrain and harsh weather conditions. To address this, we proposed a segmentation framework that, firstly learns to transforms pixels to a new representation, followed by pixel classification using a shallow feed-forward network. Our innovative approach of pixel transformation consists of a specialized U-Net model which is trained using contrastive loss calculated on pair of similar/dissimilar pixels randomly selected from pair of activation maps in a batch, to ensures that it learns to predict similar pixels close by and dissimilar ones are far apart in representation space. The model exhibited superior performance with an average accuracy of 99.42% and F1-Score of 0.96, when trained on limited and highly imbalanced dataset containing background, debris-cover and clean-ice pixels in the ratio of 68:1:7.",
     "url": "https://arxiv.org/abs/2612.41081",
-    "figure_tries": 2
+    "figure_tries": 3
    },
    {
     "id": "2612.41080",
@@ -5740,7 +5751,7 @@
     "comment": "",
     "abstract": "Aesthetic judgment of music is increasingly subjected to automated assessment. An important question is whether current models reflect the perceptual dimensions underlying human judgments. We examine the four Music Aesthetic Scores (AES) produced by Meta's Audiobox Aesthetics model using 40 popular-music drum patterns from the Lucerne Drum Patterns (LDP) set, comparing model outputs with complexity judgments collected from 220 participants (Senn et al., 2023). We also investigate which acoustic features influence human and model assessments and whether results are consistent across MP3 and WAV formats. Audiobox Production Complexity showed a weak, non-significant rank correlation with human complexity judgments (rho = +0.29, p = .072, 95% CI [-.03, +.55]). Correlations involving 15 acoustic features revealed that model complexity scores primarily tracked the number and density of note onsets (onset count: rho = +.59). In contrast, human judgments were more strongly associated with the revised syncopation index (rho = +.76), Kolmogorov complexity (rho = +.75), and syncopation index (rho = +.69), although onset count was also relevant (rho = +.62). Random Forest regression further indicated that human perceived complexity was driven primarily by syncopation, whereas model complexity was driven predominantly by onset count. These findings suggest that human listeners and Audiobox rely partly on different acoustic features: listeners respond to both syncopation and event density, while the model primarily captures the latter. Incorporating syncopation-related features or human-derived complexity judgments could improve automated music complexity assessment. The results also highlight limitations of using contemporary aesthetic prediction models as substitutes for human judgments.",
     "url": "https://arxiv.org/abs/2612.41032",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.41029",
@@ -6525,7 +6536,7 @@
     "comment": "14 pages, 1 figure, 14th International European Conference On Interdisciplinary Scientific Research",
     "abstract": "Land registry systems are critical e-government services for protecting property rights and ensuring transaction security. Traditional centralised, database-based systems have significant disadvantages, such as a single point of failure, the risk of data manipulation, and limited auditability. This study proposes a permissioned, blockchain-based, decentralised land registry system integrating Hyperledger Fabric and InterPlanetary File System (IPFS) technologies. Large land deed documents are stored on IPFS, while content identifiers (CIDs) and transaction metadata are kept in the Hyperledger Fabric ledger. A working, web-based prototype has been developed to demonstrate the feasibility of the proposed architecture. In addition, a formal security model has been created for the system; document integrity and record accuracy have been formally analysed and supported by functional validation tests. The results demonstrate that the proposed approach offers a secure and feasible digital land registry infrastructure.",
     "url": "https://arxiv.org/abs/2612.40962",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.40961",
@@ -6647,7 +6658,7 @@
     "comment": "82 pages, 6 figures, 8 Extended Data figures; Supplementary Information included (pages 40-82)",
     "abstract": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. We present CosMACE, an equivariant neural network that learns only the electrostatic potential on the solute cavity from frozen MACE-OMol features; an exact solve then gives the screening charges, $σ$-profile and dielectric energy. For a 104-atom peptide, CosMACE is 86 times faster than its $ω$B97M-V/def2-TZVP reference, and on one GPU it has been demonstrated for proteins of up to 10,357 atoms. For held-out molecules of up to 580 atoms, $σ$-profiles differ from the reference by 1-3% (median), closer than cheaper DFT levels. COSMO-SAC predicts nearly the same phase equilibria on CosMACE and DFT surfaces, also with a model trained without these compounds. Octanol/water partition coefficients of 8,984 molecules reveal a size-dependent error of COSMO-SAC, shared by DFT surfaces, that one empirical parameter substantially reduces.",
     "url": "https://arxiv.org/abs/2612.40956",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.40955",
@@ -6755,7 +6766,7 @@
     "comment": "14 pages, 28 tables. Technical report, version 1.1",
     "abstract": "We evaluate Omega Tide, a model built on Tranquillitatis II, on language prediction and delayed recall. Tide scored 2.2381 bits per byte on a shared panel of 192 documents and 2.3745 on a fresh sample of the same size. With 512 bytes of persistent state per language stream, it recovered the correct digit in 120 of 120 trials after a gap of 4,096 tokens. A separate bilingual test yielded 121 correct pairs in 128 histories. On LAMBADA, Tide completed only 27 of 3,849 targets without supplied candidates.",
     "url": "https://arxiv.org/abs/2612.40952",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.40950",
@@ -6922,7 +6933,7 @@
     "comment": "",
     "abstract": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals significant limitations. Drawing upon 17 interviews with fact-checkers based in India and Kenya and their own bias mitigation strategies, this paper interrogates the assumption that consensus equates to neutrality and examines how such algorithmically enforced agreement reconfigures notions of credibility and objectivity on global social media platforms. By situating the Community Notes model within broader debates on bias, neutrality, and epistemic authority, particularly as articulated by Big Tech companies and collaborative initiatives like the International Fact-Checking Network (IFCN), we argue that the pursuit of \"unbiased\" moderation paradoxically entrenches dominant linguistic and ideological hierarchies. The study calls for a more contextual and pluralist understanding of truth-validation processes, especially in the Global South, where structural asymmetries in participation continue to shape the contours of online discourse.",
     "url": "https://arxiv.org/abs/2612.40940",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.40938",
@@ -6952,7 +6963,7 @@
     "comment": "",
     "abstract": "DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
     "url": "https://arxiv.org/abs/2612.40938",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.40937",
@@ -8057,7 +8068,7 @@
     "comment": "",
     "abstract": "Driver cognitive workload recognition is crucial for driving safety and intelligent driving assistance systems. Multimodal physiological signals provide a promising approach for cognitive workload assessment by directly reflecting human drivers' internal cognitive states. However, multi-scale spatio-temporal variations in physiological signals and temporal asynchrony across modalities limit the modeling of cognitive workload-related information (e.g., short-term fluctuations, long-term temporal dependencies). To address these issues, we propose an Attention-Guided Multimodal Physiological Signal Fusion Network (AMPF-Net), which utilizes EEG, ECG, EDA, and gaze for end-to-end driver cognitive workload recognition. The proposed network consists of two key components: Global-Local Spatio-Temporal Feature Extraction Backbone (GL-STFB) and Round-Robin Cross-Attention Fusion Module (RCFM). GL-STFB extracts workload-related features through multi-scale spatio-temporal modeling and cross-scale interaction. RCFM employs a round-robin cross-attention mechanism to select and align complementary cross-modal features at different time steps, improving the quality of fused features. We evaluate the proposed method on the public CL-Drive, CLARE, and ADABase datasets using both 10-fold and leave-one-subject-out cross-validation. Experimental results show that AMPF-Net achieves state-of-the-art performance under multiple modality combinations. The code is available at https://github.com/Wenzhuo-Liu/AMPF-Net.",
     "url": "https://arxiv.org/abs/2612.40852",
-    "figure_tries": 1
+    "figure_tries": 2
    },
    {
     "id": "2612.40848",
@@ -8255,7 +8266,8 @@
     ],
     "comment": "",
     "abstract": "Accurate traffic speed prediction is a fundamental requirement for Intelligent Transportation Systems to mitigate congestion, economic losses, and environmental impact. Graph-based models have demonstrated strong predictive capability; however, they often operate on full-scale traffic graphs, leading to redundant information propagation and substantial computational overhead. Moreover, increased model complexity in recent approaches does not necessarily translate to improved scalability or robustness. Existing spatial-temporal frameworks predominantly rely on recurrent architectures such as GRU and LSTM or attention-based transformers to model temporal dependencies. However, integrating lightweight state-space models such as Mamba into graph-based spatial-temporal learning remains challenging. In addition, traffic networks often contain nodes exhibiting highly similar temporal patterns, resulting in redundant spatial information that increases model complexity and introduces ambiguity in prediction. This paper proposes an information-preserving subgraph learning framework with Mamba-based temporal modeling for scalable traffic speed prediction. We construct correlation-driven subgraphs to compress the original traffic graph while retaining essential spatial characteristics, thereby mitigating duplicate information propagation. GraphSAGE is employed to extract localized spatial representations from the compact substructures. To efficiently capture long-range temporal dependencies, a bidirectional Mamba architecture is incorporated within the spatial-temporal framework. External contextual factors, including weekday and holiday indicators, are integrated through attention-based fusion. Experiments on four benchmark traffic speed datasets demonstrate that the proposed approach improves prediction accuracy, highlighting its effectiveness for large-scale Intelligent Transportation Systems.",
-    "url": "https://arxiv.org/abs/2612.40837"
+    "url": "https://arxiv.org/abs/2612.40837",
+    "figure": "https://arxiv.org/html/2612.40837/2612.40837v1/TAI_INTRODUCTION.png"
    },
    {
     "id": "2612.40836",
@@ -8288,7 +8300,8 @@
     ],
     "comment": "",
     "abstract": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities. In this work, we present the first systematic study of long-tail entities in Data-to-Text generation. We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. We evaluated three different families of large language models in zero-shot and few-shot settings and compared their performance on rare versus common entities. Our results show that large language models (LLMs) tend to produce lower-quality verbalizations for data units containing long-tail entities, highlighting the need for benchmarks that cover entities across a diverse range of popularity levels.",
-    "url": "https://arxiv.org/abs/2612.40836"
+    "url": "https://arxiv.org/abs/2612.40836",
+    "figure": "https://arxiv.org/html/2612.40836/2612.40836v1/figs/wikidata_2.png"
    },
    {
     "id": "2612.40834",
@@ -8319,7 +8332,8 @@
     ],
     "comment": "21 pages, 10 figures, CVPR 2027 Submission",
     "abstract": "World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guarantee physically fidelity: current models frequently hallucinate contact dynamics, object state transitions, and task execution boundaries. Existing methods provide limited supervision of how real dynamics evolve and insufficiently constrain physical consistency. Therefore, we present WorldPACE, a post-training framework for reliable world models to align future prediction with consistent and physically feasible dynamics. Specifically, to ensure effective enhancement on physical consistency, WorldPACE perform value-guided calibration, which steers a frozen policy toward different interactions to calibrate corresponding physical outcomes. Furthermore, we train the world model via aligned self-forcing to eliminate prediction bias, while grounded feature alignment anchors spatial structure and movement to real observations. By coupling guided physical experiences with grounded self-forcing training, WorldPACE preserves physical fidelity across long-horizon predictions effectively. Evaluations on WorldArena 2.0 and real-world manipulation scenarios demonstrate superior physical and perceptual prediction quality, achieving a 38% higher score overall and 50% in out-of-distribution settings.",
-    "url": "https://arxiv.org/abs/2612.40834"
+    "url": "https://arxiv.org/abs/2612.40834",
+    "figure": "https://arxiv.org/html/2612.40834/2612.40834v1/teaser.png"
    },
    {
     "id": "2612.40833",
@@ -8346,7 +8360,8 @@
     ],
     "comment": "Extended version of the paper accepted at AAAI-27. 19 pages, 1 figure, 6 tables. Includes the technical appendix",
     "abstract": "Recent work has derived a closed-form expression for SHAP values in terms of the Walsh-Hadamard representation of Boolean functions. Motivated by this connection, we develop a unified spectral framework for comparing explanation notions defined in fundamentally different ways, including SHAP values, abductive explanations, and formal feature irrelevance. We represent Boolean classifiers as sign functions and use their Fourier expansions to express these notions in a common language; throughout, SHAP denotes interventional SHAP under a uniform background distribution. This reveals that their disagreement arises from different ways of combining the same spectral terms: SHAP reweights interactions by their order, whereas irrelevance is governed by exact cancellations. The framework yields bounds on the SHAP value of an irrelevant feature, with dimension-free guarantees for decision trees and majority-vote tree ensembles. We further show that several attribution indices used in practice are linear functionals of the Fourier coefficients. This motivates the question of whether one can define a linear index whose score vanishes exactly for irrelevant features. We prove that this is impossible in general. Finally, we move beyond linearity and construct a polynomial index that does vanish exactly for irrelevant features.",
-    "url": "https://arxiv.org/abs/2612.40833"
+    "url": "https://arxiv.org/abs/2612.40833",
+    "figure": ""
    },
    {
     "id": "2612.40831",
@@ -8374,7 +8389,8 @@
     ],
     "comment": "26 pages, 8 figures, Accepted by IUI'27",
     "abstract": "Generative AI (GenAI) is reshaping the educational landscape, marking a shift from the scripted, retrieval-based interactions of traditional educational systems to dynamic, generation-based partnerships. However, general-purpose chat interfaces often default to an oracle paradigm, providing immediate outputs that bypass the productive struggle essential for learners and the professional agency required for educators. To move beyond one-shot chat, HCI and AIED researchers have developed purpose-built interactive systems that use custom controls, visual representations, and staged workflows to shape how learners and educators work with AI, yet these designs remain fragmented across isolated scenarios. To consolidate this work, we systematically review 111 papers on evaluated interactive systems across ten HCI and learning-technology venues. Grounded in established theories of engagement and self-regulated learning, our analysis structures the domain of GenAI-based education, identifying how shared interaction needs are addressed through specific interaction mechanisms across both learner-facing and educator-facing tools. This survey contributes (1) a Needs-to-Mechanism design space that systematically links stakeholders and interaction needs to concrete interaction mechanisms; and (2) a critical analysis of gaps in current interaction design that yields a research agenda for future human-AI educational systems.",
-    "url": "https://arxiv.org/abs/2612.40831"
+    "url": "https://arxiv.org/abs/2612.40831",
+    "figure": "https://arxiv.org/html/2612.40831/2612.40831v1/Framework2.png"
    },
    {
     "id": "2612.40830",
@@ -8402,7 +8418,8 @@
     ],
     "comment": "Accepted by CHI'27",
     "abstract": "Expository texts, such as manuals and agreements, are often difficult to comprehend due to complex concepts and procedures. While transforming them into comics reduces cognitive load, current generative AI outputs often suffer from misleading metaphors and misaligned information. To address this, we formalize a design space that decouples what to explain from how to explain it, and present ExpoComic, a browser extension using a multi-agent approach to generate coherent, faithful explanatory comics. ExpoComic also preserves semantic links, enabling readers to trace visual elements back to the original sentences and request on-demand explanations. An expert evaluation shows that ExpoComic outperforms a direct-generation baseline in structural coherence and metaphor quality. A user study with 16 participants shows that ExpoComic's reading interface reduces workload on five of the six NASA-TLX subscales and improves quiz scores compared to a text-and-chat baseline.",
-    "url": "https://arxiv.org/abs/2612.40830"
+    "url": "https://arxiv.org/abs/2612.40830",
+    "figure": "https://arxiv.org/html/2612.40830/2612.40830v1/Frame_40_1_.png"
    },
    {
     "id": "2612.40828",
@@ -8431,7 +8448,8 @@
     ],
     "comment": "43 pages, 17 figures, 7 tables. Submitted to Computer Methods in Applied Mechanics and Engineering",
     "abstract": "Elastic lattice structures are ubiquitous in the built environment and in mechanical metamaterials. Their global behavior derives from the component design along with the component connectivity at a system level. Simulating this rich behavior at large scales with Finite Element (FE) analysis can be computationally demanding. This work aims to accelerate the large-scale simulation of elastic lattice structures, while minimizing the cost of offline data generation. To this end, the Discontinuous Galerkin Domain Decomposition Reduced Order Model (DGDD-ROM) methodology is extended to elasticity simulations for materials with linear elastic and neo-Hookean hyperelastic behavior, and for the first time in three dimensions. Four example problems demonstrate the method. For each problem, the study evaluates the tradeoff between speedup and accuracy, along with the ability to generalize to unseen boundary conditions and lattice configurations. The code is released as part of the open-source library scaleupROM. The results show, for every problem studied, orders of magnitude speedup at 1% relative displacement error. The ROM furthermore generalizes to unseen boundary conditions and system level topology. These results show that the DGDD-ROM method gives large speedups over the full-order FE model, while significantly amortizing the cost of data generation and training. The work further enables the design of efficient lattice structures that harness the large scale mechanical behavior of component assemblies.",
-    "url": "https://arxiv.org/abs/2612.40828"
+    "url": "https://arxiv.org/abs/2612.40828",
+    "figure": "https://arxiv.org/html/2612.40828/2612.40828v1/case1_fom.png"
    },
    {
     "id": "2612.40826",
@@ -8462,7 +8480,8 @@
     ],
     "comment": "",
     "abstract": "Sequence pipeline parallelism (SPP) improves the efficiency of long-context LLM training by scheduling sequence chunks as pipeline micro-batches. Most existing SPP methods target dense attention models, modeling chunk cost with a single function and balancing it across chunks. However, as modern LLMs adopt sparse, linear, and hybrid attention mechanisms, cost heterogeneity across attention operators, passes, and pipeline stages breaks the single-function assumption and can shift forward and backward cost peaks to different chunks, inflating the one-forward-one-backward (1F1B) slot-duration bound even under cost-balanced partitions. We present PanPipe, a generalized SPP framework across attention mechanisms that addresses all three dimensions of heterogeneity. At its core, PanPipe directly minimizes the 1F1B slot-duration bound via budget-decoupled bi-level solving over a unified yet heterogeneity-aware cost model with throughput-calibrated, pass- and stage-dependent coefficients, and executes the resulting partitions with an attention-mechanism-agnostic chunk scheduler. Compared with Megatron across three LLM architectures up to 1M tokens, PanPipe achieves up to $1.45\\times$ speedup and up to $2.15\\times$ peak memory reduction, while enabling training in 18 configurations where Megatron runs out of memory. Compared with uniform splitting, PanPipe delivers up to $1.30\\times$ speedup, leading across all 24 runnable 256K-1M settings.",
-    "url": "https://arxiv.org/abs/2612.40826"
+    "url": "https://arxiv.org/abs/2612.40826",
+    "figure": "https://arxiv.org/html/2612.40826/2612.40826v1/Lidar.png"
    },
    {
     "id": "2612.40825",
@@ -8495,7 +8514,8 @@
     ],
     "comment": "",
     "abstract": "Visual safety alignment for vision-language models (VLMs) typically relies on safety training images. Text-only training, by contrast, is widely assumed to transfer poorly to visual inputs without extra mechanisms to bridge the modality gap between vision and text. Here we present two findings that motivate us to rethink this assumption. First, we find that text specifies safety-relevant conditions more reliably than images. As safety rules evolve, a textual description can be updated precisely through simple modifications, whereas retrieved or generated images usually omit or distort critical safety details. Second, the query format gap seems more important than the modality gap in the VLM representations of safety queries. For queries with equivalent content, a text input and an image input with a similar format have closer representations than two inputs of the same modality with different formats. Based on these findings, we propose Text-based Visual Safety Alignment (TVSA), which retains safety-relevant information in text and organizes the training data to match the format of visual safety queries. To improve safety while preserving normal responses to benign requests, TVSA applies a balanced Kullback-Leibler (KL) objective to the language decoder through low-rank adaptation (LoRA). The entire alignment process requires neither safety training images nor explicit modality-bridging mechanisms. We evaluate TVSA across three VLM families and four visual benchmarks against three representative image-based baselines. Trained on text alone, TVSA reduces attack success rates from 8.59-35.05% to 0.34-1.37% and can achieve a safety rate of 91.79-92.90% even when risks appear solely in images. Across all three models, TVSA achieves a better balance between safety and avoiding over-refusal than all three baselines while largely preserving the general visual capabilities of the base models.",
-    "url": "https://arxiv.org/abs/2612.40825"
+    "url": "https://arxiv.org/abs/2612.40825",
+    "figure": "https://arxiv.org/html/2612.40825/2612.40825v1/figure_01.png"
    },
    {
     "id": "2612.40820",
@@ -8521,7 +8541,8 @@
     ],
     "comment": "26 pages, 13 figures, 16 tables",
     "abstract": "Adapting a strong receding-horizon quadruped stair-climbing policy to out-of-distribution physical perturbations without eroding prior capability remains unresolved under strict survival contracts. Across more than 1.8 million simulated rollouts on a twelve-degree-of-freedom quadruped over two disjoint cohorts (an eight-source unconditioned fixed-source cohort and a sixteen-source dynamics-conditioned cohort), we isolate four adaptation mechanisms on one 50 Hz execution-constrained control stack: pre-contact action selection, recursive online dynamics identification via a learned local affine response model, actuation-level joint tracking-error lead compensation, and low-rank weight plasticity with nominal anchoring. On prior source stairs, structured short-horizon replanning lifts unseen completion from 59.38% to 89.94% (+30.57 pp), whereas 36,792 counterfactual branches show causal pre-contact selection fails across unseen geometries (-0.98 pp), and a twenty-four-episode nominal-anchored sidecar confines mean retention changes to -1.39 to -0.51 pp without establishing target gains. In the sixteen-source cohort, confirmatory stationary endpoints remain modest or near zero (P1 = +3.59 pp, 97.5% CI [-3.54, +10.45]; P2 = +0.05 pp, 97.5% CI [-1.65, +1.75]), while recursive random-walk filtering lowers abrupt switching error by 19.7% to 70.2% vs. cumulative filtering beneath a bounded frozen response surface. Under 0.70x proportional-gain degradation, all six online RL arms stall at 0.00% through 200 episodes, whereas known-gain tracking-error lead reaches 90.33% (pre-guard residual hook) and 95.41% (post-guard actuation). Finally, strengthening the joint nominal anchor restores 200-episode nominal retention from 88.31% to 98.00% (+9.69 pp) while reducing target completion from 13.40% to 6.93% (-6.47 pp).",
-    "url": "https://arxiv.org/abs/2612.40820"
+    "url": "https://arxiv.org/abs/2612.40820",
+    "figure": "https://arxiv.org/html/2612.40820/2612.40820v1/fig1_physical_benchmark.png"
    },
    {
     "id": "2612.40818",
@@ -8546,7 +8567,8 @@
     ],
     "comment": "27 pages, 5 figures, 26 tables. Includes a 15-page supplement",
     "abstract": "An employee may share her location history with a supervisor while withholding records made at home. Which records can the supervisor obtain through repeated requests? CPS-Edge stores a calibrated set of plausible contexts with each record and releases the record only if every feasible context permits access. We consider one inferred attribute and an unconditional prohibition on disclosure at home. Under full mediation and truthful sources, we prove that an at-home record can be disclosed without consent only if its original set excluded home. Adaptive conformal inference bounds the number of such errors under arbitrary distribution shifts, given a limit on misses awaiting correct feedback. Across 34 replayed ExtraSensory traces, requests targeted using reference labels exposed 58 records labelled at home with frozen evidence. Point predictions exposed 416 when applied per record and 543 when the entire interval used request-time context. In another workload, selected post hoc, recalibration reduced exposure from 52 records to 20, yet exposed three outside the original error set. With 10% of labels, two daily prompts and a digest, enforcing the feedback limit reduced the share of permitted records returned within five minutes by 46.5-52.2 percentage points across ten runs. By the end, readers received 87.1-92.1%.",
-    "url": "https://arxiv.org/abs/2612.40818"
+    "url": "https://arxiv.org/abs/2612.40818",
+    "figure": ""
    },
    {
     "id": "2612.40817",
@@ -8573,7 +8595,8 @@
     ],
     "comment": "",
     "abstract": "Large language models (LLMs) exhibit anchoring-like effects in negotiation, but do they open negotiations as humans do? And how do reasoning and anchoring warnings affect their behavior? We replicate and extend three published human negotiation experiments using eight LLMs, comprising 10,080 individual-decision runs and 8,640 autonomous negotiations. We examine how LLMs initiate negotiations, respond to opening offers and counteroffers, and make subsequent concessions. We compare these behaviors with human benchmarks and investigate the effects of reasoning configurations and explicit anchoring warnings. LLMs reproduce several established patterns of human negotiation behavior, including relationships between opening offers, counteroffers, and final agreements. Yet their opening behavior differs substantially. When instructed to make a first offer, LLMs often adopt more ambitious positions than humans, whereas in conversational negotiations they frequently avoid naming a price. Anchoring warnings are associated with more ambitious opening offers in car negotiations but weaker relationships between opening offers and final agreements in pharmaceutical-plant negotiations. These findings highlight the importance of distinguishing between the strategic use of anchors, susceptibility to others' anchors, and the influence of opening exchanges on negotiated outcomes.",
-    "url": "https://arxiv.org/abs/2612.40817"
+    "url": "https://arxiv.org/abs/2612.40817",
+    "figure_tries": 1
    },
    {
     "id": "2612.40814",
@@ -8599,7 +8622,8 @@
     ],
     "comment": "48 pages, 3 figures",
     "abstract": "Prediction intervals should cover the response at a desired level while remaining as narrow as possible. Existing approaches either target coverage through a relaxed loss, at the risk of crossing intervals, or through hard constraints, at the cost of full coverage or an extra calibration step. In this work, we introduce a kernel sum-of-squares framework that guarantees non-crossing intervals by design, covering both centered intervals around a given point prediction and a new non-centered model. Within this framework, we formulate both a soft-regularized and a hard-constrained learning problem as difference-of-convex programs, solvable via the concave-convex procedure. Although standard convergence theory for the concave-convex procedure does not apply directly, we exploit the structure of our formulations to prove convergence to a stationary point of the original problems. We further establish out-of-sample coverage guarantees without requiring any calibration set: training-conditional coverage for the hard-constrained problem, and asymptotic conditional coverage up to a bias for the soft-regularized one. Finally, we derive dual formulations to scale both problems to larger samples and propose a hyperparameter selection criterion targeting adaptivity. Experiments on synthetic and real-world datasets confirm that our methods achieve competitive coverage with narrower, non-crossing intervals.",
-    "url": "https://arxiv.org/abs/2612.40814"
+    "url": "https://arxiv.org/abs/2612.40814",
+    "figure": ""
    },
    {
     "id": "2612.40813",
@@ -8625,7 +8649,8 @@
     ],
     "comment": "",
     "abstract": "We study fair division with subsidies for $n$ agents with monotone valuations over indivisible goods and marginal values bounded by one. We give a deterministic polynomial-time algorithm that achieves envy-freeness with a subsidy of $O(\\log n)$ per agent. This improves the previous best upper bound of $O(\\sqrt{n\\log n})$ per agent. Whether a constant subsidy per agent suffices remains open.",
-    "url": "https://arxiv.org/abs/2612.40813"
+    "url": "https://arxiv.org/abs/2612.40813",
+    "figure": ""
    },
    {
     "id": "2612.40812",
@@ -8654,7 +8679,8 @@
     ],
     "comment": "22 pages, 6 figures",
     "abstract": "A visual crop can raise multiple-choice accuracy substantially while yielding a much smaller gain in exact directional accuracy, and even its sign can shift when the baseline changes. On 996 ViewSpatial-Bench camera-orientation items (exploratory), cropping gave Qwen2.5-VL-7B-Instruct 49 more multiple-choice hits than a marked full-image retry yet only 11 more exact direction matches; across all 1,838 two-task items, it achieved a net gain of 61 answers over retrying with no clear advantage over keeping its initial answer. We audit how baselines and scoring rules shape measured crop gains across full 1,838-item panels for Qwen3.5-Flash and Qwen2.5-VL-7B-Instruct and 567 paired second-pass items for DeepSeek-V4.1-Flash, forking one option-free first pass into parallel retry and crop arms. Holding predicted directions fixed, we derive a closed-form contrast for excluding adjacent distractors. On a shared 208-item panel selected using historical DeepSeek outcomes and answer choices, DeepSeek and Qwen2.5-VL-7B tied on exact retry accuracy (26 matches each), yet excluding adjacent distractors compressed DeepSeek's gain, amplified 7B's exploratory gain, and left the contrast near zero for Qwen3.5-Flash, while tie order, parser fallbacks, and coordinate interpretation further shifted conclusions. These findings motivate reporting gains over the initial answer alongside angular errors and distractor, tie-breaking, and validity audits.",
-    "url": "https://arxiv.org/abs/2612.40812"
+    "url": "https://arxiv.org/abs/2612.40812",
+    "figure": "https://arxiv.org/html/2612.40812/2612.40812v1/fig1_overview.png"
    },
    {
     "id": "2612.40807",
@@ -8687,7 +8713,8 @@
     ],
     "comment": "",
     "abstract": "Vision-language models (VLMs) increasingly describe live scenes for embodied agents and visual assistants. Conventional VLM interaction assumes a static environment within each model turn, risking stale responses as the world changes. Streaming VLMs mainly learn when to speak in short utterances, while external controllers create a capability inversion: weaker modules govern stronger VLMs. Inspired by human cognitive flexibility, we define response flexibility: promptly adapting ongoing generation to relevant environmental changes while maintaining continuity otherwise. We operationalize it as flexible generation (FlexGen) and introduce FlexBench to evaluate timely reorientation and appropriate continuation. All ten baseline VLMs, including Gemini-3.5-Flash, exhibit generation inertia, with timely reorientation rates below 10%. To mitigate it, we develop FlexVLM (4B, 9B, 27B) via supervised warm-up followed by on-policy distillation from a teacher with training-only access to privileged action and event hints. FlexVLM reach 74.06-79.81% timely reorientation on FlexBench-Main while continuing appropriately on 93.43-95.33% of pre-event controls, and up to 24.55% on out-of-domain FlexBench-EgoBlind, versus 8.98% for the best baseline. Code and data are available at https://github.com/xpeng-robotics/FlexVLMs",
-    "url": "https://arxiv.org/abs/2612.40807"
+    "url": "https://arxiv.org/abs/2612.40807",
+    "figure": "https://arxiv.org/html/2612.40807/2612.40807v1/fig_bench_pipeline.png"
    },
    {
     "id": "2612.40806",
@@ -8720,7 +8747,8 @@
     ],
     "comment": "",
     "abstract": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three bandit settings with human reference. Across ten LLMs, we find that markedly greater sensitivity to value is what most distinguishes LLMs from humans, who engage in exploration more frequently. Moreover, native reasoning (i.e., Thinking mode) is generally found to give rise to or exacerbate this difference, suggesting that humans and LLMs differ substantially in their cognitive and decision-making processes. We therefore conduct further analysis of reasoning traces, revealing that LLMs frequently translate value comparisons directly into choices. This ``value-to-action'' shortcut suggests insufficient engagement in metacognition$\\unicode{x2014}$evaluating the reliability of one's own judgments and regulating the extent to which they guide choice$\\unicode{x2014}$which has been linked to exploration in humans. Motivated by this finding, we introduce lightweight prompts to scaffold metacognitive monitoring (e.g., assessing confidence) and control within LLMs' own reasoning. Experiments show that these prompts trigger metacognitive processes and systematically reshape LLMs' EE behavior. Specifically, LLMs engage in early uncertainty-directed exploration and adaptively shift to better-informed exploitation as uncertainty declines and the potential gains from further exploration diminish. This adaptive strategy persists in the tested four- and five-arm tasks and, over these longer horizons, yields substantial gains in optimal-arm selection rates and cumulative reward.",
-    "url": "https://arxiv.org/abs/2612.40806"
+    "url": "https://arxiv.org/abs/2612.40806",
+    "figure": "https://arxiv.org/html/2612.40806/2612.40806v1/intro_ee_empirical_overview.png"
    },
    {
     "id": "2612.40799",
@@ -8746,7 +8774,8 @@
     ],
     "comment": "",
     "abstract": "Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separated web audio can serve as the main training source instead. Our curation pipeline turns Creative Commons-licensed YouTube recordings into 16,503 hours of speaker-separated, word-aligned Hindi dialogue in 477,387 clips. On this corpus we train Manushya-7B, a 7.7 billion-parameter Moshi-based model with a 32,000-token Hindi vocabulary, pretrained for one epoch (about 6.7 billion supervised tokens) and finetuned on 150 hours of native two-channel IndicVoices conversation, in about 600 H200 GPU-hours on a single node. In a paired comparison under identical inputs, decoding and streaming harness with Human-1, the public Hindi model trained on about 26,000 hours of native recordings, Manushya-7B lets the user keep the floor in 95.0\\% of backchannel tests against 55.0% (exact McNemar p = 0.00014). It also scores higher on pause handling and on judged reply quality in scripted Hindi service calls. We release the model weights, SAIL, a 1,000-hour subset of the training corpus, and the curation pipeline.",
-    "url": "https://arxiv.org/abs/2612.40799"
+    "url": "https://arxiv.org/abs/2612.40799",
+    "figure": ""
    },
    {
     "id": "2612.40797",
@@ -8770,7 +8799,8 @@
     ],
     "comment": "40 pages, 5 figures, 5 tables. Code and data: https://github.com/kluza/exact-dfg-filtering (v1.0.0)",
     "abstract": "Directly-follows graphs (DFGs) are a common first view of an event log in process-mining tools, but on real-life logs they are too dense and need filtering. Sound filtering, unlike a frequency threshold, keeps every activity on a path from start to end. Finding the sound DFG with the fewest edges is NP-hard, yet neither existing heuristics nor this objective has been evaluated with exact optima. This paper solves this problem exactly with a mixed-integer linear program and introduces a fixed-budget variant defining the budget-frequency frontier. On 13 benchmark logs, every instance is solved to proven optimality, the fewest-edges variant within about a second on all but one log and in 69 s on the hardest. The smallest heuristic DFG has 6%-54% more edges than the minimum, while at equal size heuristics retain a median of 10% or 30% less frequency than optimal, depending on the heuristic. Such optima fit the log significantly better but are not systematically more precise. The fewest-edges objective is too strict, as its optimum is a single sequence on 5 logs. Frontier knees provide practical default budgets above this minimum. Optimal edge sets are often not nested, so no frequency-threshold filter is optimal at every budget.",
-    "url": "https://arxiv.org/abs/2612.40797"
+    "url": "https://arxiv.org/abs/2612.40797",
+    "figure": ""
    },
    {
     "id": "2612.40796",
@@ -8819,7 +8849,8 @@
     ],
     "comment": "",
     "abstract": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
-    "url": "https://arxiv.org/abs/2612.40796"
+    "url": "https://arxiv.org/abs/2612.40796",
+    "figure": "https://arxiv.org/html/2612.40796/2612.40796v1/objective.png"
    },
    {
     "id": "2612.40792",
@@ -8845,7 +8876,8 @@
     ],
     "comment": "10 pages, 10 figures",
     "abstract": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability. To explicitly address this issue, we formulate a new task termed Reference-guided Video Camouflaged Object Detection (Ref-VCOD), which aims to segment a specified camouflaged object with the aid of a small set of referring images providing explicit target semantics. To support this task, we construct a large-scale benchmark dataset RVC5K, comprising 129 video sequences across 42 object categories in real-world scenes. Moreover, we propose a unified and efficient framework, named RMNet, which tightly integrates referring information, motion modeling, and appearance segmentation. Specifically, a referring information generation module produces target-aware guidance features, a reference-guided motion modeling module captures cross-frame motion dependencies under referring supervision, and a reference-motion guided appearance segmentation module jointly exploits both cues for accurate segmentation. Extensive experiments demonstrate that the proposed Ref-VCOD framework consistently outperforms existing VCOD methods in segmenting specified camouflaged objects and preserving complete target structures, proving that reference information may still be needed beyond existing VCOD methods. Meanwhile, our method maintains fast inference speed, making it well-suited for real-world deployment. The dataset and source code will be publicly available at https://github.com/zhangxin06/RefVCOD.",
-    "url": "https://arxiv.org/abs/2612.40792"
+    "url": "https://arxiv.org/abs/2612.40792",
+    "figure": "https://arxiv.org/html/2612.40792/2612.40792v1/Figure1-v3.png"
    },
    {
     "id": "2612.40788",
@@ -8875,7 +8907,8 @@
     ],
     "comment": "Project page: https://haoxuanxu1024.github.io/DexTrust/",
     "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/",
-    "url": "https://arxiv.org/abs/2612.40788"
+    "url": "https://arxiv.org/abs/2612.40788",
+    "figure": "https://arxiv.org/html/2612.40788/2612.40788v1/pipeline.png"
    },
    {
     "id": "2612.40783",
@@ -8907,7 +8940,8 @@
     ],
     "comment": "",
     "abstract": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.",
-    "url": "https://arxiv.org/abs/2612.40783"
+    "url": "https://arxiv.org/abs/2612.40783",
+    "figure": "https://arxiv.org/html/2612.40783/2612.40783v1/fig1_teaser.png"
    },
    {
     "id": "2612.40782",
@@ -8935,7 +8969,8 @@
     ],
     "comment": "",
     "abstract": "Conventional reference-based image editing treats object insertion primarily as content replacement, an assumption that breaks down in X-ray imaging due to material-dependent superposition. Consequently, inserting a visually plausible object can distort existing background structures and produce implausible overlaps. We address this mismatch by reformulating X-ray security image synthesis as an imaging-aware reference editing problem, which requires determining both where to insert an object and how to preserve its interaction with existing contents. To this end, we propose XrayDoor, a unified framework that combines a Box Location Module (BLM) for context-aware object placement with category-specific geometric priors and a Physics-inspired Adaptive Fusion (PAF) module for attenuation-inspired diffusion guidance. Specifically, PAF leverages pixel-wise relative fusion priorities to adaptively integrate reference appearance and background structures, moving beyond conventional content replacement. We further introduce the X-ray Region-aware Consistency Score (XRCS) to jointly evaluate reference-object consistency and background preservation. Extensive experiments demonstrate that XrayDoor produces more plausible object-background overlaps, achieves stronger region-aware consistency and higher human preference than representative reference-based editors, and improves downstream prohibited-item detection.",
-    "url": "https://arxiv.org/abs/2612.40782"
+    "url": "https://arxiv.org/abs/2612.40782",
+    "figure": "https://arxiv.org/html/2612.40782/2612.40782v1/motivation.png"
    },
    {
     "id": "2612.40779",
@@ -8961,7 +8996,8 @@
     ],
     "comment": "24 pages, 11 figures. Code: https://github.com/jparisu/fgx",
     "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial dependence plot (PDP) or the individual conditional expectation (ICE). However, when features are correlated, PDP evaluates the model on out-of-distribution points, which can make the explanations misleading. This work proposes the local partial dependence plot (l-PDP), a novel technique that uses kernel density estimation to generate a distribution-aware locality. % which yields explanations that better reflect the predictions of the model. Combined with existing feature response profile techniques, this approach provides more realistic and reliable feature explanations. It avoids some previous limitations such as feature dependence, and enables studying the feature response as a statistical distribution rather than a single summary value. Extensions are also proposed to handle classification tasks and to visualize categorical features for PDP and l-PDP. This paper discusses the theoretical strengths and limitations of PDP and l-PDP. Experiments on simulated and real-world datasets illustrate how the proposed approach improves clarity and reliability over previous methods.",
-    "url": "https://arxiv.org/abs/2612.40779"
+    "url": "https://arxiv.org/abs/2612.40779",
+    "figure": "https://arxiv.org/html/2612.40779/2612.40779v1/images/uniform_pdp.png"
    },
    {
     "id": "2612.40774",
@@ -8987,7 +9023,8 @@
     ],
     "comment": "23 pages, 10 figures; supplementary material with 5 figures and 3 tables",
     "abstract": "Wikipedia is one of the very large online platforms designated under the European Digital Services Act, and the only one not run by a company: its content is moderated by volunteers who write and enforce their own rules. How these rules are enforced matters most in politically sensitive periods such as elections, when pages must be updated as events unfold. Here we introduce a method for detecting policy and guideline citations across language editions. We apply it to three years of editing in six large editions and to pages related to the 2024 European Parliament election in 31 editions. Invoking a rule is rare, mostly the work of experienced editors, and concentrated on contested pages. The six editions share a core of rules but differ in which ones they cite most often. In English Wikipedia, rules cited together form groups that reflect both what they regulate and where editors apply them. The election brought more editing to the pages of politicians and parties, but not more invocations of rules. On these pages, content and conduct rules account for a larger share of citations, and the association between editors' rights and the kinds of rules they cite is stronger. These results show how the platform, governed by its own community, moderates content in everyday editing and around an election, and can help adapt regulations to platforms moderated by their own communities.",
-    "url": "https://arxiv.org/abs/2612.40774"
+    "url": "https://arxiv.org/abs/2612.40774",
+    "figure": "https://arxiv.org/html/2612.40774/2612.40774v1/figR6_network_construction.png"
    },
    {
     "id": "2612.40773",
@@ -9019,7 +9056,8 @@
     ],
     "comment": "41 pages, 9 figures",
     "abstract": "Plant diseases pose a serious threat to agricultural productivity, highlighting the necessity of accurate disease detection and easily accessible decision-support resources. This study presents PlantTaxa, an AI-powered platform that combines plant disease categorization, environmental context, and agricultural decision assistance. The proposed technique comprises three complementary feature-learning components: ResNet50 for visual feature extraction, persistent homology (PH) for topological representation, and a graph neural network (GNN) for learning spatial correlations in image data. The model predicts plant disease classes by fusing the obtained representations. In addition to classifying images, PlantTaxa incorporates meteorological data and AI-assisted plant care recommendations to facilitate context-aware decision-making. The framework aims to assess classification performance, computational cost, and system functioning, in addition to the individual and combined contributions of its feature extraction branches using ablation experiments. PlantTaxa provides a unified platform for investigating hybrid visual learning and context-aware agricultural support.",
-    "url": "https://arxiv.org/abs/2612.40773"
+    "url": "https://arxiv.org/abs/2612.40773",
+    "figure_tries": 1
    }
   ],
   "cat_names": {
