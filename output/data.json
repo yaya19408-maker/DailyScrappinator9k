@@ -1,6 +1,6 @@
 {
  "arxiv": {
-  "fetched": "2026-12-28 04:17",
+  "fetched": "2026-12-29 08:22",
   "source": "arXiv API（export.arxiv.org）",
   "items": [
    {
@@ -4912,7 +4912,7 @@
     "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
     "authors": [
      "Neel Misciasci",
-     "Lars van Dorf",
+     "Lars van Dorp",
      "Andreas Triantafyllopoulos",
      "Ioannis Kouroudis"
     ],
@@ -9066,9 +9066,858 @@
   }
  },
  "eslite": {
-  "fetched": "2026-12-28 04:17",
+  "fetched": "2026-12-29 08:22",
   "source": "誠品線上資料服務（athena.eslite.com）",
   "items": [
+   {
+    "id": "10012117772683287417006",
+    "title": "魔戒 I: 魔戒同盟 (全新修訂版/附扉頁手工黏貼托爾金手繪原版書封藏書票)",
+    "authors": [
+     "J. R. R. 托爾金"
+    ],
+    "translators": [
+     "鄧嘉宛",
+     "石中歌",
+     "杜蘊慈"
+    ],
+    "illustrators": [],
+    "publisher": "本事出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 科幻／奇幻小說",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 584,
+    "list_price": 740,
+    "isbn": "9786267800928",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760734.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287417006"
+   },
+   {
+    "id": "10012117772683287407007",
+    "title": "魔戒 II: 雙塔殊途 (全新修訂版/附扉頁手工黏貼托爾金手繪原版書封藏書票)",
+    "authors": [
+     "J. R. R. 托爾金"
+    ],
+    "translators": [
+     "鄧嘉宛",
+     "石中歌",
+     "杜蘊慈"
+    ],
+    "illustrators": [],
+    "publisher": "本事出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 科幻／奇幻小說",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 568,
+    "list_price": 720,
+    "isbn": "9786267800935",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760735.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287407007"
+   },
+   {
+    "id": "10012117772683287402002",
+    "title": "魔戒 III: 王者歸來 (全新修訂版/附扉頁手工黏貼托爾金手繪原版書封藏書票)",
+    "authors": [
+     "J. R. R. 托爾金"
+    ],
+    "translators": [
+     "鄧嘉宛",
+     "石中歌",
+     "杜蘊慈"
+    ],
+    "illustrators": [],
+    "publisher": "本事出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 科幻／奇幻小說",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 584,
+    "list_price": 740,
+    "isbn": "9786267800942",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760736.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287402002"
+   },
+   {
+    "id": "10012117772683287389006",
+    "title": "魔戒全集: 魔戒同盟+雙塔殊途+王者歸來 (全新修訂版/附扉頁手工黏貼托爾金手繪原版書封藏書票/3冊合售)",
+    "authors": [
+     "J. R. R. 托爾金"
+    ],
+    "translators": [
+     "鄧嘉宛",
+     "石中歌",
+     "杜蘊慈"
+    ],
+    "illustrators": [],
+    "publisher": "本事出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 科幻／奇幻小說",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 1452,
+    "list_price": 2200,
+    "isbn": "9786267800966",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760737.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287389006"
+   },
+   {
+    "id": "10012030392683287201001",
+    "title": "原民之島: 文學與研究交會的南島與臺灣",
+    "authors": [
+     "張迪涵",
+     "謝欣芩",
+     "主編"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "蔚藍文化出版股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 中文現代文學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 221,
+    "list_price": 280,
+    "isbn": "9786263954885",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/8141_092429479_654_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012030392683287201001"
+   },
+   {
+    "id": "10012030392683287200004",
+    "title": "百味之島: 從福爾摩沙到臺灣的飲食文化",
+    "authors": [
+     "詹閔旭",
+     "主編"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "蔚藍文化出版股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 中文現代文學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 237,
+    "list_price": 300,
+    "isbn": "9786263954892",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/8141_092224646_571_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012030392683287200004"
+   },
+   {
+    "id": "10012030392683287191005",
+    "title": "移民之島: 文學與研究交會的族群變遷",
+    "authors": [
+     "謝欣芩",
+     "主編"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "蔚藍文化出版股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 中文現代文學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 221,
+    "list_price": 280,
+    "isbn": "9786263954878",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/8141_092639193_258_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012030392683287191005"
+   },
+   {
+    "id": "10012030392683287190008",
+    "title": "轉型之島: 文學與研究交會的經濟變遷",
+    "authors": [
+     "林宜澐",
+     "主編"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "蔚藍文化出版股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 中文現代文學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 260,
+    "list_price": 330,
+    "isbn": "9786263954854",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/8141_093121886_363_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012030392683287190008"
+   },
+   {
+    "id": "10012030392683287189002",
+    "title": "萬靈之島: 從福爾摩沙到臺灣的生態環境",
+    "authors": [
+     "詹閔旭",
+     "主編"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "蔚藍文化出版股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 中文現代文學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 237,
+    "list_price": 300,
+    "isbn": "9786263954861",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/8141_092905523_777_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012030392683287189002"
+   },
+   {
+    "id": "10012011202683287393003",
+    "title": "替你收藏遺憾的便當店",
+    "authors": [
+     "加藤元"
+    ],
+    "translators": [
+     "邱香凝"
+    ],
+    "illustrators": [],
+    "publisher": "春天出版國際文化股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "文學 > 日本文學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 323,
+    "list_price": 410,
+    "isbn": "9786264430838",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/8753_162447699_926_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012011202683287393003"
+   },
+   {
+    "id": "10012117772683287419000",
+    "title": "好人只會越當越委屈, 不要讓當好人成為你的壞習慣 (第3版)",
+    "authors": [
+     "大嶋信賴"
+    ],
+    "translators": [
+     "賴郁婷"
+    ],
+    "illustrators": [],
+    "publisher": "如果出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "心理勵志 > 個人成長／人格天賦／潛能開發",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 276,
+    "list_price": 350,
+    "isbn": "9786267923528",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760727.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287419000"
+   },
+   {
+    "id": "10012117772683287410007",
+    "title": "小小的肯定: 陪你發現黑色情緒裡, 50個讓內心開始轉向的微小瞬間",
+    "authors": [
+     "崔敏正"
+    ],
+    "translators": [
+     "黃薇之"
+    ],
+    "illustrators": [
+     "崔敏正"
+    ],
+    "publisher": "日出出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "心理勵志 > 情緒與壓力管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 410,
+    "list_price": 520,
+    "isbn": "9786267966990",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760731.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287410007"
+   },
+   {
+    "id": "10012117772683287411004",
+    "title": "策略思考簡明讀本: 如何想? 怎麼做? 為何有效? 速捷策略一頁就上手",
+    "authors": [
+     "麥克斯．麥高文"
+    ],
+    "translators": [
+     "陳思霖"
+    ],
+    "illustrators": [],
+    "publisher": "日出出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "商業財經 > 企業管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 513,
+    "list_price": 650,
+    "isbn": "9786267966907",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760733.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287411004"
+   },
+   {
+    "id": "10012117772683287388009",
+    "title": "馬克思經典合輯: 路易．波拿巴的霧月十八日+1844年經濟學與哲學手稿 (2冊合售)",
+    "authors": [
+     "卡爾．馬克思",
+     "弗里德里希．恩格斯"
+    ],
+    "translators": [
+     "王琳茱",
+     "楊宗翰"
+    ],
+    "illustrators": [],
+    "publisher": "大寫出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "商業財經 > 經濟",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 990,
+    "list_price": 1500,
+    "isbn": "9786266519210",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760730.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287388009"
+   },
+   {
+    "id": "10012117772683287387002",
+    "title": "1844年經濟學與哲學手稿: 收錄國民經濟學批判大綱",
+    "authors": [
+     "卡爾．馬克思",
+     "弗里德里希．恩格斯"
+    ],
+    "translators": [
+     "楊宗翰"
+    ],
+    "illustrators": [],
+    "publisher": "大寫出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "商業財經 > 經濟",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 592,
+    "list_price": 750,
+    "isbn": "9786266519197",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760729.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287387002"
+   },
+   {
+    "id": "10012117772683287386005",
+    "title": "漫畫圖解 不懂帶團隊, 那就大家一起死! (第3版)",
+    "authors": [
+     "石田淳"
+    ],
+    "translators": [
+     "何信蓉"
+    ],
+    "illustrators": [],
+    "publisher": "如果出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "商業財經 > 企業管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 252,
+    "list_price": 320,
+    "isbn": "9786267923443",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760726.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287386005"
+   },
+   {
+    "id": "10012117772683287385008",
+    "title": "漫畫圖解 不懂帶人, 你就自己做到死! (第3版)",
+    "authors": [
+     "石田淳"
+    ],
+    "translators": [
+     "賴郁婷"
+    ],
+    "illustrators": [],
+    "publisher": "如果出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "商業財經 > 企業管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 252,
+    "list_price": 320,
+    "isbn": "9786267923436",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760725.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287385008"
+   },
+   {
+    "id": "10012122452683288659009",
+    "title": "死亡: 僅獻給那些終將一死的人, 一個瑜伽士關於生死與超越的指南",
+    "authors": [
+     "薩古魯．賈吉．瓦殊戴夫"
+    ],
+    "translators": [
+     "蔡孟璇"
+    ],
+    "illustrators": [],
+    "publisher": "地平線文化",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "人文史哲 > 宗教",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 513,
+    "list_price": 650,
+    "isbn": "9786267623237",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179730634439420261215114544/mainCoverImage1_1762381.jpg",
+    "url": "https://www.eslite.com/product/10012122452683288659009"
+   },
+   {
+    "id": "10012117772683287408004",
+    "title": "路易．波拿巴的霧月十八日: 革命背後的歷史發展規律",
+    "authors": [
+     "卡爾．馬克思"
+    ],
+    "translators": [
+     "王琳茱"
+    ],
+    "illustrators": [],
+    "publisher": "大寫出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "人文史哲 > 歷史",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 592,
+    "list_price": 750,
+    "isbn": "9786266519180",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760728.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287408004"
+   },
+   {
+    "id": "10012010632683283989002",
+    "title": "枯木開花: 聖嚴法師傳 (修訂版)",
+    "authors": [
+     "施叔青"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "時報文化出版企業股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "人文史哲 > 宗教",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 458,
+    "list_price": 580,
+    "isbn": "9786264743204",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179670186946420261208115109/mainCoverImage1_1759103.jpg",
+    "url": "https://www.eslite.com/product/10012010632683283989002"
+   },
+   {
+    "id": "10012010632683283988005",
+    "title": "台灣經典鐵道書: 台灣火車傳奇+出發吧! 台灣鐵道觀光列車 (2冊合售)",
+    "authors": [
+     "洪致文"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "時報文化出版企業股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "人文史哲 > 歷史",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 840,
+    "list_price": 1120,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179670186946420261208115109/mainCoverImage1_1759100.jpg",
+    "url": "https://www.eslite.com/product/10012010632683283988005"
+   },
+   {
+    "id": "10012010632683283986001",
+    "title": "累積的力量．迎向創新人生 (2冊合售)",
+    "authors": [
+     "陳良基"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "時報文化出版企業股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "人文史哲 > 歷史",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 727,
+    "list_price": 970,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179670186946420261208115109/mainCoverImage1_1759099.jpg",
+    "url": "https://www.eslite.com/product/10012010632683283986001"
+   },
+   {
+    "id": "10012010632683276809003",
+    "title": "從劉銘傳到後藤新平: 世界史與東亞史中的臺灣近代化",
+    "authors": [
+     "林文凱"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "春山出版有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "人文史哲 > 歷史",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 489,
+    "list_price": 620,
+    "isbn": "9786267807545",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179551080946220261124170009/mainCoverImage1_1752407.jpg",
+    "url": "https://www.eslite.com/product/10012010632683276809003"
+   },
+   {
+    "id": "10012119292683284092008",
+    "title": "李永然律師的勞資攻防實戰",
+    "authors": [
+     "李永然"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "大是文化有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "社會科學 > 法律",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 379,
+    "list_price": 480,
+    "isbn": "9786266511412",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/07/338_145518063_30_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012119292683284092008"
+   },
+   {
+    "id": "10012010632683284044007",
+    "title": "司法&通譯",
+    "authors": [
+     "陳允萍"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "時報文化出版企業股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "社會科學 > 法律",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 513,
+    "list_price": 650,
+    "isbn": "9786264743082",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179670186946420261208115109/mainCoverImage1_1759104.jpg",
+    "url": "https://www.eslite.com/product/10012010632683284044007"
+   },
+   {
+    "id": "10012011762683285165008",
+    "title": "職安一點通: 職業安全衛生管理乙級檢定完勝攻略 (2027版/2冊合售)",
+    "authors": [
+     "蕭中剛",
+     "劉鈞傑",
+     "鄭技師",
+     "賴秋琴",
+     "徐英洲",
+     "江軍",
+     "葉日宏"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "碁峰資訊股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "考試用書 > 職訓檢定證照",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 750,
+    "list_price": 950,
+    "isbn": "9786264254854",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179679590538720261209135826/mainCoverImage1_1759756.jpg",
+    "url": "https://www.eslite.com/product/10012011762683285165008"
+   },
+   {
+    "id": "10012010632683283990008",
+    "title": "跑者之道: 一趟追索日本跑步文化的旅程 (第2版)",
+    "authors": [
+     "亞德哈羅南德．芬恩"
+    ],
+    "translators": [
+     "游淑峰"
+    ],
+    "illustrators": [],
+    "publisher": "時報文化出版企業股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "生活風格 > 運動休閒",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 331,
+    "list_price": 420,
+    "isbn": "9786264743112",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179670186946420261208115109/mainCoverImage1_1759101.jpg",
+    "url": "https://www.eslite.com/product/10012010632683283990008"
+   },
+   {
+    "id": "10012117772683287412001",
+    "title": "暗空, 向夜而行: 從光害、神話到宇宙, 一場追尋消失黑夜的旅程",
+    "authors": [
+     "梅根．伊夫斯-艾吉尼斯"
+    ],
+    "translators": [
+     "賴彥如"
+    ],
+    "illustrators": [],
+    "publisher": "日出出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "自然科普 > 普及科學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 458,
+    "list_price": 580,
+    "isbn": "9786266564005",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179691274749920261210222549/mainCoverImage1_1760732.jpg",
+    "url": "https://www.eslite.com/product/10012117772683287412001"
+   },
+   {
+    "id": "10012013492683288758009",
+    "title": "跟著DaVinci Resolve學剪輯, 進入影片製作的世界",
+    "authors": [
+     "王康子瑋"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "旗標科技股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "電腦 > 繪圖排版",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 647,
+    "list_price": 820,
+    "isbn": "9789863128939",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/15/172_145703675_616_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012013492683288758009"
+   },
+   {
+    "id": "10012116312683289451008",
+    "title": "骷髏13 205",
+    "authors": [
+     "齊藤隆夫"
+    ],
+    "translators": [
+     "江荷偲"
+    ],
+    "illustrators": [
+     "齊藤隆夫"
+    ],
+    "publisher": "尖端出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系社會寫實／職場職人",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 255,
+    "list_price": 300,
+    "isbn": "9786264556248",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179738533332120261216094130/mainCoverImage1_1762858.jpg",
+    "url": "https://www.eslite.com/product/10012116312683289451008"
+   },
+   {
+    "id": "10012116312683289450001",
+    "title": "骷髏13 5",
+    "authors": [
+     "齊藤隆夫"
+    ],
+    "translators": [
+     "江荷偲"
+    ],
+    "illustrators": [
+     "齊藤隆夫"
+    ],
+    "publisher": "尖端出版",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系社會寫實／職場職人",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 255,
+    "list_price": 300,
+    "isbn": "9786264556231",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179738533332120261216094130/mainCoverImage1_1762857.jpg",
+    "url": "https://www.eslite.com/product/10012116312683289450001"
+   },
+   {
+    "id": "10012030392683287723008",
+    "title": "我家的百鬼夜行",
+    "authors": [
+     "河口けい"
+    ],
+    "translators": [
+     "幼茱"
+    ],
+    "illustrators": [],
+    "publisher": "青丘文化有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系溫馨療癒／勵志搞笑",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 238,
+    "list_price": 280,
+    "isbn": "9786269889273",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/14/8141_090140394_899_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012030392683287723008"
+   },
+   {
+    "id": "10012011762683279800007",
+    "title": "告別之餐 1",
+    "authors": [
+     "西炯子"
+    ],
+    "translators": [
+     "周芝羽"
+    ],
+    "illustrators": [
+     "西炯子"
+    ],
+    "publisher": "台灣東販股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系溫馨療癒／勵志搞笑",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 127,
+    "list_price": 150,
+    "isbn": "9786264379106",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179724050837520261214172833/mainCoverImage1_2683279800007.jpg",
+    "url": "https://www.eslite.com/product/10012011762683279800007"
+   },
+   {
+    "id": "10012011762683279799004",
+    "title": "人魚心中 (全)",
+    "authors": [
+     "鹿島こたる"
+    ],
+    "translators": [
+     "黃盈琪"
+    ],
+    "illustrators": [
+     "鹿島こたる"
+    ],
+    "publisher": "台灣東販股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系BL",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 127,
+    "list_price": 150,
+    "isbn": "9786264379090",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179724050837520261214172833/mainCoverImage1_2683279799004.jpg",
+    "url": "https://www.eslite.com/product/10012011762683279799004"
+   },
+   {
+    "id": "10012011762683279796003",
+    "title": "BFF: 友誼長存 3",
+    "authors": [
+     "小花小都"
+    ],
+    "translators": [
+     "琦兒"
+    ],
+    "illustrators": [
+     "小花小都"
+    ],
+    "publisher": "台灣東販股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系溫馨療癒／勵志搞笑",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 119,
+    "list_price": 140,
+    "isbn": "9786264378932",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179724050837520261214172833/mainCoverImage1_2683279796003.jpg",
+    "url": "https://www.eslite.com/product/10012011762683279796003"
+   },
+   {
+    "id": "10012011762683279792005",
+    "title": "朔的最初朋友 1",
+    "authors": [
+     "丹野いろは"
+    ],
+    "translators": [
+     "羅尉揚"
+    ],
+    "illustrators": [
+     "丹野いろは"
+    ],
+    "publisher": "台灣東販股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系驚悚推理／神怪靈異",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 127,
+    "list_price": 150,
+    "isbn": "9786264378994",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179756458860420261218112955/mainCoverImage1_2683279792005.jpg",
+    "url": "https://www.eslite.com/product/10012011762683279792005"
+   },
+   {
+    "id": "10012011762683279774001",
+    "title": "眼鏡仔、偶爾、也不良 1",
+    "authors": [
+     "なるき"
+    ],
+    "translators": [
+     "潘琳芸"
+    ],
+    "illustrators": [
+     "なるき"
+    ],
+    "publisher": "台灣東販股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "動漫畫／圖文 > 日系戀愛故事／校園青春",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 119,
+    "list_price": 140,
+    "isbn": "9786264379007",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179724050837520261214172833/mainCoverImage1_2683279774001.jpg",
+    "url": "https://www.eslite.com/product/10012011762683279774001"
+   },
+   {
+    "id": "10012011762683278755001",
+    "title": "我是不才惡女~雛宮蝶鼠互換傳~ 3 (首刷限定版)",
+    "authors": [
+     "中村颯希"
+    ],
+    "translators": [
+     "猫ノ助"
+    ],
+    "illustrators": [],
+    "publisher": "台灣東販股份有限公司",
+    "published": "2026-12-29",
+    "language": "中文/繁體",
+    "subject": "輕小說 > 日系戀愛故事",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 355,
+    "list_price": 450,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/mod_vendor179810333585620261224170858/mainCoverImage1_2683278755001.jpg",
+    "url": "https://www.eslite.com/product/10012011762683278755001"
+   },
    {
     "id": "10012122082683285830005",
     "title": "母女間的相愛相傷: 你為什麼不離開我的生活?+在小山和小山之間 (2冊合售)",
@@ -9113,128 +9962,6 @@
     "isbn": "9786267873991",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/8622_120444972_475_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012122082683285829009"
-   },
-   {
-    "id": "10012030392683292264008",
-    "title": "故事 (董橋松緣吉慶紀念版)",
-    "authors": [
-     "董橋"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "松蔭文化藝術有限公司",
-    "published": "2026-12-28",
-    "language": "中文/繁體",
-    "subject": "文學 > 中文現代文學",
-    "format": "紙本",
-    "binding": "精裝",
-    "price": 489,
-    "list_price": 620,
-    "isbn": "9789860647150",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/21/8141_090307149_735_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012030392683292264008"
-   },
-   {
-    "id": "10012030392683284947001",
-    "title": "腹稿 (二十週年增訂版)",
-    "authors": [
-     "葉愛蓮"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "很高興出版",
-    "published": "2026-12-28",
-    "language": "中文/繁體",
-    "subject": "文學 > 中文現代文學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 331,
-    "list_price": 420,
-    "isbn": "9786269320028",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/8141_133825052_42_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012030392683284947001"
-   },
-   {
-    "id": "10012020052683289410005",
-    "title": "生者與死者: 讀完就消失的短篇小說",
-    "authors": [
-     "泡坂妻夫"
-    ],
-    "translators": [
-     "簡捷"
-    ],
-    "illustrators": [],
-    "publisher": "皇冠文化出版有限公司",
-    "published": "2026-12-28",
-    "language": "中文/繁體",
-    "subject": "文學 > 推理／驚悚小說",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 276,
-    "list_price": 350,
-    "isbn": "9789573345268",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/16/8924_171807889_203_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012020052683289410005"
-   },
-   {
-    "id": "10012020052683289135007",
-    "title": "蝴蝶炮",
-    "authors": [
-     "楊富閔"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "皇冠文化出版有限公司",
-    "published": "2026-12-28",
-    "language": "中文/繁體",
-    "subject": "文學 > 中文現代文學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 300,
-    "list_price": 380,
-    "isbn": "9789573345206",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/16/8924_115857723_221_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012020052683289135007"
-   },
-   {
-    "id": "10012020052683289134000",
-    "title": "蝴蝶炮 (限量親簽版)",
-    "authors": [
-     "楊富閔"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "皇冠文化出版有限公司",
-    "published": "2026-12-28",
-    "language": "中文/繁體",
-    "subject": "文學 > 中文現代文學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 300,
-    "list_price": 380,
-    "isbn": "",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/16/8924_115522650_419_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012020052683289134000"
-   },
-   {
-    "id": "10012011762683286989009",
-    "title": "她們奔向白晝",
-    "authors": [
-     "程雲佳"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "水靈文創有限公司",
-    "published": "2026-12-28",
-    "language": "中文/繁體",
-    "subject": "文學 > 大眾文學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 272,
-    "list_price": 320,
-    "isbn": "9786267742396",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179695965055020261211112730/mainCoverImage1_1760924.jpg",
-    "url": "https://www.eslite.com/product/10012011762683286989009"
    },
    {
     "id": "10012122082683288760002",
@@ -9515,28 +10242,6 @@
     "url": "https://www.eslite.com/product/10012150962683278630001"
    },
    {
-    "id": "10012030392683289387000",
-    "title": "我們蹣跚地在滂沱的時光中前進",
-    "authors": [
-     "張心柔"
-    ],
-    "translators": [],
-    "illustrators": [
-     "鍾舜文"
-    ],
-    "publisher": "斑馬線文庫有限公司",
-    "published": "2026-12-26",
-    "language": "中文/繁體",
-    "subject": "文學 > 詩",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 284,
-    "list_price": 360,
-    "isbn": "9786266534039",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/14/8141_151713327_659_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012030392683289387000"
-   },
-   {
     "id": "10012013192683289735009",
     "title": "台灣真奇廟: 走訪30+特色廟宇, 看見意想不到的民間信仰、地方風景與文化故事",
     "authors": [
@@ -9557,66 +10262,26 @@
     "url": "https://www.eslite.com/product/10012013192683289735009"
    },
    {
-    "id": "10012030392683266658000",
-    "title": "月亮消失的那一天",
+    "id": "10012036172683294488006",
+    "title": "我是如此幸運 (附誠品獨家史骨力先生貼紙)",
     "authors": [
-     "瘋說"
+     "克里斯欽．華森"
     ],
-    "translators": [],
-    "illustrators": [
-     "+1"
+    "translators": [
+     "陳孟君"
     ],
-    "publisher": "幻華創造有限公司",
-    "published": "2026-12-25",
-    "language": "中文/繁體",
-    "subject": "文學 > 推理／驚悚小說",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 252,
-    "list_price": 320,
-    "isbn": "9786269345021",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/09/8141_093159234_277_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012030392683266658000"
-   },
-   {
-    "id": "10012012032683287278003",
-    "title": "盧文敏文學論集",
-    "authors": [
-     "盧文敏"
-    ],
-    "translators": [],
     "illustrators": [],
-    "publisher": "初文出版社有限公司",
+    "publisher": "圓神出版社有限公司",
     "published": "2026-12-25",
     "language": "中文/繁體",
-    "subject": "文學 > 中文現代文學",
+    "subject": "心理勵志 > 人生哲學與自我成長",
     "format": "紙本",
-    "binding": "平裝",
-    "price": 347,
-    "list_price": 440,
-    "isbn": "9789887213994",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179720732285320261214081457/mainCoverImage1_1761575.jpg",
-    "url": "https://www.eslite.com/product/10012012032683287278003"
-   },
-   {
-    "id": "10012012032683287277006",
-    "title": "魯衡小說選",
-    "authors": [
-     "魯衡"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "初文出版社有限公司",
-    "published": "2026-12-25",
-    "language": "中文/繁體",
-    "subject": "文學 > 中文現代文學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 284,
-    "list_price": 360,
-    "isbn": "9789887213949",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179720732285320261214081457/mainCoverImage1_1761576.jpg",
-    "url": "https://www.eslite.com/product/10012012032683287277006"
+    "binding": "精裝",
+    "price": 355,
+    "list_price": 450,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179784484174220261221172037/mainCoverImage1_1767282.jpg",
+    "url": "https://www.eslite.com/product/10012036172683294488006"
    },
    {
     "id": "10012012032683287279000",
@@ -9908,6 +10573,28 @@
     "url": "https://www.eslite.com/product/10012137252683287193009"
    },
    {
+    "id": "10012137252683287197007",
+    "title": "多忙感: 兼顧成果與餘裕的高效行動術",
+    "authors": [
+     "菅原洋平"
+    ],
+    "translators": [
+     "王綺"
+    ],
+    "illustrators": [],
+    "publisher": "楓書坊文化出版社",
+    "published": "2026-12-24",
+    "language": "中文/繁體",
+    "subject": "商業財經 > 企業管理",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 300,
+    "list_price": 380,
+    "isbn": "9786266504650",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179688976877420261210160251/mainCoverImage1_1760500.jpg",
+    "url": "https://www.eslite.com/product/10012137252683287197007"
+   },
+   {
     "id": "10012137252683287194006",
     "title": "學習超捷徑: 精準輸入、高效輸出, 用最小努力創造最大成果",
     "authors": [
@@ -10051,6 +10738,26 @@
     "url": "https://www.eslite.com/product/10012057702683280898000"
    },
    {
+    "id": "10012013192683287420006",
+    "title": "右京日日: 從街角小店到四季祭典, 京都人私藏的B面生活",
+    "authors": [
+     "林奕岑"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "麥浩斯資訊股份有限公司",
+    "published": "2026-12-24",
+    "language": "中文/繁體",
+    "subject": "旅遊 > 亞洲旅遊",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 355,
+    "list_price": 450,
+    "isbn": "9786267992463",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/17/15138_103007981_331_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012013192683287420006"
+   },
+   {
     "id": "10012137252683287196000",
     "title": "消除腦疲勞: 從飲食到睡眠的日常保養法",
     "authors": [
@@ -10115,52 +10822,48 @@
     "url": "https://www.eslite.com/product/10012016082683284686009"
    },
    {
-    "id": "10012116312683286345003",
-    "title": "神之雫 新裝版 2",
+    "id": "10012242142683290397005",
+    "title": "小兩口來色色 (無修正)",
     "authors": [
-     "亞樹直"
+     "ほげらむ"
     ],
-    "translators": [
-     "莊湘萍"
-    ],
+    "translators": [],
     "illustrators": [
-     "沖本秀"
+     "ほげらむ"
     ],
-    "publisher": "尖端出版",
+    "publisher": "未來數位有限公司",
     "published": "2026-12-24",
     "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系社會寫實／職場職人",
+    "subject": "動漫畫／圖文 > 日系成人／18禁",
     "format": "紙本",
     "binding": "平裝",
-    "price": 144,
-    "list_price": 170,
-    "isbn": "9786264556873",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179678154453820261209095811/mainCoverImage1_1759497.jpg",
-    "url": "https://www.eslite.com/product/10012116312683286345003"
+    "price": 297,
+    "list_price": 350,
+    "isbn": "",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179748016779120261217120248/mainCoverImage1_1763890.jpg",
+    "url": "https://www.eslite.com/product/10012242142683290397005"
    },
    {
-    "id": "10012116312683286339002",
-    "title": "2001夜物語 原型典藏版套書 上+下 (2冊合售)",
+    "id": "10012150962683275159000",
+    "title": "討厭學校的我, 意外開啟了戀愛冒險遊戲般的生活 2",
     "authors": [
-     "星野之宣"
+     "散狐"
     ],
-    "translators": [
-     "潘琳芸"
-    ],
+    "translators": [],
     "illustrators": [
-     "星野之宣"
+     "Demahmw代碼"
     ],
-    "publisher": "尖端出版",
+    "publisher": "東立出版社有限公司",
     "published": "2026-12-24",
     "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系奇幻魔法／科幻冒險",
+    "subject": "輕小說 > 台灣奇／科幻冒險",
     "format": "紙本",
     "binding": "平裝",
-    "price": 1800,
-    "list_price": 1800,
-    "isbn": "9786264557467",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179678154453820261209095811/mainCoverImage1_1759495.jpg",
-    "url": "https://www.eslite.com/product/10012116312683286339002"
+    "price": 195,
+    "list_price": 230,
+    "isbn": "9786260291280",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179506908783820261119141752/mainCoverImage1_1750137.jpg",
+    "url": "https://www.eslite.com/product/10012150962683275159000"
    },
    {
     "id": "10012011762683274676003",
@@ -10233,30 +10936,6 @@
     "isbn": "9786267961162",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179454072850820261113113208/mainCoverImage1_1747327.jpg",
     "url": "https://www.eslite.com/product/10012011762683270309004"
-   },
-   {
-    "id": "10012011762683270308007",
-    "title": "確定故意的戀愛史 3: 未必故意的戀愛史 下部",
-    "authors": [
-     "Uzutokkeng"
-    ],
-    "translators": [
-     "魏詩珈"
-    ],
-    "illustrators": [
-     "吉茶"
-    ],
-    "publisher": "平心出版社",
-    "published": "2026-12-24",
-    "language": "中文/繁體",
-    "subject": "輕小說 > 韓國BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 300,
-    "list_price": 380,
-    "isbn": "9786267961155",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179454072850820261113113208/mainCoverImage1_1747326.jpg",
-    "url": "https://www.eslite.com/product/10012011762683270308007"
    },
    {
     "id": "10012116312683285941008",
@@ -10344,132 +11023,6 @@
     "url": "https://www.eslite.com/product/10012017642683289166001"
    },
    {
-    "id": "10012202482683287369008",
-    "title": "稻盛和夫理論, 阿米巴激勵體系: 組織分權×獨立核算×獎金分配, 讓員工主動創造績效, 打造全員參與、利潤共享的高獲利企業",
-    "authors": [
-     "胡八一"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "財經錢線文化有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "商業財經 > 企業管理",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 318,
-    "list_price": 375,
-    "isbn": "9786264086615",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179696124080520261211115403/mainCoverImage1_1760946.jpg",
-    "url": "https://www.eslite.com/product/10012202482683287369008"
-   },
-   {
-    "id": "10012202482683287368001",
-    "title": "企業增值學! 從0到百億的利潤塔策略: 找出核心優勢、建立獲利模式、掌握融資策略……讓企業從創造利潤走向資本增值",
-    "authors": [
-     "蒼布子"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "財經錢線文化有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "商業財經 > 企業管理",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 297,
-    "list_price": 350,
-    "isbn": "9786264086608",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179696124080520261211115403/mainCoverImage1_1760945.jpg",
-    "url": "https://www.eslite.com/product/10012202482683287368001"
-   },
-   {
-    "id": "10012202482683287367004",
-    "title": "世界變了, 你的錢怎麼辦? 美元、關稅到AI產業, 全球經濟影響個人資產與家庭財務",
-    "authors": [
-     "梁夢萍"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "財經錢線文化有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "商業財經 > 經濟",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 382,
-    "list_price": 450,
-    "isbn": "9786264086592",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179696124080520261211115403/mainCoverImage1_1760944.jpg",
-    "url": "https://www.eslite.com/product/10012202482683287367004"
-   },
-   {
-    "id": "10012043902683284649004",
-    "title": "第3時間: 掌握丹麥人的8-8-8法則, 讓時間主權重新回到你手上的短工時幸福論",
-    "authors": [
-     "井上陽子"
-    ],
-    "translators": [
-     "劉格安"
-    ],
-    "illustrators": [],
-    "publisher": "堡壘文化",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "商業財經 > 生涯規劃",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 355,
-    "list_price": 450,
-    "isbn": "9786266529035",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179672345946420261208175100/mainCoverImage1_1759373.jpg",
-    "url": "https://www.eslite.com/product/10012043902683284649004"
-   },
-   {
-    "id": "10012043902683284643002",
-    "title": "讓錢愛上你的真投資術: 選股、存股、資產配置到建立穩定被動現金流, 日本最狂投資家與澤翼, 公開商學院絕對不會教你的投資心法",
-    "authors": [
-     "與澤翼"
-    ],
-    "translators": [
-     "鄭淑慧"
-    ],
-    "illustrators": [],
-    "publisher": "新樂園",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "商業財經 > 投資理財",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 355,
-    "list_price": 450,
-    "isbn": "9786269345755",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179672345946420261208175100/mainCoverImage1_1759371.jpg",
-    "url": "https://www.eslite.com/product/10012043902683284643002"
-   },
-   {
-    "id": "10012043902683284641008",
-    "title": "I型優勢 2: 安靜發揮影響力! 全美最暢銷內向者人脈經營指南, 告別尷尬的無效社交, 建立你的非典型黃金人脈 (人氣經典版)",
-    "authors": [
-     "馬修．波勒"
-    ],
-    "translators": [
-     "実瑠茜"
-    ],
-    "illustrators": [],
-    "publisher": "一起來出版",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "商業財經 > 生涯規劃",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 355,
-    "list_price": 450,
-    "isbn": "9786267874745",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179672345946420261208175100/mainCoverImage1_1759369.jpg",
-    "url": "https://www.eslite.com/product/10012043902683284641008"
-   },
-   {
     "id": "10012202482683287452007",
     "title": "養殖史話: 古代畜牧與古代漁業",
     "authors": [
@@ -10532,68 +11085,30 @@
     "url": "https://www.eslite.com/product/10012043902683284638008"
    },
    {
-    "id": "10012030542683285928009",
-    "title": "枯樹逢春",
+    "id": "10012107272683296045009",
+    "title": "淬鍊: 游錫堃訪談錄",
     "authors": [
-     "劉濟雨"
+     "游錫堃",
+     "口述",
+     "陳儀深",
+     "訪問",
+     "歐素瑛",
+     "陳頌閔",
+     "記錄整理"
     ],
     "translators": [],
     "illustrators": [],
-    "publisher": "遠見天下文化出版股份有限公司",
+    "publisher": "國史館",
     "published": "2026-12-23",
     "language": "中文/繁體",
-    "subject": "人文史哲 > 宗教",
+    "subject": "社會科學 > 政治",
     "format": "紙本",
-    "binding": "平裝",
-    "price": 316,
-    "list_price": 400,
-    "isbn": "9786264702287",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/9033_153425810_128_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012030542683285928009"
-   },
-   {
-    "id": "10012017642683289165004",
-    "title": "用愛喚醒你的療癒天賦: 來自靈性大師的16個智慧指引",
-    "authors": [
-     "布萊恩．魏斯"
-    ],
-    "translators": [
-     "林怡孜"
-    ],
-    "illustrators": [],
-    "publisher": "英屬維京群島商高寶國際有限公司台灣分公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "人文史哲 > 宗教",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 387,
-    "list_price": 490,
-    "isbn": "9786264027182",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179739484322820261216122046/mainCoverImage1_1763019.jpg",
-    "url": "https://www.eslite.com/product/10012017642683289165004"
-   },
-   {
-    "id": "10012017642683289164007",
-    "title": "布萊恩．魏斯探尋生命真諦的蛻變套書 (4冊合售)",
-    "authors": [
-     "布萊恩．魏斯"
-    ],
-    "translators": [
-     "林怡孜"
-    ],
-    "illustrators": [],
-    "publisher": "英屬維京群島商高寶國際有限公司台灣分公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "人文史哲 > 宗教",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 1312,
-    "list_price": 1750,
-    "isbn": "9780020261070",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179739484322820261216122046/mainCoverImage1_1763020.jpg",
-    "url": "https://www.eslite.com/product/10012017642683289164007"
+    "binding": "精裝",
+    "price": 408,
+    "list_price": 480,
+    "isbn": "9786264800112",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/23/322_134015203_843_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012107272683296045009"
    },
    {
     "id": "10012046692683285243003",
@@ -10727,32 +11242,6 @@
     "isbn": "",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/11/9033_103231144_232_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012030542683281645009"
-   },
-   {
-    "id": "10012030542683280965009",
-    "title": "人類大歷史知識漫畫 4: 革命年代",
-    "authors": [
-     "哈拉瑞",
-     "范德穆倫"
-    ],
-    "translators": [
-     "林俊宏",
-     "顏志翔"
-    ],
-    "illustrators": [
-     "卡薩納夫"
-    ],
-    "publisher": "遠見天下文化出版股份有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "社會科學 > 人類與考古",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 592,
-    "list_price": 750,
-    "isbn": "9786264702454",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/02/9033_155105965_255_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012030542683280965009"
    },
    {
     "id": "10012046692683286353008",
@@ -11151,198 +11640,6 @@
     "url": "https://www.eslite.com/product/10012202482683287354004"
    },
    {
-    "id": "10012150962683281982005",
-    "title": "聆聽泡沫的聲 (全)",
-    "authors": [
-     "炬太郎"
-    ],
-    "translators": [
-     "林均鎂"
-    ],
-    "illustrators": [
-     "炬太郎"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 127,
-    "list_price": 150,
-    "isbn": "9786260285883",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179628209742020261203151439/mainCoverImage1_1757196.jpg",
-    "url": "https://www.eslite.com/product/10012150962683281982005"
-   },
-   {
-    "id": "10012150962683275141005",
-    "title": "聽說加入戀愛研究社就無法和喜歡的人兩情相悅 (全)",
-    "authors": [
-     "黒木えぬこ"
-    ],
-    "translators": [
-     "翁蛉玲"
-    ],
-    "illustrators": [
-     "黒木えぬこ"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 119,
-    "list_price": 140,
-    "isbn": "9786260255510",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179506908783820261119141752/mainCoverImage1_1750127.jpg",
-    "url": "https://www.eslite.com/product/10012150962683275141005"
-   },
-   {
-    "id": "10012150962683275135004",
-    "title": "上班族藍原想的祕密 (全)",
-    "authors": [
-     "綴屋めぐる"
-    ],
-    "translators": [
-     "灰陽"
-    ],
-    "illustrators": [
-     "綴屋めぐる"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 119,
-    "list_price": 140,
-    "isbn": "9786260268121",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179506908783820261119141752/mainCoverImage1_1750128.jpg",
-    "url": "https://www.eslite.com/product/10012150962683275135004"
-   },
-   {
-    "id": "10012150962683273456002",
-    "title": "對抗拒的花朵傾注愛意 (全)",
-    "authors": [
-     "トビワシオ"
-    ],
-    "translators": [
-     "琦兒"
-    ],
-    "illustrators": [
-     "トビワシオ"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 119,
-    "list_price": 140,
-    "isbn": "9786260257408",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179490130005120261117154125/mainCoverImage1_1748952.jpg",
-    "url": "https://www.eslite.com/product/10012150962683273456002"
-   },
-   {
-    "id": "10012150962683273455005",
-    "title": "教我感受愛的溫度 (全)",
-    "authors": [
-     "Hiカロリー"
-    ],
-    "translators": [
-     "虫。"
-    ],
-    "illustrators": [
-     "Hiカロリー"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 136,
-    "list_price": 160,
-    "isbn": "9786260287191",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179490130005120261117154125/mainCoverImage1_1748953.jpg",
-    "url": "https://www.eslite.com/product/10012150962683273455005"
-   },
-   {
-    "id": "10012150962683269177003",
-    "title": "BLEACH死神 愛藏版 25",
-    "authors": [
-     "久保帯人"
-    ],
-    "translators": [
-     "羅筱君"
-    ],
-    "illustrators": [
-     "久保帯人"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系冒險武俠／熱血運動",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 246,
-    "list_price": 290,
-    "isbn": "9786260278632",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179446849037820261112152651/mainCoverImage1_1746808.jpg",
-    "url": "https://www.eslite.com/product/10012150962683269177003"
-   },
-   {
-    "id": "10012150962683269153007",
-    "title": "怪胎甜心 上",
-    "authors": [
-     "久間よよよ"
-    ],
-    "translators": [
-     "虫。"
-    ],
-    "illustrators": [
-     "久間よよよ"
-    ],
-    "publisher": "東立出版社有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "動漫畫／圖文 > 日系BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 153,
-    "list_price": 180,
-    "isbn": "9786260285166",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179446849037820261112152651/mainCoverImage1_1746797.jpg",
-    "url": "https://www.eslite.com/product/10012150962683269153007"
-   },
-   {
-    "id": "10012017642683290390006",
-    "title": "MARY JANE 2",
-    "authors": [
-     "G바겐 (G.Wagen)"
-    ],
-    "translators": [
-     "楊蕙瑜"
-    ],
-    "illustrators": [
-     "Gangsta"
-    ],
-    "publisher": "朧月書版有限公司",
-    "published": "2026-12-23",
-    "language": "中文/繁體",
-    "subject": "輕小說 > 韓國BL",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 363,
-    "list_price": 460,
-    "isbn": "9786267955161",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179739484322820261216122046/mainCoverImage1_1763021.jpg",
-    "url": "https://www.eslite.com/product/10012017642683290390006"
-   },
-   {
     "id": "10012202482683287380003",
     "title": "有界限的愛, 培養自律有主見的孩子: 情緒理解×行為引導×規矩建立, 減少責備與權力拉扯, 建立互信的家庭關係",
     "authors": [
@@ -11425,89 +11722,6 @@
     "url": "https://www.eslite.com/product/10012010632683280968000"
    },
    {
-    "id": "10012010632683281249009",
-    "title": "智慧書: 300則一生受用的處世箴言 (文庫本)",
-    "authors": [
-     "巴爾塔沙．葛拉西安"
-    ],
-    "translators": [
-     "張廣森"
-    ],
-    "illustrators": [],
-    "publisher": "時報文化出版企業股份有限公司",
-    "published": "2026-12-22",
-    "language": "中文/繁體",
-    "subject": "人文史哲 > 哲學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 221,
-    "list_price": 280,
-    "isbn": "9786264742436",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179620135088120261202164911/mainCoverImage1_1756657.jpg",
-    "url": "https://www.eslite.com/product/10012010632683281249009"
-   },
-   {
-    "id": "10012010632683280969007",
-    "title": "史學與性別: 明史．列女傳與明代女性史之建構",
-    "authors": [
-     "衣若蘭"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "時報文化出版企業股份有限公司",
-    "published": "2026-12-22",
-    "language": "中文/繁體",
-    "subject": "人文史哲 > 性別研究",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 671,
-    "list_price": 850,
-    "isbn": "9786264742634",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179620135088120261202164911/mainCoverImage1_1756662.jpg",
-    "url": "https://www.eslite.com/product/10012010632683280969007"
-   },
-   {
-    "id": "10012012202683289898001",
-    "title": "公司節稅看圖一點通 (2026年最新版)",
-    "authors": [
-     "峻誠稅務記帳士事務所"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "永然文化出版股份有限公司",
-    "published": "2026-12-22",
-    "language": "中文/繁體",
-    "subject": "社會科學 > 法律",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 272,
-    "list_price": 320,
-    "isbn": "9789574855339",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179740850134720261216160821/mainCoverImage1_1763236.jpg",
-    "url": "https://www.eslite.com/product/10012012202683289898001"
-   },
-   {
-    "id": "10012012142683287445009",
-    "title": "無家者: 從未想過我有這麼一天 (十週年全新改版)",
-    "authors": [
-     "李玟萱",
-     "曾玉婷"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "游擊文化股份有限公司",
-    "published": "2026-12-22",
-    "language": "中文/繁體",
-    "subject": "社會科學 > 社會",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 355,
-    "list_price": 450,
-    "isbn": "9786269342921",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/14/8985_113908022_547_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012012142683287445009"
-   },
-   {
     "id": "10012010632683280964002",
     "title": "台灣旅行學 2: 一日散策",
     "authors": [
@@ -11568,68 +11782,6 @@
     "isbn": "",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/10/8622_115039386_739_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012122082683285833006"
-   },
-   {
-    "id": "10012122082683285832009",
-    "title": "策略閱讀: 精準選書X高效速讀X學習強化, 讓知識成為你的超能力!",
-    "authors": [
-     "歐陽立中"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "悅知文化",
-    "published": "2026-12-21",
-    "language": "中文/繁體",
-    "subject": "心理勵志 > 個人成長／人格天賦／潛能開發",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 399,
-    "isbn": "9786266558028",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/10/8622_114103420_524_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012122082683285832009"
-   },
-   {
-    "id": "10012011762683286987005",
-    "title": "暖活: 愛得還不錯的那些故事 (新版)",
-    "authors": [
-     "劉中薇"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "聯合文學出版社股份有限公司",
-    "published": "2026-12-21",
-    "language": "中文/繁體",
-    "subject": "心理勵志 > 人生哲學與自我成長",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 252,
-    "list_price": 320,
-    "isbn": "9789863238096",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179695812945820261211110211/mainCoverImage1_1760897.jpg",
-    "url": "https://www.eslite.com/product/10012011762683286987005"
-   },
-   {
-    "id": "10012171212683274661009",
-    "title": "你所做的、所說、所想的一切, 都會回到你身上 (中英日三語/附靜心QR碼)",
-    "authors": [
-     "Sangeeta桑吉塔 (李家楹)"
-    ],
-    "translators": [
-     "大野真寿美"
-    ],
-    "illustrators": [],
-    "publisher": "桑吉塔靜心空間工作室",
-    "published": "2026-12-21",
-    "language": "中/英/日 三國語言",
-    "subject": "人文史哲 > 宗教",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 500,
-    "list_price": 500,
-    "isbn": "9798906711236",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179514862479120261120122347/mainCoverImage1_1750728.jpg",
-    "url": "https://www.eslite.com/product/10012171212683274661009"
    },
    {
     "id": "10012015932683285268006",
@@ -11823,28 +11975,6 @@
     "isbn": "9789575327729",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/10/127_122344442_54_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012010232683287025003"
-   },
-   {
-    "id": "10012013192683284096006",
-    "title": "放棄, 是為了讓自己更好! 日本精神科醫師教你不討好、放棄理想自我形象, 32招成為更喜歡自己的人",
-    "authors": [
-     "藤野智哉"
-    ],
-    "translators": [
-     "黃紘君"
-    ],
-    "illustrators": [],
-    "publisher": "麥浩斯資訊股份有限公司",
-    "published": "2026-12-19",
-    "language": "中文/繁體",
-    "subject": "心理勵志 > 情緒與壓力管理",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 394,
-    "list_price": 499,
-    "isbn": "9786267992296",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/15138_155913742_734_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012013192683284096006"
    },
    {
     "id": "10012013192683284099007",
@@ -12604,27 +12734,6 @@
     "url": "https://www.eslite.com/product/10012048432683282266005"
    },
    {
-    "id": "10012202482683282260003",
-    "title": "別只會呼叫API, 看懂聊天機器人怎麼運作: 完整掌握人機對話架構、對話管理、核心演算法、模型訓練與服務化",
-    "authors": [
-     "劉聰",
-     "張瀚林"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "崧燁文化事業有限公司",
-    "published": "2026-12-16",
-    "language": "中文/繁體",
-    "subject": "電腦 > 電腦資訊總論",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 442,
-    "list_price": 520,
-    "isbn": "9786264710718",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179635391677420261204111158/mainCoverImage1_1757510.jpg",
-    "url": "https://www.eslite.com/product/10012202482683282260003"
-   },
-   {
     "id": "10012022712683288791006",
     "title": "2027中學類教師資格考全真模擬試題套書 (2冊合售)",
     "authors": [
@@ -12977,6 +13086,26 @@
     "url": "https://www.eslite.com/product/10012013192683276083007"
    },
    {
+    "id": "10012168942683281496007",
+    "title": "數理化通俗演義套書 (盒裝版/2冊合售)",
+    "authors": [
+     "梁衡"
+    ],
+    "translators": [],
+    "illustrators": [],
+    "publisher": "好讀出版有限公司",
+    "published": "2026-12-12",
+    "language": "中文/繁體",
+    "subject": "自然科普 > 普及科學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 553,
+    "list_price": 700,
+    "isbn": "9789861788074",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179628665220220261203163058/mainCoverImage1_1757321.jpg",
+    "url": "https://www.eslite.com/product/10012168942683281496007"
+   },
+   {
     "id": "10012168942683281495000",
     "title": "數理化通俗演義 下 (新版)",
     "authors": [
@@ -13015,6 +13144,28 @@
     "isbn": "9789861788050",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179628665220220261203163058/mainCoverImage1_1757319.jpg",
     "url": "https://www.eslite.com/product/10012168942683281494003"
+   },
+   {
+    "id": "10012013192683279644007",
+    "title": "連結與共生: 從微生物、病毒到神經元, 看自然界如何透過合作建構我們的世界",
+    "authors": [
+     "迪克．柏克曼"
+    ],
+    "translators": [
+     "彭意梅"
+    ],
+    "illustrators": [],
+    "publisher": "商周出版",
+    "published": "2026-12-12",
+    "language": "中文/繁體",
+    "subject": "自然科普 > 普及科學",
+    "format": "紙本",
+    "binding": "平裝",
+    "price": 355,
+    "list_price": 450,
+    "isbn": "9786264602525",
+    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/02/15138_100830738_841_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10012013192683279644007"
    },
    {
     "id": "10012013192683279631007",
@@ -13179,26 +13330,6 @@
     "url": "https://www.eslite.com/product/10012129532683281956006"
    },
    {
-    "id": "10012129532683281953005",
-    "title": "2027法學知識題庫 (第6版/高普考/地方特考/三等/四等)",
-    "authors": [
-     "黃品喆"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "三民輔考資訊有限公司",
-    "published": "2026-12-10",
-    "language": "中文/繁體",
-    "subject": "考試用書 > 高普考試",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 510,
-    "list_price": 680,
-    "isbn": "9786266544366",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/04/376_094849321_520_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012129532683281953005"
-   },
-   {
     "id": "10012022712683285826008",
     "title": "2027餐旅群升科大四技統一入學測驗課文版套書 (108課綱/升科大/四技二專/3冊合售)",
     "authors": [
@@ -13319,26 +13450,6 @@
     "url": "https://www.eslite.com/product/10012242572683265588001"
    },
    {
-    "id": "10012242272683264234008",
-    "title": "媽祖天后百首聖籤 慈佑",
-    "authors": [
-     "柿子文化"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "柿子文化事業有限公司",
-    "published": "2026-12-10",
-    "language": "中文/繁體",
-    "subject": "生活風格 > 命理占星／風水",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 399,
-    "isbn": "9789757901723",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/11/09/8879_124632006_940_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012242272683264234008"
-   },
-   {
     "id": "10012011042683286381001",
     "title": "人機協作的新課堂: AI時代學校教學生態的理論與實踐",
     "authors": [
@@ -13441,68 +13552,6 @@
     "isbn": "9786264428712",
     "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/09/148_100720321_150_mainCoverImage1.jpg",
     "url": "https://www.eslite.com/product/10012011042683286314009"
-   },
-   {
-    "id": "10012202482683278484000",
-    "title": "物理源流: 物理歷史與物理科技",
-    "authors": [
-     "李丹丹"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "千華駐科技出版有限公司",
-    "published": "2026-12-09",
-    "language": "中文/繁體",
-    "subject": "自然科普 > 普及科學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 236,
-    "list_price": 299,
-    "isbn": "9786264075701",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179574848475320261127110126/mainCoverImage1_1754080.jpg",
-    "url": "https://www.eslite.com/product/10012202482683278484000"
-   },
-   {
-    "id": "10012202482683278477002",
-    "title": "生命起源, 從第一顆細胞到動物社會: 追溯三十億年地球歷史, 解開人體與動物的運作矩陣",
-    "authors": [
-     "侯東政"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "崧燁文化事業有限公司",
-    "published": "2026-12-09",
-    "language": "中文/繁體",
-    "subject": "自然科普 > 普及科學",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 315,
-    "list_price": 399,
-    "isbn": "9786264711364",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179574848475320261127110126/mainCoverImage1_1754073.jpg",
-    "url": "https://www.eslite.com/product/10012202482683278477002"
-   },
-   {
-    "id": "10012043902683277406003",
-    "title": "貓咪心理診療室: 從不愛貓砂、異食癖到突然攻擊……法國獸醫權威帶你走進動物精神醫學診間, 解開貓咪行為異常背後的心理祕密",
-    "authors": [
-     "克勞德．貝雅塔"
-    ],
-    "translators": [
-     "杜蘊慧"
-    ],
-    "illustrators": [],
-    "publisher": "一起來出版",
-    "published": "2026-12-09",
-    "language": "中文/繁體",
-    "subject": "自然科普 > 動物",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 379,
-    "list_price": 480,
-    "isbn": "9786267874806",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/vendor/vendor179551426232520261124175742/mainCoverImage1_1752469.jpg",
-    "url": "https://www.eslite.com/product/10012043902683277406003"
    },
    {
     "id": "10012117772683278194008",
@@ -13942,27 +13991,6 @@
     "url": "https://www.eslite.com/product/10012011042683267723004"
    },
    {
-    "id": "10012013192683265923000",
-    "title": "京都．大阪．神戶攻略完全制霸 (2027)",
-    "authors": [
-     "呂宛霖",
-     "墨刻編輯部"
-    ],
-    "translators": [],
-    "illustrators": [],
-    "publisher": "墨刻出版股份有限公司",
-    "published": "2026-11-21",
-    "language": "中文/繁體",
-    "subject": "旅遊 > 亞洲旅遊",
-    "format": "紙本",
-    "binding": "平裝",
-    "price": 410,
-    "list_price": 520,
-    "isbn": "9786263984547",
-    "cover": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/b2b/newItem/2026/12/15/15138_221854233_147_mainCoverImage1.jpg",
-    "url": "https://www.eslite.com/product/10012013192683265923000"
-   },
-   {
     "id": "10012182162683236975007",
     "title": "请把月亮丢给我 (簡体中文版)",
     "authors": [
@@ -14214,6 +14242,38 @@
   ],
   "pending": [
    [
+    "10012030392683292264008",
+    "文學"
+   ],
+   [
+    "10012030392683284947001",
+    "文學"
+   ],
+   [
+    "10012020052683289410005",
+    "文學"
+   ],
+   [
+    "10012020052683289135007",
+    "文學"
+   ],
+   [
+    "10012020052683289134000",
+    "文學"
+   ],
+   [
+    "10012011762683286989009",
+    "文學"
+   ],
+   [
+    "10012030392683289387000",
+    "文學"
+   ],
+   [
+    "10012030392683266658000",
+    "文學"
+   ],
+   [
     "10012308962683281481003",
     "文學"
    ],
@@ -14247,10 +14307,6 @@
    ],
    [
     "10012202482683287352000",
-    "文學"
-   ],
-   [
-    "10012202482683287351003",
     "文學"
    ],
    [
@@ -14342,10 +14398,6 @@
     "文學"
    ],
    [
-    "10012010632683280967003",
-    "文學"
-   ],
-   [
     "10012011762683277084003",
     "文學"
    ],
@@ -14363,10 +14415,6 @@
    ],
    [
     "10012127332683281859000",
-    "文學"
-   ],
-   [
-    "10012012142683287240000",
     "文學"
    ],
    [
@@ -14402,19 +14450,7 @@
     "文學"
    ],
    [
-    "10012043902683280910009",
-    "文學"
-   ],
-   [
     "10012043902683280908006",
-    "文學"
-   ],
-   [
-    "10012010632683276818005",
-    "文學"
-   ],
-   [
-    "10012010632683276798000",
     "文學"
    ],
    [
@@ -14738,6 +14774,10 @@
     "文學"
    ],
    [
+    "10012010632683236993001",
+    "文學"
+   ],
+   [
     "10012010632683236990000",
     "文學"
    ],
@@ -14783,10 +14823,6 @@
    ],
    [
     "10012017642683219179002",
-    "文學"
-   ],
-   [
-    "10012168942683212800002",
     "文學"
    ],
    [
@@ -14878,6 +14914,18 @@
     "文學"
    ],
    [
+    "10012122082683285832009",
+    "心理勵志"
+   ],
+   [
+    "10012011762683286987005",
+    "心理勵志"
+   ],
+   [
+    "10012013192683284096006",
+    "心理勵志"
+   ],
+   [
     "10012013192683284085000",
     "心理勵志"
    ],
@@ -14938,10 +14986,6 @@
     "心理勵志"
    ],
    [
-    "10012030392683274920007",
-    "心理勵志"
-   ],
-   [
     "10012030392683274919001",
     "心理勵志"
    ],
@@ -14950,7 +14994,7 @@
     "心理勵志"
    ],
    [
-    "10012117772683278549006",
+    "10012122452683278197009",
     "心理勵志"
    ],
    [
@@ -14983,6 +15027,10 @@
    ],
    [
     "10012017642683279748002",
+    "心理勵志"
+   ],
+   [
+    "10012010632683272921006",
     "心理勵志"
    ],
    [
@@ -15046,10 +15094,6 @@
     "心理勵志"
    ],
    [
-    "10012010632683266661000",
-    "心理勵志"
-   ],
-   [
     "10012310972683272717005",
     "心理勵志"
    ],
@@ -15087,6 +15131,10 @@
    ],
    [
     "10012011042683267726005",
+    "心理勵志"
+   ],
+   [
+    "10012057702683265871004",
     "心理勵志"
    ],
    [
@@ -15150,11 +15198,11 @@
     "心理勵志"
    ],
    [
-    "10012171212683246619007",
+    "10012011762683255986008",
     "心理勵志"
    ],
    [
-    "10012117772683254355003",
+    "10012171212683246619007",
     "心理勵志"
    ],
    [
@@ -15219,10 +15267,6 @@
    ],
    [
     "10012117772683234468006",
-    "心理勵志"
-   ],
-   [
-    "10012117772683234467009",
     "心理勵志"
    ],
    [
@@ -15306,6 +15350,30 @@
     "心理勵志"
    ],
    [
+    "10012202482683287369008",
+    "商業財經"
+   ],
+   [
+    "10012202482683287368001",
+    "商業財經"
+   ],
+   [
+    "10012202482683287367004",
+    "商業財經"
+   ],
+   [
+    "10012043902683284649004",
+    "商業財經"
+   ],
+   [
+    "10012043902683284643002",
+    "商業財經"
+   ],
+   [
+    "10012043902683284641008",
+    "商業財經"
+   ],
+   [
     "10012030542683279741003",
     "商業財經"
    ],
@@ -15342,10 +15410,6 @@
     "商業財經"
    ],
    [
-    "10012202482683282285006",
-    "商業財經"
-   ],
-   [
     "10012202482683282284009",
     "商業財經"
    ],
@@ -15358,11 +15422,11 @@
     "商業財經"
    ],
    [
-    "10012010632683276811006",
+    "10012010632683276819002",
     "商業財經"
    ],
    [
-    "10012122452683279647008",
+    "10012010632683276811006",
     "商業財經"
    ],
    [
@@ -15514,10 +15578,6 @@
     "商業財經"
    ],
    [
-    "10012242152683270849005",
-    "商業財經"
-   ],
-   [
     "10012019612683267653004",
     "商業財經"
    ],
@@ -15634,15 +15694,35 @@
     "商業財經"
    ],
    [
+    "10012030542683285928009",
+    "人文史哲"
+   ],
+   [
+    "10012017642683289165004",
+    "人文史哲"
+   ],
+   [
+    "10012017642683289164007",
+    "人文史哲"
+   ],
+   [
+    "10012010632683281249009",
+    "人文史哲"
+   ],
+   [
+    "10012010632683280969007",
+    "人文史哲"
+   ],
+   [
+    "10012171212683274661009",
+    "人文史哲"
+   ],
+   [
     "10012011762683285950000",
     "人文史哲"
    ],
    [
     "10012013192683284093005",
-    "人文史哲"
-   ],
-   [
-    "10012012032683285265005",
     "人文史哲"
    ],
    [
@@ -15854,6 +15934,18 @@
     "人文史哲"
    ],
    [
+    "10012030542683280965009",
+    "社會科學"
+   ],
+   [
+    "10012012202683289898001",
+    "社會科學"
+   ],
+   [
+    "10012012142683287445009",
+    "社會科學"
+   ],
+   [
     "10012010632683280978009",
     "社會科學"
    ],
@@ -15922,10 +16014,6 @@
     "社會科學"
    ],
    [
-    "10012172932683273924006",
-    "社會科學"
-   ],
-   [
     "10012011762683289132006",
     "社會科學"
    ],
@@ -15943,10 +16031,6 @@
    ],
    [
     "10012011042683286329003",
-    "社會科學"
-   ],
-   [
-    "10012011042683286327009",
     "社會科學"
    ],
    [
@@ -16082,6 +16166,10 @@
     "藝術設計"
    ],
    [
+    "10012010042683280387009",
+    "藝術設計"
+   ],
+   [
     "10012117772683278202000",
     "藝術設計"
    ],
@@ -16139,6 +16227,10 @@
    ],
    [
     "10012020052683271999006",
+    "藝術設計"
+   ],
+   [
+    "10012017492683288853001",
     "藝術設計"
    ],
    [
@@ -16230,10 +16322,6 @@
     "藝術設計"
    ],
    [
-    "10012013192683259187005",
-    "藝術設計"
-   ],
-   [
     "10012117772683259191002",
     "藝術設計"
    ],
@@ -16306,10 +16394,6 @@
     "藝術設計"
    ],
    [
-    "10012117772683239182006",
-    "藝術設計"
-   ],
-   [
     "10012011762683238166007",
     "藝術設計"
    ],
@@ -16359,6 +16443,10 @@
    ],
    [
     "10012011762683277075001",
+    "語言學習"
+   ],
+   [
+    "10012168942683281491002",
     "語言學習"
    ],
    [
@@ -16431,10 +16519,6 @@
    ],
    [
     "10012138842683273771006",
-    "語言學習"
-   ],
-   [
-    "10012138842683273766002",
     "語言學習"
    ],
    [
@@ -16730,6 +16814,10 @@
     "語言學習"
    ],
    [
+    "10012011762683122096007",
+    "語言學習"
+   ],
+   [
     "10012102292683106043003",
     "語言學習"
    ],
@@ -16775,6 +16863,10 @@
    ],
    [
     "10012011762683073404005",
+    "語言學習"
+   ],
+   [
+    "10012011762683073403008",
     "語言學習"
    ],
    [
@@ -16831,10 +16923,6 @@
    ],
    [
     "10012013192683024891007",
-    "語言學習"
-   ],
-   [
-    "10012168942683021001003",
     "語言學習"
    ],
    [
@@ -16930,10 +17018,6 @@
     "語言學習"
    ],
    [
-    "10012046972682833794004",
-    "語言學習"
-   ],
-   [
     "10012011762682814468009",
     "語言學習"
    ],
@@ -17008,6 +17092,10 @@
    [
     "1001321732682372610001",
     "語言學習"
+   ],
+   [
+    "10012129532683281953005",
+    "考試用書"
    ],
    [
     "10012129532683281949008",
@@ -17151,6 +17239,10 @@
    ],
    [
     "10012089252683282800001",
+    "考試用書"
+   ],
+   [
+    "10012017492683288855005",
     "考試用書"
    ],
    [
@@ -17367,6 +17459,10 @@
    ],
    [
     "10012129532683258996004",
+    "考試用書"
+   ],
+   [
+    "10012129532683258993003",
     "考試用書"
    ],
    [
@@ -17618,6 +17714,10 @@
     "考試用書"
    ],
    [
+    "10012129532683218623001",
+    "考試用書"
+   ],
+   [
     "10012129532683218616003",
     "考試用書"
    ],
@@ -17654,7 +17754,7 @@
     "考試用書"
    ],
    [
-    "10012129532683213981007",
+    "10012129532683213982004",
     "考試用書"
    ],
    [
@@ -17675,10 +17775,6 @@
    ],
    [
     "10012022712683213983001",
-    "考試用書"
-   ],
-   [
-    "10012011762683205187004",
     "考試用書"
    ],
    [
@@ -17703,10 +17799,6 @@
    ],
    [
     "10012057132683216757005",
-    "考試用書"
-   ],
-   [
-    "10012057132683216750006",
     "考試用書"
    ],
    [
@@ -17803,10 +17895,6 @@
    ],
    [
     "10012022712683184724009",
-    "考試用書"
-   ],
-   [
-    "10012295492683185375002",
     "考試用書"
    ],
    [
@@ -18854,6 +18942,10 @@
     "國高中技職考用"
    ],
    [
+    "10012242272683264234008",
+    "生活風格"
+   ],
+   [
     "10012016082683210285009",
     "生活風格"
    ],
@@ -18867,6 +18959,10 @@
    ],
    [
     "10012013192683269618001",
+    "生活風格"
+   ],
+   [
+    "10012017492683288852004",
     "生活風格"
    ],
    [
@@ -18902,6 +18998,10 @@
     "生活風格"
    ],
    [
+    "10012010632683267956006",
+    "生活風格"
+   ],
+   [
     "10012119292683265918006",
     "生活風格"
    ],
@@ -18911,10 +19011,6 @@
    ],
    [
     "10012137252683269661007",
-    "生活風格"
-   ],
-   [
-    "10012011762683272580005",
     "生活風格"
    ],
    [
@@ -18963,10 +19059,6 @@
    ],
    [
     "10012016082683255391000",
-    "生活風格"
-   ],
-   [
-    "10012012202683261153005",
     "生活風格"
    ],
    [
@@ -19035,10 +19127,6 @@
    ],
    [
     "10012011042683038667001",
-    "生活風格"
-   ],
-   [
-    "10012157522683012464008",
     "生活風格"
    ],
    [
@@ -19514,6 +19602,10 @@
     "飲食"
    ],
    [
+    "10012013192683265923000",
+    "旅遊"
+   ],
+   [
     "10012013192683259175002",
     "旅遊"
    ],
@@ -19539,10 +19631,6 @@
    ],
    [
     "10012010632683247320001",
-    "旅遊"
-   ],
-   [
-    "10012168942683253937002",
     "旅遊"
    ],
    [
@@ -19683,10 +19771,6 @@
    ],
    [
     "10012117792683196064001",
-    "旅遊"
-   ],
-   [
-    "10012084572683199443001",
     "旅遊"
    ],
    [
@@ -19906,6 +19990,10 @@
     "醫學保健"
    ],
    [
+    "10012010632683276808006",
+    "醫學保健"
+   ],
+   [
     "10012010632683276796006",
     "醫學保健"
    ],
@@ -20022,6 +20110,10 @@
     "醫學保健"
    ],
    [
+    "10012010632683267959007",
+    "醫學保健"
+   ],
+   [
     "10012010632683267958000",
     "醫學保健"
    ],
@@ -20059,10 +20151,6 @@
    ],
    [
     "10012014082683262114005",
-    "醫學保健"
-   ],
-   [
-    "10012010302683268422005",
     "醫學保健"
    ],
    [
@@ -20182,10 +20270,6 @@
     "醫學保健"
    ],
    [
-    "10012013192683203934006",
-    "醫學保健"
-   ],
-   [
     "10012168942683180525006",
     "醫學保健"
    ],
@@ -20195,6 +20279,10 @@
    ],
    [
     "10012168942682988159000",
+    "醫學保健"
+   ],
+   [
+    "10012090342682844995001",
     "醫學保健"
    ],
    [
@@ -20214,19 +20302,15 @@
     "醫學保健"
    ],
    [
-    "10012295492682653169006",
-    "醫學保健"
+    "10012043902683277406003",
+    "自然科普"
    ],
    [
-    "10012137252683275535002",
+    "10012017492683288856002",
     "自然科普"
    ],
    [
     "10012010632683273933008",
-    "自然科普"
-   ],
-   [
-    "10012013192683276084004",
     "自然科普"
    ],
    [
@@ -20238,10 +20322,6 @@
     "自然科普"
    ],
    [
-    "10012013192683269627003",
-    "自然科普"
-   ],
-   [
     "10012013192683269623005",
     "自然科普"
    ],
@@ -20250,11 +20330,11 @@
     "自然科普"
    ],
    [
-    "10012012142683278808004",
+    "10012017492683288874006",
     "自然科普"
    ],
    [
-    "10012010302683268428007",
+    "10012012142683278808004",
     "自然科普"
    ],
    [
@@ -20306,6 +20386,10 @@
     "自然科普"
    ],
    [
+    "10012023262683260899003",
+    "自然科普"
+   ],
+   [
     "10012010632683247326003",
     "自然科普"
    ],
@@ -20346,15 +20430,7 @@
     "自然科普"
    ],
    [
-    "10012011762683243697008",
-    "自然科普"
-   ],
-   [
     "10012171212683245077006",
-    "自然科普"
-   ],
-   [
-    "10012013192683241556000",
     "自然科普"
    ],
    [
@@ -20363,6 +20439,10 @@
    ],
    [
     "10012117792683236168003",
+    "自然科普"
+   ],
+   [
+    "10012202482683235731000",
     "自然科普"
    ],
    [
@@ -20386,6 +20466,10 @@
     "自然科普"
    ],
    [
+    "10012202482683282260003",
+    "電腦"
+   ],
+   [
     "10012011762683282403004",
     "電腦"
    ],
@@ -20407,6 +20491,10 @@
    ],
    [
     "10012011762683277073007",
+    "電腦"
+   ],
+   [
+    "10012017492683288854008",
     "電腦"
    ],
    [
@@ -20519,10 +20607,6 @@
    ],
    [
     "10012011762683217562004",
-    "電腦"
-   ],
-   [
-    "10012011762683215845000",
     "電腦"
    ],
    [
@@ -20694,6 +20778,70 @@
     "電腦"
    ],
    [
+    "10012242142683290396008",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012242142683290388003",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683281338000",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683281337003",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683278693006",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683278631008",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683169332007",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012116312683286345003",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012116312683286339002",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683281982005",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683275141005",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683275135004",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683273456002",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683273455005",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683269177003",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012150962683269153007",
+    "動漫畫／圖文"
+   ],
+   [
     "10012150962683269149000",
     "動漫畫／圖文"
    ],
@@ -20731,10 +20879,6 @@
    ],
    [
     "10012171212683256408004",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012171212683254269003",
     "動漫畫／圖文"
    ],
    [
@@ -20790,10 +20934,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012011762683277530005",
-    "動漫畫／圖文"
-   ],
-   [
     "10012011762683277529009",
     "動漫畫／圖文"
    ],
@@ -20846,10 +20986,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012150962683276882006",
-    "動漫畫／圖文"
-   ],
-   [
     "10012150962683276880002",
     "動漫畫／圖文"
    ],
@@ -20870,10 +21006,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012150962683169307005",
-    "動漫畫／圖文"
-   ],
-   [
     "10012116312683281381006",
     "動漫畫／圖文"
    ],
@@ -20883,10 +21015,6 @@
    ],
    [
     "10012150962683275142002",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012150962683275136001",
     "動漫畫／圖文"
    ],
    [
@@ -20902,19 +21030,11 @@
     "動漫畫／圖文"
    ],
    [
-    "10012012142683287232005",
-    "動漫畫／圖文"
-   ],
-   [
     "10012011762683277748004",
     "動漫畫／圖文"
    ],
    [
     "10012011762683277747007",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012011762683277740008",
     "動漫畫／圖文"
    ],
    [
@@ -20982,7 +21102,7 @@
     "動漫畫／圖文"
    ],
    [
-    "10012116312683281374008",
+    "10012116312683281385004",
     "動漫畫／圖文"
    ],
    [
@@ -20995,10 +21115,6 @@
    ],
    [
     "10012150962683273457009",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012150962683266965009",
     "動漫畫／圖文"
    ],
    [
@@ -21019,10 +21135,6 @@
    ],
    [
     "10012023942683284174001",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012023942683284171000",
     "動漫畫／圖文"
    ],
    [
@@ -21070,14 +21182,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012242142683281247005",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012242142683281229001",
-    "動漫畫／圖文"
-   ],
-   [
     "10012241192683277967009",
     "動漫畫／圖文"
    ],
@@ -21106,14 +21210,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012116312683277993008",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012116312683277987007",
-    "動漫畫／圖文"
-   ],
-   [
     "10012116312683277986000",
     "動漫畫／圖文"
    ],
@@ -21134,19 +21230,11 @@
     "動漫畫／圖文"
    ],
    [
-    "10012011762683277527005",
-    "動漫畫／圖文"
-   ],
-   [
     "10012011762683259351000",
     "動漫畫／圖文"
    ],
    [
     "10012150962683273471005",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012138842683282264001",
     "動漫畫／圖文"
    ],
    [
@@ -21246,10 +21334,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012150962683265502007",
-    "動漫畫／圖文"
-   ],
-   [
     "10012150962683265497006",
     "動漫畫／圖文"
    ],
@@ -21274,10 +21358,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012011762683260677007",
-    "動漫畫／圖文"
-   ],
-   [
     "10012011762683259459003",
     "動漫畫／圖文"
    ],
@@ -21290,7 +21370,15 @@
     "動漫畫／圖文"
    ],
    [
+    "10012168942683274243007",
+    "動漫畫／圖文"
+   ],
+   [
     "10012168942683274242000",
+    "動漫畫／圖文"
+   ],
+   [
+    "10012010542683274254003",
     "動漫畫／圖文"
    ],
    [
@@ -21554,10 +21642,6 @@
     "動漫畫／圖文"
    ],
    [
-    "10012010542683187738003",
-    "動漫畫／圖文"
-   ],
-   [
     "10012010162683272713007",
     "動漫畫／圖文"
    ],
@@ -21754,6 +21838,10 @@
     "動漫畫／圖文"
    ],
    [
+    "10012150962682900390009",
+    "動漫畫／圖文"
+   ],
+   [
     "10012137252682933635009",
     "動漫畫／圖文"
    ],
@@ -21822,27 +21910,11 @@
     "動漫畫／圖文"
    ],
    [
-    "10012017642682524736009",
-    "動漫畫／圖文"
-   ],
-   [
     "10012030392682522428005",
     "動漫畫／圖文"
    ],
    [
-    "10012241782682510038001",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012011762682505662006",
-    "動漫畫／圖文"
-   ],
-   [
     "10012010542682498280003",
-    "動漫畫／圖文"
-   ],
-   [
-    "10012017642682489620009",
     "動漫畫／圖文"
    ],
    [
@@ -21896,6 +21968,14 @@
    [
     "1001285082439344",
     "動漫畫／圖文"
+   ],
+   [
+    "10012011762683270308007",
+    "輕小說"
+   ],
+   [
+    "10012017642683290390006",
+    "輕小說"
    ],
    [
     "10012011762683277085000",
@@ -22170,10 +22250,6 @@
     "輕小說"
    ],
    [
-    "10012011762683238316006",
-    "輕小說"
-   ],
-   [
     "10012011762683235691007",
     "輕小說"
    ],
@@ -22259,10 +22335,6 @@
    ],
    [
     "10012046692683240611007",
-    "輕小說"
-   ],
-   [
-    "10012046692683240284003",
     "輕小說"
    ],
    [
@@ -22426,6 +22498,10 @@
     "輕小說"
    ],
    [
+    "10012011762683176497003",
+    "輕小說"
+   ],
+   [
     "10012011762683202783001",
     "輕小說"
    ],
@@ -22495,14 +22571,6 @@
    ],
    [
     "10012011762683141041002",
-    "輕小說"
-   ],
-   [
-    "10012011762683176170005",
-    "輕小說"
-   ],
-   [
-    "10012013192683172007008",
     "輕小說"
    ],
    [
@@ -22579,10 +22647,6 @@
    ],
    [
     "10012011202683145308002",
-    "輕小說"
-   ],
-   [
-    "10012023942683144412007",
     "輕小說"
    ],
    [
@@ -22850,6 +22914,10 @@
     "輕小說"
    ],
    [
+    "10012023942682853361002",
+    "輕小說"
+   ],
+   [
     "10012013192682843952005",
     "輕小說"
    ],
@@ -22910,11 +22978,7 @@
     "輕小說"
    ],
    [
-    "1001272022682357887008",
-    "輕小說"
-   ],
-   [
-    "1001272022682357886001",
+    "1001272022682292471003",
     "輕小說"
    ],
    [
@@ -23738,7 +23802,7 @@
   ]
  },
  "jellycat": {
-  "fetched": "2026-12-28 04:17",
+  "fetched": "2026-12-29 08:22",
   "source": "https://eu.jellycat.com",
   "items": [
    {
@@ -23760,13 +23824,6 @@
     "url": "https://eu.jellycat.com/amuseables-peanut/",
     "price": "€20.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/2609/119280/A6PE__12693.1749765463.jpg?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Amuseables Croissant",
-    "url": "https://eu.jellycat.com/amuseables-croissant/",
-    "price": "€25.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3617/120883/A2CRO__94096.1749834189.jpg?c=1",
     "status": "in"
    },
    {
@@ -23826,17 +23883,17 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Baguette",
-    "url": "https://eu.jellycat.com/amuseables-baguette/",
-    "price": "€35.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/2521/119064/A2BAGET__15795.1732743228.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Bartholomew Bear Junior",
     "url": "https://eu.jellycat.com/bartholomew-bear-junior/",
     "price": "€30.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4243/123275/BARM6BO__13668.1773232036.jpg?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Amuseables Baguette",
+    "url": "https://eu.jellycat.com/amuseables-baguette/",
+    "price": "€35.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/2521/119064/A2BAGET__15795.1732743228.jpg?c=1",
     "status": "in"
    },
    {
@@ -23865,13 +23922,6 @@
     "url": "https://eu.jellycat.com/vivacious-vegetable-aubergine/",
     "price": "€20.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3736/116980/VV6A__09877.1727978485.jpg?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Clyde Capybara",
-    "url": "https://eu.jellycat.com/clyde-capybara/",
-    "price": "€50.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/2879/119542/CLY6C__99205.1750294752.jpg?c=1",
     "status": "in"
    },
    {
@@ -23928,13 +23978,6 @@
     "url": "https://eu.jellycat.com/amuseables-boiled-egg-graduation/",
     "price": "€28.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3797/124408/A6BEGR__97358.1788351946.png?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Amuseables Coffee Cup",
-    "url": "https://eu.jellycat.com/amuseables-coffee-cup/",
-    "price": "€30.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/2596/119244/A6COFC__77410.1732743360.jpg?c=1",
     "status": "in"
    },
    {
@@ -24155,13 +24198,6 @@
     "status": "in"
    },
    {
-    "name": "Bashful Bunny ‘Gold Medal Ski’",
-    "url": "https://eu.jellycat.com/bashful-bunny-gold-medal-ski-outfit/",
-    "price": "€65.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4358/122937/BAS3BSK__51522.1769531171.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Amuseables Crunchfall Pecan Pie",
     "url": "https://eu.jellycat.com/amuseables-crunchfall-pecan-pie/",
     "price": "€35.00",
@@ -24183,17 +24219,17 @@
     "status": "in"
    },
    {
-    "name": "Munro Scottie Dog 'Winter Jumper'",
-    "url": "https://eu.jellycat.com/munro-scottie-dog-winter-jumper-outfit/",
-    "price": "€55.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4517/124359/MUN2JUM__29932.1787585172.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Fuddlewuddle Elephant",
     "url": "https://eu.jellycat.com/fuddlewuddle-elephant/",
     "price": "€33.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4436/123299/FW6EUS__94671.1773246393.jpg?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Munro Scottie Dog 'Winter Jumper'",
+    "url": "https://eu.jellycat.com/munro-scottie-dog-winter-jumper-outfit/",
+    "price": "€55.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4517/124359/MUN2JUM__29932.1787585172.jpg?c=1",
     "status": "in"
    },
    {
@@ -24218,13 +24254,6 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Pinecone Tree",
-    "url": "https://eu.jellycat.com/amuseables-pinecone-tree/",
-    "price": "€84.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4542/124655/A6ATR__53583.1790686728.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Luxe Bunny Phillipa",
     "url": "https://eu.jellycat.com/luxe-bunny-phillipa/",
     "price": "€48.00",
@@ -24232,10 +24261,10 @@
     "status": "in"
    },
    {
-    "name": "Bartholomew Bear Backpack",
-    "url": "https://eu.jellycat.com/bartholomew-bear-backpack/",
-    "price": "€75.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3878/119404/BAR4BP__79955.1732743478.jpg?c=1",
+    "name": "Amuseables Pinecone Tree",
+    "url": "https://eu.jellycat.com/amuseables-pinecone-tree/",
+    "price": "€84.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4542/124655/A6ATR__53583.1790686728.jpg?c=1",
     "status": "in"
    },
    {
@@ -24243,6 +24272,13 @@
     "url": "https://eu.jellycat.com/larry-lobster-sailor-outfit/",
     "price": "€75.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4456/123539/LOB2LAR__82787.1776943679.jpg?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Bartholomew Bear Backpack",
+    "url": "https://eu.jellycat.com/bartholomew-bear-backpack/",
+    "price": "€75.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3878/119404/BAR4BP__79955.1732743478.jpg?c=1",
     "status": "in"
    },
    {
@@ -24288,27 +24324,6 @@
     "status": "in"
    },
    {
-    "name": "Zyllan Alien",
-    "url": "https://eu.jellycat.com/zyllan-alien/",
-    "price": "€45.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4427/123153/AL3GRE__58803.1772468804.jpg?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Amuseables Ivy",
-    "url": "https://eu.jellycat.com/amuseables-ivy/",
-    "price": "€55.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4420/123173/A2IVY__28856.1772468805.jpg?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Amuseables Garlic",
-    "url": "https://eu.jellycat.com/amuseables-garlic/",
-    "price": "€30.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4498/124184/A4GAR__26420.1785165968.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Bisoux Poodle",
     "url": "https://eu.jellycat.com/bisoux-poodle/",
     "price": "€48.00",
@@ -24323,10 +24338,17 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Blue Spruce Christmas Tree",
-    "url": "https://eu.jellycat.com/amuseables-blue-spruce-christmas-tree/",
+    "name": "Amuseables Ivy",
+    "url": "https://eu.jellycat.com/amuseables-ivy/",
+    "price": "€55.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4420/123173/A2IVY__28856.1772468805.jpg?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Amuseables Garlic",
+    "url": "https://eu.jellycat.com/amuseables-garlic/",
     "price": "€30.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3614/111365/A2BSXMAS__92875.1727974536.jpg?c=1",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4498/124184/A4GAR__26420.1785165968.jpg?c=1",
     "status": "in"
    },
    {
@@ -24393,6 +24415,13 @@
     "status": "in"
    },
    {
+    "name": "Vallay Sheep",
+    "url": "https://eu.jellycat.com/vallay-sheep/",
+    "price": "€54.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4590/125313/VAL2SH__69039.1797547687.png?c=1",
+    "status": "in"
+   },
+   {
     "name": "Amuseables Sports Warni Yellow Card",
     "url": "https://eu.jellycat.com/amuseables-sports-warni-yellow-card/",
     "price": "€25.00",
@@ -24404,13 +24433,6 @@
     "url": "https://eu.jellycat.com/jellycat-jack-alpine/",
     "price": "€80.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4546/124627/JELC3C__57838.1790686661.jpg?c=1",
-    "status": "in"
-   },
-   {
-    "name": "Vallay Sheep",
-    "url": "https://eu.jellycat.com/vallay-sheep/",
-    "price": "€54.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4590/125313/VAL2SH__69039.1797547687.png?c=1",
     "status": "in"
    },
    {
@@ -24463,17 +24485,17 @@
     "status": "in"
    },
    {
-    "name": "Tawoola Owl",
-    "url": "https://eu.jellycat.com/tawoola-owl/",
-    "price": "€60.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4516/124847/GRU3WL__15016.1792078029.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Schmoo Poodle",
     "url": "https://eu.jellycat.com/schmoo-poodle/",
     "price": "€66.00",
     "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4587/125318/PDL3DOG__84764.1797547690.png?c=1",
+    "status": "in"
+   },
+   {
+    "name": "Tawoola Owl",
+    "url": "https://eu.jellycat.com/tawoola-owl/",
+    "price": "€60.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4516/124847/GRU3WL__15016.1792078029.jpg?c=1",
     "status": "in"
    },
    {
@@ -24491,10 +24513,10 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Fitzsnug Mitten",
-    "url": "https://eu.jellycat.com/amuseables-fitzsnug-mitten/",
-    "price": "€36.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4548/124764/A4MITTE__75337.1791458865.jpg?c=1",
+    "name": "Amuseables Fraisier Smoothie",
+    "url": "https://eu.jellycat.com/amuseables-fraisier-smoothie/",
+    "price": "€42.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4583/125328/A4SMTH__58176.1797547698.png?c=1",
     "status": "in"
    },
    {
@@ -24505,10 +24527,10 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Fraisier Smoothie",
-    "url": "https://eu.jellycat.com/amuseables-fraisier-smoothie/",
-    "price": "€42.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4583/125328/A4SMTH__58176.1797547698.png?c=1",
+    "name": "Amuseables Fitzsnug Mitten",
+    "url": "https://eu.jellycat.com/amuseables-fitzsnug-mitten/",
+    "price": "€36.00",
+    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/4548/124764/A4MITTE__75337.1791458865.jpg?c=1",
     "status": "in"
    },
    {
@@ -24582,13 +24604,6 @@
     "status": "in"
    },
    {
-    "name": "Amuseables Moon Soother",
-    "url": "https://eu.jellycat.com/amuseables-moon-soother/",
-    "price": "€35.00",
-    "image": "https://cdn11.bigcommerce.com/s-fz2bnmwg7y/images/stencil/400x400/products/3807/116618/SO4MOON__59386.1727978245.jpg?c=1",
-    "status": "in"
-   },
-   {
     "name": "Amuseables Sports Walston Whistle",
     "url": "https://eu.jellycat.com/amuseables-sports-walston-whistle/",
     "price": "€38.00",
@@ -24654,26 +24669,26 @@
   ]
  },
  "eslite_jc": {
-  "fetched": "2026-12-28 04:17",
+  "fetched": "2026-12-29 08:22",
   "source": "誠品線上搜尋服務與商品頁門市庫存",
   "items": [
-   {
-    "id": "10042273202683235817001",
-    "name": "Jellycat趣味熱狗/ 11cm",
-    "price": 1602,
-    "url": "https://www.eslite.com/product/10042273202683235817001",
-    "image": "https://s.eslite.com/b2b/newItem/2026/09/24/4377_110456823_685_mainCoverImage1.png",
-    "listed": "2026-09-24",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
    {
     "id": "10042273202683235818008",
     "name": "Jellycat趣味太陽蛋吐司/ 12cm",
     "price": 1782,
     "url": "https://www.eslite.com/product/10042273202683235818008",
     "image": "https://s.eslite.com/b2b/newItem/2026/09/24/4377_110625902_35_mainCoverImage1.png",
+    "listed": "2026-09-24",
+    "online": true,
+    "stores": null,
+    "flagship": false
+   },
+   {
+    "id": "10042273202683235817001",
+    "name": "Jellycat趣味熱狗/ 11cm",
+    "price": 1602,
+    "url": "https://www.eslite.com/product/10042273202683235817001",
+    "image": "https://s.eslite.com/b2b/newItem/2026/09/24/4377_110456823_685_mainCoverImage1.png",
     "listed": "2026-09-24",
     "online": true,
     "stores": null,
@@ -24713,22 +24728,22 @@
     "flagship": false
    },
    {
-    "id": "10042273202683177204006",
-    "name": "Jellycat奢華致臻安撫碎花兔/ Blushkin Blossom粉紅玫瑰/ 31cm",
+    "id": "10042273202683177203009",
+    "name": "Jellycat奢華致臻安撫碎花兔/ Thistlepop Blossom薊花紫/ 31cm",
     "price": 2232,
-    "url": "https://www.eslite.com/product/10042273202683177204006",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/25/8875_161556033_581_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10042273202683177203009",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/25/8875_161351656_676_mainCoverImage1.jpg",
     "listed": "2026-06-25",
     "online": true,
     "stores": null,
     "flagship": false
    },
    {
-    "id": "10042273202683177203009",
-    "name": "Jellycat奢華致臻安撫碎花兔/ Thistlepop Blossom薊花紫/ 31cm",
+    "id": "10042273202683177204006",
+    "name": "Jellycat奢華致臻安撫碎花兔/ Blushkin Blossom粉紅玫瑰/ 31cm",
     "price": 2232,
-    "url": "https://www.eslite.com/product/10042273202683177203009",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/25/8875_161351656_676_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10042273202683177204006",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/25/8875_161556033_581_mainCoverImage1.jpg",
     "listed": "2026-06-25",
     "online": true,
     "stores": null,
@@ -24746,11 +24761,11 @@
     "flagship": false
    },
    {
-    "id": "10042273202683165036008",
-    "name": "Jellycat趣味加州捲/ 9cm",
-    "price": 1602,
-    "url": "https://www.eslite.com/product/10042273202683165036008",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/05/8875_140649086_959_mainCoverImage1.jpg",
+    "id": "10042273202683165038002",
+    "name": "Jellycat趣味手捲壽司/ 13cm",
+    "price": 1683,
+    "url": "https://www.eslite.com/product/10042273202683165038002",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/05/8875_141059538_10_mainCoverImage1.jpg",
     "listed": "2026-06-05",
     "online": true,
     "stores": null,
@@ -24768,34 +24783,12 @@
     "flagship": false
    },
    {
-    "id": "10042273202683165038002",
-    "name": "Jellycat趣味手捲壽司/ 13cm",
-    "price": 1683,
-    "url": "https://www.eslite.com/product/10042273202683165038002",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/05/8875_141059538_10_mainCoverImage1.jpg",
+    "id": "10042273202683165036008",
+    "name": "Jellycat趣味加州捲/ 9cm",
+    "price": 1602,
+    "url": "https://www.eslite.com/product/10042273202683165036008",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/05/8875_140649086_959_mainCoverImage1.jpg",
     "listed": "2026-06-05",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
-   {
-    "id": "10042273202683163070004",
-    "name": "Jellycat足球/ 27cm",
-    "price": 2958,
-    "url": "https://www.eslite.com/product/10042273202683163070004",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_140631955_87_mainCoverImage1.jpg",
-    "listed": "2026-06-01",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
-   {
-    "id": "10042273202683163076006",
-    "name": "Jellycat鵜鶘/ 34cm",
-    "price": 3582,
-    "url": "https://www.eslite.com/product/10042273202683163076006",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_141408380_923_mainCoverImage1.jpg",
-    "listed": "2026-06-01",
     "online": true,
     "stores": null,
     "flagship": false
@@ -24806,28 +24799,6 @@
     "price": 3582,
     "url": "https://www.eslite.com/product/10042273202683163077003",
     "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_141623453_373_mainCoverImage1.jpg",
-    "listed": "2026-06-01",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
-   {
-    "id": "10042273202683163079007",
-    "name": "Jellycat錦鯉/ 20cm",
-    "price": 2052,
-    "url": "https://www.eslite.com/product/10042273202683163079007",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_142554628_78_mainCoverImage1.jpg",
-    "listed": "2026-06-01",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
-   {
-    "id": "10042273202683163098008",
-    "name": "Jellycat螃蟹/ 17cm",
-    "price": 2592,
-    "url": "https://www.eslite.com/product/10042273202683163098008",
-    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_142823425_116_mainCoverImage1.jpg",
     "listed": "2026-06-01",
     "online": true,
     "stores": null,
@@ -24845,6 +24816,28 @@
     "flagship": false
    },
    {
+    "id": "10042273202683163076006",
+    "name": "Jellycat鵜鶘/ 34cm",
+    "price": 3582,
+    "url": "https://www.eslite.com/product/10042273202683163076006",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_141408380_923_mainCoverImage1.jpg",
+    "listed": "2026-06-01",
+    "online": true,
+    "stores": null,
+    "flagship": false
+   },
+   {
+    "id": "10042273202683163098008",
+    "name": "Jellycat螃蟹/ 17cm",
+    "price": 2592,
+    "url": "https://www.eslite.com/product/10042273202683163098008",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_142823425_116_mainCoverImage1.jpg",
+    "listed": "2026-06-01",
+    "online": true,
+    "stores": null,
+    "flagship": false
+   },
+   {
     "id": "10042273202683163075009",
     "name": "Jellycat滑輪溜冰趣味太陽/ 30cm",
     "price": 2592,
@@ -24856,23 +24849,23 @@
     "flagship": false
    },
    {
-    "id": "10042273202683084189007",
-    "name": "Jellycat趣味胡蘿蔔/ 28cm",
-    "price": 1782,
-    "url": "https://www.eslite.com/product/10042273202683084189007",
-    "image": "https://s.eslite.com/b2b/newItem/2026/04/30/8875_160152772_615_mainCoverImage1.jpg",
-    "listed": "2026-04-30",
+    "id": "10042273202683163079007",
+    "name": "Jellycat錦鯉/ 20cm",
+    "price": 2052,
+    "url": "https://www.eslite.com/product/10042273202683163079007",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_142554628_78_mainCoverImage1.jpg",
+    "listed": "2026-06-01",
     "online": true,
     "stores": null,
     "flagship": false
    },
    {
-    "id": "10042273202683137537007",
-    "name": "Jellycat趣味常春藤盆栽/ 16cm",
-    "price": 2592,
-    "url": "https://www.eslite.com/product/10042273202683137537007",
-    "image": "https://s.eslite.com/b2b/newItem/2026/04/30/8875_155914060_851_mainCoverImage1.jpg",
-    "listed": "2026-04-30",
+    "id": "10042273202683163070004",
+    "name": "Jellycat足球/ 27cm",
+    "price": 2958,
+    "url": "https://www.eslite.com/product/10042273202683163070004",
+    "image": "https://s.eslite.com/b2b/newItem/2026/06/01/8875_140631955_87_mainCoverImage1.jpg",
+    "listed": "2026-06-01",
     "online": true,
     "stores": null,
     "flagship": false
@@ -24900,22 +24893,33 @@
     "flagship": false
    },
    {
-    "id": "10042273202683125395008",
-    "name": "Jellycat趣味生日蛋糕/ 16cm",
-    "price": 2052,
-    "url": "https://www.eslite.com/product/10042273202683125395008",
-    "image": "https://s.eslite.com/b2b/newItem/2026/04/01/8875_161439861_551_mainCoverImage1.jpg",
-    "listed": "2026-04-01",
+    "id": "10042273202683137537007",
+    "name": "Jellycat趣味常春藤盆栽/ 16cm",
+    "price": 2592,
+    "url": "https://www.eslite.com/product/10042273202683137537007",
+    "image": "https://s.eslite.com/b2b/newItem/2026/04/30/8875_155914060_851_mainCoverImage1.jpg",
+    "listed": "2026-04-30",
     "online": true,
     "stores": null,
     "flagship": false
    },
    {
-    "id": "10042273202683125387003",
-    "name": "Jellycat趣味綠橄欖/ 14cm",
-    "price": 2142,
-    "url": "https://www.eslite.com/product/10042273202683125387003",
-    "image": "https://s.eslite.com/b2b/newItem/2026/04/01/8875_122614054_501_mainCoverImage1.jpg",
+    "id": "10042273202683084189007",
+    "name": "Jellycat趣味胡蘿蔔/ 28cm",
+    "price": 1782,
+    "url": "https://www.eslite.com/product/10042273202683084189007",
+    "image": "https://s.eslite.com/b2b/newItem/2026/04/30/8875_160152772_615_mainCoverImage1.jpg",
+    "listed": "2026-04-30",
+    "online": true,
+    "stores": null,
+    "flagship": false
+   },
+   {
+    "id": "10042273202683125392007",
+    "name": "Jellycat小巴賽羅熊/ 18cm",
+    "price": 1692,
+    "url": "https://www.eslite.com/product/10042273202683125392007",
+    "image": "https://s.eslite.com/b2b/newItem/2026/04/01/8875_142339818_568_mainCoverImage1.jpg",
     "listed": "2026-04-01",
     "online": true,
     "stores": null,
@@ -24933,6 +24937,17 @@
     "flagship": false
    },
    {
+    "id": "10042273202683125395008",
+    "name": "Jellycat趣味生日蛋糕/ 16cm",
+    "price": 2052,
+    "url": "https://www.eslite.com/product/10042273202683125395008",
+    "image": "https://s.eslite.com/b2b/newItem/2026/04/01/8875_161439861_551_mainCoverImage1.jpg",
+    "listed": "2026-04-01",
+    "online": true,
+    "stores": null,
+    "flagship": false
+   },
+   {
     "id": "10042273202683125388000",
     "name": "Jellycat盆栽兔/ 典雅白/ 31cm",
     "price": 2232,
@@ -24944,11 +24959,11 @@
     "flagship": false
    },
    {
-    "id": "10042273202683125392007",
-    "name": "Jellycat小巴賽羅熊/ 18cm",
-    "price": 1692,
-    "url": "https://www.eslite.com/product/10042273202683125392007",
-    "image": "https://s.eslite.com/b2b/newItem/2026/04/01/8875_142339818_568_mainCoverImage1.jpg",
+    "id": "10042273202683125387003",
+    "name": "Jellycat趣味綠橄欖/ 14cm",
+    "price": 2142,
+    "url": "https://www.eslite.com/product/10042273202683125387003",
+    "image": "https://s.eslite.com/b2b/newItem/2026/04/01/8875_122614054_501_mainCoverImage1.jpg",
     "listed": "2026-04-01",
     "online": true,
     "stores": null,
@@ -24977,22 +24992,11 @@
     "flagship": false
    },
    {
-    "id": "10042273202683084187003",
-    "name": "Jellycat趣味蘆筍/ 22cm",
+    "id": "10042273202683084186006",
+    "name": "Jellycat趴趴史瑪吉小粉紅豬/ 24cm",
     "price": 2052,
-    "url": "https://www.eslite.com/product/10042273202683084187003",
-    "image": "https://s.eslite.com/b2b/newItem/2026/02/04/8875_113737114_588_mainCoverImage1.jpg",
-    "listed": "2026-02-04",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
-   {
-    "id": "10042273202683092679002",
-    "name": "Jellycat趣味胡蘿蔔蛋糕/ 15cm",
-    "price": 2052,
-    "url": "https://www.eslite.com/product/10042273202683092679002",
-    "image": "https://s.eslite.com/b2b/newItem/2026/02/04/8875_113221338_937_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10042273202683084186006",
+    "image": "https://s.eslite.com/b2b/newItem/2026/02/04/8875_112910277_289_mainCoverImage1.jpg",
     "listed": "2026-02-04",
     "online": true,
     "stores": null,
@@ -25010,11 +25014,22 @@
     "flagship": false
    },
    {
-    "id": "10042273202683084186006",
-    "name": "Jellycat趴趴史瑪吉小粉紅豬/ 24cm",
+    "id": "10042273202683092679002",
+    "name": "Jellycat趣味胡蘿蔔蛋糕/ 15cm",
     "price": 2052,
-    "url": "https://www.eslite.com/product/10042273202683084186006",
-    "image": "https://s.eslite.com/b2b/newItem/2026/02/04/8875_112910277_289_mainCoverImage1.jpg",
+    "url": "https://www.eslite.com/product/10042273202683092679002",
+    "image": "https://s.eslite.com/b2b/newItem/2026/02/04/8875_113221338_937_mainCoverImage1.jpg",
+    "listed": "2026-02-04",
+    "online": true,
+    "stores": null,
+    "flagship": false
+   },
+   {
+    "id": "10042273202683084187003",
+    "name": "Jellycat趣味蘆筍/ 22cm",
+    "price": 2052,
+    "url": "https://www.eslite.com/product/10042273202683084187003",
+    "image": "https://s.eslite.com/b2b/newItem/2026/02/04/8875_113737114_588_mainCoverImage1.jpg",
     "listed": "2026-02-04",
     "online": true,
     "stores": null,
@@ -25219,22 +25234,22 @@
     "flagship": true
    },
    {
-    "id": "10042273202682559223000",
-    "name": "Jellycat雛菊盆栽/ 34cm",
-    "price": 3132,
-    "url": "https://www.eslite.com/product/10042273202682559223000",
-    "image": "https://s.eslite.com/b2b/newItem/2024/05/21/988_115627805_430_mainCoverImage1.jpg",
+    "id": "10042273202682578627001",
+    "name": "Jellycat熊麻吉/巴賽羅熊/ 16cm",
+    "price": 1152,
+    "url": "https://www.eslite.com/product/10042273202682578627001",
+    "image": "https://s.eslite.com/b2b/newItem/2024/05/21/988_120618456_441_mainCoverImage1.jpg",
     "listed": "2024-05-21",
     "online": true,
     "stores": null,
     "flagship": false
    },
    {
-    "id": "10042273202682578627001",
-    "name": "Jellycat熊麻吉/巴賽羅熊/ 16cm",
-    "price": 1152,
-    "url": "https://www.eslite.com/product/10042273202682578627001",
-    "image": "https://s.eslite.com/b2b/newItem/2024/05/21/988_120618456_441_mainCoverImage1.jpg",
+    "id": "10042273202682559223000",
+    "name": "Jellycat雛菊盆栽/ 34cm",
+    "price": 3132,
+    "url": "https://www.eslite.com/product/10042273202682559223000",
+    "image": "https://s.eslite.com/b2b/newItem/2024/05/21/988_115627805_430_mainCoverImage1.jpg",
     "listed": "2024-05-21",
     "online": true,
     "stores": null,
@@ -25296,17 +25311,6 @@
     "flagship": false
    },
    {
-    "id": "10042273202682453586003",
-    "name": "Jellycat寶貝粉兔玩偶/ 31cm",
-    "price": 1512,
-    "url": "https://www.eslite.com/product/10042273202682453586003",
-    "image": "https://s.eslite.com/b2b/newItem/2023/09/22/988_112458398_934_mainCoverImage1.jpg",
-    "listed": "2023-09-22",
-    "online": true,
-    "stores": [],
-    "flagship": true
-   },
-   {
     "id": "10042273202683196522006",
     "name": "Jellycat寶貝粉兔玩偶/ 31cm",
     "price": 1692,
@@ -25316,6 +25320,17 @@
     "online": true,
     "stores": null,
     "flagship": false
+   },
+   {
+    "id": "10042273202682453586003",
+    "name": "Jellycat寶貝粉兔玩偶/ 31cm",
+    "price": 1512,
+    "url": "https://www.eslite.com/product/10042273202682453586003",
+    "image": "https://s.eslite.com/b2b/newItem/2023/09/22/988_112458398_934_mainCoverImage1.jpg",
+    "listed": "2023-09-22",
+    "online": true,
+    "stores": [],
+    "flagship": true
    },
    {
     "id": "10042273202682452051007",
@@ -25340,17 +25355,6 @@
     "flagship": true
    },
    {
-    "id": "10042273202682390742005",
-    "name": "Jellycat趣味足球/ 23cm",
-    "price": 3132,
-    "url": "https://www.eslite.com/product/10042273202682390742005",
-    "image": "https://s.eslite.com/b2b/newItem/2023/05/30/20230530160042Football_1000x1000_01.jpg",
-    "listed": "2023-05-30",
-    "online": true,
-    "stores": null,
-    "flagship": false
-   },
-   {
     "id": "1004332912682365605007",
     "name": "Jellycat經典拿鐵灰兔/ 18cm",
     "price": 1512,
@@ -25362,22 +25366,22 @@
     "flagship": true
    },
    {
-    "id": "1004332912682125314002",
-    "name": "Jellycat迷人茄子/ 16cm",
-    "price": 1332,
-    "url": "https://www.eslite.com/product/1004332912682125314002",
-    "image": "https://s.eslite.com/upload/product/o/2682125314002/20230310062908450219.jpg",
+    "id": "1004332912682350745008",
+    "name": "Jellycat哭哭蛙/ 13cm",
+    "price": 2052,
+    "url": "https://www.eslite.com/product/1004332912682350745008",
+    "image": "https://s.eslite.com/upload/product/o/2682350745008/20230310035217137493.jpg",
     "listed": "2023-03-10",
     "online": true,
     "stores": null,
     "flagship": false
    },
    {
-    "id": "1004332912682350745008",
-    "name": "Jellycat哭哭蛙/ 13cm",
-    "price": 2052,
-    "url": "https://www.eslite.com/product/1004332912682350745008",
-    "image": "https://s.eslite.com/upload/product/o/2682350745008/20230310035217137493.jpg",
+    "id": "1004332912682125314002",
+    "name": "Jellycat迷人茄子/ 16cm",
+    "price": 1332,
+    "url": "https://www.eslite.com/product/1004332912682125314002",
+    "image": "https://s.eslite.com/upload/product/o/2682125314002/20230310062908450219.jpg",
     "listed": "2023-03-10",
     "online": true,
     "stores": null,
@@ -25406,22 +25410,22 @@
     "flagship": true
    },
    {
-    "id": "1004332912682199635003",
-    "name": "Jellycat花生企鵝/ Medium/ 23cm",
-    "price": 1782,
-    "url": "https://www.eslite.com/product/1004332912682199635003",
-    "image": "https://s.eslite.com/upload/product/o/2682199635003/20221207032827708899.jpg",
+    "id": "1004332912682238740002",
+    "name": "Jellycat花生企鵝/ Small/ 11cm",
+    "price": 1512,
+    "url": "https://www.eslite.com/product/1004332912682238740002",
+    "image": "https://s.eslite.com/upload/product/o/2682238740002/20221207032831273906.jpg",
     "listed": "2022-12-07",
     "online": true,
     "stores": null,
     "flagship": false
    },
    {
-    "id": "1004332912682238740002",
-    "name": "Jellycat花生企鵝/ Small/ 11cm",
-    "price": 1512,
-    "url": "https://www.eslite.com/product/1004332912682238740002",
-    "image": "https://s.eslite.com/upload/product/o/2682238740002/20221207032831273906.jpg",
+    "id": "1004332912682199635003",
+    "name": "Jellycat花生企鵝/ Medium/ 23cm",
+    "price": 1782,
+    "url": "https://www.eslite.com/product/1004332912682199635003",
+    "image": "https://s.eslite.com/upload/product/o/2682199635003/20221207032827708899.jpg",
     "listed": "2022-12-07",
     "online": true,
     "stores": null,
