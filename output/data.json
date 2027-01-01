@@ -30,7 +30,8 @@
     ],
     "comment": "Project page: https://first-real2sim.github.io",
     "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Place further validate the geometry and appearance of newly revealed surfaces.",
-    "url": "https://arxiv.org/abs/2612.51199"
+    "url": "https://arxiv.org/abs/2612.51199",
+    "figure": "https://arxiv.org/html/2612.51199/2612.51199v1/fig2.png"
    },
    {
     "id": "2612.51197",
@@ -56,7 +57,8 @@
     ],
     "comment": "",
     "abstract": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.",
-    "url": "https://arxiv.org/abs/2612.51197"
+    "url": "https://arxiv.org/abs/2612.51197",
+    "figure": "https://arxiv.org/html/2612.51197/2612.51197v1/overview.png"
    },
    {
     "id": "2612.51192",
@@ -90,7 +92,8 @@
     ],
     "comment": "23 pages, 11 figures. Project page: https://projects.thelabone.org/dreamone/",
     "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
-    "url": "https://arxiv.org/abs/2612.51192"
+    "url": "https://arxiv.org/abs/2612.51192",
+    "figure": "https://arxiv.org/html/2612.51192/2612.51192v1/img_framework.png"
    },
    {
     "id": "2612.51184",
@@ -122,7 +125,8 @@
     ],
     "comment": "17 pages including technical supplement; 4 main figures and 11 supplementary figures",
     "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
-    "url": "https://arxiv.org/abs/2612.51184"
+    "url": "https://arxiv.org/abs/2612.51184",
+    "figure": "https://arxiv.org/html/2612.51184/2612.51184v1/Figures/image_6.png"
    },
    {
     "id": "2612.51179",
@@ -150,7 +154,8 @@
     ],
     "comment": "9 pages",
     "abstract": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.",
-    "url": "https://arxiv.org/abs/2612.51179"
+    "url": "https://arxiv.org/abs/2612.51179",
+    "figure": "https://arxiv.org/html/2612.51179/2612.51179v1/figures/example1.png"
    },
    {
     "id": "2612.51173",
@@ -179,7 +184,8 @@
     ],
     "comment": "19 pages, 4 figures, 2 tables",
     "abstract": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count image itself, and the injected noise is scaled by the pixel-wise residual between the low-count and full-count images, a heuristic proxy for spatially varying degradation. Approach: ReSPET learns the conditional distribution of the full-count image given the low-count image, and sampling starts from the low-count image. We used whole-body $^{18}$F-FDG PET scans of 961 patients from the Ultra-low Dose PET (UDPET) challenge, acquired on two total-body scanners (Quadra and uExplorer). Low-count images (five levels, 1%-25% of full count) were generated from the same acquisition. We trained one 2D coronal model per count level, with patient-level splitting and 177 test patients. ReSPET was compared with U-Net, SwinIR, CycleGAN and the generalized Ornstein-Uhlenbeck bridge (GOUB) using patient-level peak signal-to-noise ratio (PSNR), structural similarity index (SSIM) and normalized mean absolute error (NMAE). Main results: ReSPET achieved the best PSNR, SSIM and NMAE at every count level. At 1%, its PSNR and SSIM were 1.72 dB and 0.019 higher than the strongest baseline (SwinIR), and NMAE was about 24% lower. Margins shrank at higher counts; at 25%, the PSNR difference from U-Net (0.02 dB) was not statistically significant. Significance: ReSPET improved fidelity, mainly at very low counts, with few sampling steps. Quantitative accuracy and lesion detectability were not assessed and need further evaluation before clinical use.",
-    "url": "https://arxiv.org/abs/2612.51173"
+    "url": "https://arxiv.org/abs/2612.51173",
+    "figure_tries": 1
    },
    {
     "id": "2612.51172",
@@ -205,7 +211,8 @@
     ],
     "comment": "24 pages, 6 figures, 8 tables",
     "abstract": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agents write or convert solver inputs directly from memory, they often introduce syntax errors, convention mismatches, and unverified dynamics. Existing neutral formats provide neither machine-checkable approximation assumptions nor agent lookup guidance, whereas recent multibody language-model studies focus on single-solver code generation. This article presents a cross-solver multibody domain skill organizing modelling, translation, and verification into a closed four-stage workflow. Rather than emitting solver-specific files directly, the agent queries a read-only semantic catalogue, authors a solver-neutral rigid-body model checked for initial kinematic closure, projects it forward under explicit realization contracts and refusal boundaries, and verifies centre-of-mass positions and spatial orientations. The conversion layer achieves sub-micrometre median agreement on exact-contract elementary laws and meets position, orientation, and archival energy criteria across multibody assemblies and IFToMM benchmarks spanning five solvers. Agent evaluations combining component removals, an open-weight sweep, and failure analyses confirm the value of catalogue and workflow guidance while identifying multi-step tool execution and spatial assembly as the main open-weight bottlenecks.",
-    "url": "https://arxiv.org/abs/2612.51172"
+    "url": "https://arxiv.org/abs/2612.51172",
+    "figure": "https://arxiv.org/html/2612.51172/2612.51172v1/fig02_catalog_matrix.png"
    },
    {
     "id": "2612.51166",
@@ -229,7 +236,8 @@
     ],
     "comment": "46 pages, 2 figures. Partial formal verification in Lean",
     "abstract": "We construct a finite Gaussian relay network whose capacity is a noncomputable real number. One source sends one message to one destination. Each node has a single antenna. The gains are rational, the relays are strictly causal and the noises are independent standard white Gaussian processes. Computing the capacity of this fixed network to arbitrary precision is Turing equivalent to solving the halting problem. More generally, the capacities of finite acyclic networks in this model with unit power at every transmitter are exactly the finite limits of computable nondecreasing sequences of nonnegative rational numbers. On the same graph we can obtain every positive such limit by varying only the link gains, all positive and each with a finite binary expansion. The sum capacities of scalar Gaussian interference channels with rational gains and unit powers have exactly the same range, including zero. One fixed number of users suffices. Given a relay network with $N$ nodes, one algorithm can estimate its capacity with a worst-case error of order $N$ bits per use for unrestricted gains and of order $\\log N$ for gains of magnitude at most one. Both orders are optimal, even if we give the algorithm an explicit formula for the cut-set bound.",
-    "url": "https://arxiv.org/abs/2612.51166"
+    "url": "https://arxiv.org/abs/2612.51166",
+    "figure": ""
    },
    {
     "id": "2612.51164",
@@ -259,7 +267,8 @@
     ],
     "comment": "",
     "abstract": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
-    "url": "https://arxiv.org/abs/2612.51164"
+    "url": "https://arxiv.org/abs/2612.51164",
+    "figure": "https://arxiv.org/html/2612.51164/2612.51164v1/figures/1d_visualization.png"
    },
    {
     "id": "2612.51158",
@@ -284,7 +293,8 @@
     ],
     "comment": "40 pages, 2 Tables, 3 Pseudocodes",
     "abstract": "We study fully-dynamic rooted Directed Steiner Tree (DST) and Strongly Connected Steiner Subgraph (SCSS) on weighted digraphs under terminal updates. Unlike undirected graphs, asymmetry triggers a phase transition: terminal-only solutions suffer an $Ω(k)$ gap, symmetric primitives fail, and $O(1)$ recourse forces super-constant ratios with unbounded time. We map five regimes (deterministic and adaptive unless noted): (1) Two-hop spiders: Price-separated covering and priority refreshes give poly-time $O(\\log^3 n)$-approx.\\ in $8$ worst-case (WC) ($3$ prefix-amortized) exact-assignment and $6$ subgraph physical edits ($5$/$4$ free), $O(f\\log n)$ time for frequency $f$, $Ω(\\sqrt{n})$ LBs at $\\le 5$/$\\le 3$ edits, and tight $K$-tradeoffs. (2) Planar digraphs ($α=\\infty$): Binary-interval $3$-path separators, replay-free resets, and a rotating virtual anchor yield poly-time $O(\\log^6 n)$-approx.\\ in $O(1)$ WC metric edits ($36$/$72$ DST; $O(1)$ SCSS), plus $O(\\log^2 K)$ in $O(\\log K)$ edits. (3) Layered/general graphs: Greedy calendars and decoupled depths give WC recourse; fractional cut replay yields oblivious expected $O(\\mathrm{polylog}\\,n)$ ratios in $O(L)$ physical/$O(1)$ metric WC edits, with flow-LP and adaptive-rounding barriers. (4) $α$-Asymmetric digraphs: Euler-tour sequences lift undirected bounds to out-arborescences (DST) and cycles (SCSS) of ratio $(1+α)ρ_{\\mathrm{und}}$ with no $α$-loss in time, space, or edits, plus $O(\\sqrtα)$ and poly-time $O(α^{2/3})$ on $[1,α]$-metrics. (5) Treewidth, materialization, barriers: Exact-cost DST in $O(f(τ)\\log n)$ WC time; one-shot physical materialization (linear on DAGs vs.\\ Negative-Triangle hardness for evaluation/expansion); and tight recourse plus SETH/OMv time barriers up to $2^{(\\log_2 n)^{1-η}}$-approx. (Abstract revised to meet arXiv requirements)",
-    "url": "https://arxiv.org/abs/2612.51158"
+    "url": "https://arxiv.org/abs/2612.51158",
+    "figure": ""
    },
    {
     "id": "2612.51152",
@@ -309,7 +319,8 @@
     ],
     "comment": "26 pages, including an 11-page supplement. 13 figures, 21 tables. Verification code and certificates included as ancillary files",
     "abstract": "In Polyamorous Scheduling, each edge $e$ of a graph has a positive integer deadline $f_e$. A schedule is a sequence of matchings in which each edge $e$ occurs at least once in every $f_e$ consecutive days. A finite block of matchings is locally valid if the same condition holds for every window contained in the block. Suppose each edge can occur on the middle day of some locally valid block. Different edges may use different blocks. How long must these blocks be to guarantee a schedule? When the poly density is at most $5/6$, the sharp bound for graphs with up to seven edges is 39 days. With eight edges no uniform bound exists. On a seven-cycle with suitable deadlines, a schedule on the integers allows a pendant edge to be inserted once, yet no such schedule allows two insertions. For bipartite graphs with at most eight edges, the sharp length is 15 days when the poly density is strictly below $5/6$. Allowing equality raises it to 105 days. A tree attains this bound. We prove the finite upper bounds with computer assistance. For graph classes closed under edge deletion and with a bounded number of edges, we characterise when a uniform test length exists at a given poly density bound. If no such length exists, the required length grows linearly with the largest allowed deadline.",
-    "url": "https://arxiv.org/abs/2612.51152"
+    "url": "https://arxiv.org/abs/2612.51152",
+    "figure": "https://arxiv.org/html/2612.51152/2612.51152v1/poly-fig-01.png"
    },
    {
     "id": "2612.51150",
@@ -342,7 +353,8 @@
     ],
     "comment": "",
     "abstract": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module designs before writing code. However, because downstream stages depend directly on these handoffs, subtle errors can cascade into runnable code that silently corrupts output data or breaks dependent modules. Catching such failures early is therefore essential, yet challenging because intermediate stages lack test oracles, completeness checks miss silent swaps while name checks flag harmless renamings, and retrying a prompt often repeats the same error. To address these challenges, we observe that although internal aliases and item order may vary, a reliable agent should preserve each output's source or reachable modules under equivalent rewrites. Motivated by this insight, we propose GraphMeta, a metamorphic testing framework that queries the same agent on equivalent handoff versions, checks whether every output traces to the same origin, and turns disagreements into prioritized developer examples or safe automatic fixes. Evaluated on GraphMetaBench, GraphMeta predicts 51 of 152 later SQL failures on MaDI-Bench versus eight for repeats, more than triples fixes from 39.90 to 142.75 at 10% inspection, and finds 46 more faulty Python modules than direct link checks. Overall, by extending metamorphic testing to internal agent handoffs, our work successfully catches silent failures before code exists. Our code and benchmark are available at Data Availability.",
-    "url": "https://arxiv.org/abs/2612.51150"
+    "url": "https://arxiv.org/abs/2612.51150",
+    "figure": "https://arxiv.org/html/2612.51150/2612.51150v1/fig1-teaser.png"
    },
    {
     "id": "2612.51148",
@@ -371,7 +383,8 @@
     ],
     "comment": "8 pages; 4 figures",
     "abstract": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
-    "url": "https://arxiv.org/abs/2612.51148"
+    "url": "https://arxiv.org/abs/2612.51148",
+    "figure": ""
    },
    {
     "id": "2612.51143",
@@ -398,7 +411,8 @@
     ],
     "comment": "6 pages, 1 figure",
     "abstract": "We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces. For normalized projectors of pure distance-two quantum maximum distance separable (MDS) stabilizer codes of prime local dimension, we characterize positive conference key capacity through zero-sum subsets and construct an explicit local Greenberger--Horne--Zeilinger (GHZ) distillation protocol. We derive a sharp existence threshold and show that neither code parameters nor subsystem entropies determine key distillability. For products of such sources, we derive an exact activation criterion and achievable rates governed by commutation rank, with deterministic GHZ extraction in the full-rank case. Remarkably, three sources with zero individual and pairwise key capacity jointly yield a perfect qutrit GHZ state.",
-    "url": "https://arxiv.org/abs/2612.51143"
+    "url": "https://arxiv.org/abs/2612.51143",
+    "figure": ""
    },
    {
     "id": "2612.51139",
@@ -427,7 +441,8 @@
     ],
     "comment": "Accepted at ICLR 2027. 16 pages, 7 figures, 3 tables. Jiahao Ge and Hanyou Zheng contributed equally",
     "abstract": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.",
-    "url": "https://arxiv.org/abs/2612.51139"
+    "url": "https://arxiv.org/abs/2612.51139",
+    "figure": "https://arxiv.org/html/2612.51139/2612.51139v1/images/teaser.png"
    },
    {
     "id": "2612.51133",
@@ -455,7 +470,8 @@
     ],
     "comment": "44 pages (28-page main paper with 5 figures and 6 tables, followed by 16-page Supplementary Information with 2 algorithms, 2 figures, and 14 tables); standalone Lean 4 formal verification package (P04LeanVerify on Mathlib v4.36.0) included as ancillary files in anc/",
     "abstract": "Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any global marker, including eccentric mounts on deforming six-degree-of-freedom (6-DOF) structural finite-element nodes, across product-of-exponentials pairs, principal-ball-rebased $\\mathrm{SO}(3)$ spherical joints, affine couplings, $t_0$ rank-revealing QR loop closures, and six-component subtree reaction recovery. A generation-stamped preorder window isolates perturbed evaluations while providing constant-time nominal marker lookup, and a moving-point spatial composite seven-tuple assembles the exact implicit backward differentiation formula tangent across rigid and eccentric 6-DOF finite-element roots in one $O((d_u+m_0)N_u+m_0^2)$ Newton-Euler sweep. On a spatial deployable truss with two pre-twisted Timoshenko ribs, the DAE contracts from $375$ to $119$ unknowns with root reaction norms recovered to $3.20\\times 10^{-5}$ normalized root-mean-square deviation. Preorder lookup accelerates loaded-chain residuals by $15.11\\times$, while shallow and deep spanning trees of a closed-loop ladder differ by $13.55\\times$ in runtime at identical $257$-equation dimension.",
-    "url": "https://arxiv.org/abs/2612.51133"
+    "url": "https://arxiv.org/abs/2612.51133",
+    "figure": "https://arxiv.org/html/2612.51133/2612.51133v1/fig_architecture_locality.png"
    },
    {
     "id": "2612.51132",
@@ -479,7 +495,8 @@
     ],
     "comment": "",
     "abstract": "We present a conservative, second-order accurate, adaptive finite volume algorithm for scalar advection-diffusion-reaction (ADR) transport coupled with two- and three-dimensional incompressible flow in complex heterogeneous media. This work isolates and develops the transport component using a Cartesian grid embedded boundary (cut-cell) discretization in which irregular control volumes are formed by intersecting solid boundaries with a structured rectangular mesh and reduce cleanly to standard finite difference approximations in regular interior cells. The coupled transport and flow equations are advanced via a semi-implicit predictor-corrector projection formulation, with second-order Godunov-type upwinding on a discretely divergence-free marker-and-cell (MAC) advective velocity. The small-cell stability problem associated with cut-cell methods is avoided through a volume-weighted formulation that is consistent with elliptic solvers resulting from Crank--Nicolson parabolic discretizations, while a conservative cut-cell scalar redistribution scheme favorably cancels the neighbor volume fraction analytically from the update denominator to guarantee strict $L^\\infty$-norm preservation ($c \\in [0,1]$). Block-structured adaptive mesh refinement (AMR) and GPU-accelerated algebraic multigrid (EB-AMG) via a Chombo-PETSc-hypre software interface enable resolved multiscale simulations from pore- to device- and engineering scales. The method is verified for second-order convergence in $L_1$, $L_2$, and $L_\\infty$ norms and demonstrated on 2D and 3D reactive transport benchmarks in packed porous media.",
-    "url": "https://arxiv.org/abs/2612.51132"
+    "url": "https://arxiv.org/abs/2612.51132",
+    "figure": "https://arxiv.org/html/2612.51132/2612.51132v1/packedChannel80_A_5000_0000-1.png"
    },
    {
     "id": "2612.51130",
@@ -504,7 +521,8 @@
     ],
     "comment": "28 pages, 4 figures. Body of v5.0.1; the complete v5.0.1 record (99 pages, every negative result included) is included as an ancillary file. Full record series: Zenodo concept DOI 10.5281/zenodo.21894568. An earlier version of this work was released on Zenodo on 11 August 2026 (doi:10.5281/zenodo.21894569)",
     "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
-    "url": "https://arxiv.org/abs/2612.51130"
+    "url": "https://arxiv.org/abs/2612.51130",
+    "figure": "https://arxiv.org/html/2612.51130/2612.51130v1/figures/fig_dataflow_2026-08-10.png"
    },
    {
     "id": "2612.51128",
@@ -533,7 +551,8 @@
     ],
     "comment": "",
     "abstract": "Our previous studies associated with the $\\mathcal{R}(p,q)-$deformed beta functions a Fermi gas with random fugacity. In this article, we realize this gas by a chain of spins $\\left(\\frac{1}{2}\\right)$. We construct the coherent states of this chain and the density operators derived from them. The beta law of the second kind supplies a positive measure that resolves the identity, and the multiplet becomes a Hilbert space with an reproducing kernel. We introduce the two-point density operator $ρ_{n}(z,z')$, normalized by this kernel: it is an oblique projector of trace one, whose symbols are those of a gas with complex fugacity $\\bar{z}'z$. Every density operator is deduced from it by a double deformed derivative, or by an average whose marginals are the Husimi function. The kernel is a ${}_{1}φ_{0}$ series, the density function a ${}_{3}φ_{2}$ series, the purity a ${}_{4}φ_{3}$ series, and the limit of an infinite chain brings out a deformed Bessel function. Two spins are entangled if and only if their occupations have strictly negative covariance, and a mixture of Dicke states is separable if and only if two Hankel matrices are positive. The superposition of two distinct coherent states is always entangled, and its concurrence is expressed by three values of the kernel. We compute the entanglement, coherence, von Neumann and Wehrl entropies of these states. Finally, we construct their Berezin-Klauder-Toeplitz quantization. The spin operators are there quantized bounded functions, the mean values and dispersions of position and momentum are exact, with a boundary term due to exclusion, and the coherent state becomes an intelligent state in the bosonic limit. The covariant symbols are ${}_{3}φ_{2}$ series, and the spectrum of the bounded position is described by dual $q-$Krawtchouk polynomials.",
-    "url": "https://arxiv.org/abs/2612.51128"
+    "url": "https://arxiv.org/abs/2612.51128",
+    "figure": ""
    },
    {
     "id": "2612.51126",
@@ -559,7 +578,8 @@
     ],
     "comment": "41 pages, 1 figure",
     "abstract": "We prove Jerrum's conjecture for the single-site heat-bath Glauber dynamics on proper vertex colorings. For every finite simple graph on $n$ vertices of maximum degree at most $Δ>0$ and every integer $q \\ge Δ+ 2$, the relaxation time is at most $CnΔ^C$ for an absolute constant $C > 0$, yielding polynomial mixing with an absolute exponent. Conversely, for all $q \\ge Δ+ 2$ and $n \\ge 8q^3/(q-Δ)^2$, there exist bipartite graphs on $n$ vertices of maximum degree at most $Δ$ whose relaxation and mixing times are at least $cnq/(q-Δ)$. In particular, for every sufficiently large $n$, we obtain examples with $q = Δ+ 2$ for which both times are $Ω(n^{4/3})$. To prove the upper bound, we first establish a spectral gap for an auxiliary chain, the \\emph{tree dynamics}. This allows a quick finish to the proof in the $Δ=O(1)$ regime. For larger $Δ$, we first prove a color-availability lower bound. We bound the energy that can come from low-availability vertices via local recolorings. Then, the contribution from the high-availability vertices can be controlled by comparison with the tree dynamics again. The lower bound is from a bipartite construction.",
-    "url": "https://arxiv.org/abs/2612.51126"
+    "url": "https://arxiv.org/abs/2612.51126",
+    "figure": ""
    },
    {
     "id": "2612.51123",
@@ -588,7 +608,8 @@
     ],
     "comment": "",
     "abstract": "State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. However, exteroceptive sensors might fail under challenging conditions, such as aggressive motion, geometry degradation, and poor illumination. Inertial Measurement Units (IMU) are robust to environmental changes. This motivates a fundamental question: Can the state be initialized using only IMU? We present I-Init, an IMU-only method that initializes the gravity direction, velocity, and gyroscope bias during motion. I-Init leverages a unified Transformer-based Motion Network that predicts body-frame velocity and roll and pitch from IMU measurements. The same predictions serve both initialization and odometry. I-Init achieves comparable accuracy with visual-inertial methods. On EuRoC, I-Init achieves a higher initialization success rate, 95% versus VINS-Mono's 51%. It also attains a lower average gravity-direction error than VINS-Mono (1.45 degree versus 1.61 degree). On EuRoC, Blackbird, and TLIO, odometry initialized by I-Init stays within 0.07~m absolute trajectory error of ground-truth-initialized odometry.",
-    "url": "https://arxiv.org/abs/2612.51123"
+    "url": "https://arxiv.org/abs/2612.51123",
+    "figure": "https://arxiv.org/html/2612.51123/2612.51123v1/vins_robustness_regimes_maps.png"
    },
    {
     "id": "2612.51122",
@@ -616,7 +637,8 @@
     ],
     "comment": "25 pages, 8 figures",
     "abstract": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
-    "url": "https://arxiv.org/abs/2612.51122"
+    "url": "https://arxiv.org/abs/2612.51122",
+    "figure": "https://arxiv.org/html/2612.51122/2612.51122v1/photo_teaser.png"
    },
    {
     "id": "2612.51119",
@@ -650,7 +672,8 @@
     ],
     "comment": "",
     "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
-    "url": "https://arxiv.org/abs/2612.51119"
+    "url": "https://arxiv.org/abs/2612.51119",
+    "figure": "https://arxiv.org/html/2612.51119/2612.51119v1/full_method_compact.png"
    },
    {
     "id": "2612.51118",
@@ -676,7 +699,8 @@
     ],
     "comment": "Lean 4 formalisation and test scripts at https://github.com/serggasp/ring-csp/components/",
     "abstract": "We count the vertex sets of a graph with $n$ vertices that induce connected subgraphs, by size and by total cost for polynomially bounded integer vertex costs, in time $2^{O(n(\\log\\log n)^2/\\sqrt{\\log n})}$, independently of the number of edges. More generally, for a Ring CSP whose Boolean variables sit on the vertices, we compute the partition function, the sum over all assignments of the product of the constraint values, by the number of components of the subgraph induced by the vertices whose variable is set to $1$. This counts node-weighted Steiner trees and connected dominating sets, among others. For a directed graph with $n$ vertices, Stanley's reciprocity theorem lets order polynomials evaluated at $-1$ detect acyclic and strongly connected subgraphs: in the same time and for every number of arcs, we count the directed feedback vertex sets and the vertex sets inducing strongly connected subgraphs, by size and cost. Constraints on many variables in Tandon's construction let us add any polynomial number of constraints with values $0$ and $1$ on at most $d$ vertices each, for a fixed $d\\ge3$, in a time that is still $2^{o(n)}$. Counting edges as well, we compute the Tutte polynomial of graphs with parallel edges and count feedback arc sets and multicuts in time subexponential in the number of vertices plus edges. All algorithms are deterministic, use polynomial space and build on our adaptation to Ring CSPs of a theorem of Tandon, for integer variables and constraints that compare them.",
-    "url": "https://arxiv.org/abs/2612.51118"
+    "url": "https://arxiv.org/abs/2612.51118",
+    "figure": ""
    },
    {
     "id": "2612.51117",
@@ -706,7 +730,8 @@
     ],
     "comment": "Published as a conference paper at ICLR 2027. Project page: https://xzx34.github.io/state-tracking-mllm/ Code: https://github.com/xzx34/State-Tracking-MLLM",
     "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
-    "url": "https://arxiv.org/abs/2612.51117"
+    "url": "https://arxiv.org/abs/2612.51117",
+    "figure": ""
    },
    {
     "id": "2612.51114",
@@ -739,7 +764,8 @@
     ],
     "comment": "39 pages, 10 figures, 9 supplementary tables",
     "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
-    "url": "https://arxiv.org/abs/2612.51114"
+    "url": "https://arxiv.org/abs/2612.51114",
+    "figure": "https://arxiv.org/html/2612.51114/2612.51114v1/teaser.png"
    },
    {
     "id": "2612.51113",
@@ -771,7 +797,8 @@
     ],
     "comment": "",
     "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
-    "url": "https://arxiv.org/abs/2612.51113"
+    "url": "https://arxiv.org/abs/2612.51113",
+    "figure": ""
    },
    {
     "id": "2612.51111",
@@ -795,7 +822,8 @@
     ],
     "comment": "23 pages, 5 figures, 5 tables. Python replication code included in the LaTeX source package",
     "abstract": "People and AI agents can keep supplying one another with a false answer long after its original source is withdrawn. We develop a statistical framework for studying when such errors lead to systemic knowledge collapse, defined as uninterrupted majority endorsement of specified false claims across a prescribed share of previously mastered topics. Two collectives can have identical individual correctness records at every round yet face substantially different risks. In a five-topic model, moving the same errors between communities shifts the large-population risk of collapse on at least three topics from 42.18% to 57.82%. These risks hold for every fixed horizon of at least five rounds, although every finite population in this model eventually recovers with probability one. We derive the minimum observation budget for distinguishing two equally likely placement laws better than chance while choosing one topic to rescue as effectively as a fully informed observer. In the limiting experiment, adaptive sampling leaves both separate costs unchanged yet cuts the joint cost from thirteen observations to ten. At ten observations the best such test is only 50.88% accurate. Correcting a source can also divert verification from other topics. With independent paths on three topics, a correction reduces expected initial errors yet raises the eight-round risk of persistent false majorities on at least two topics from 14.28% to 65.24%. Our results identify error placement and verification allocation as key determinants of collective reliability. The framework provides a statistical basis for evaluating and mitigating risks that individual accuracy measurements can leave undetected.",
-    "url": "https://arxiv.org/abs/2612.51111"
+    "url": "https://arxiv.org/abs/2612.51111",
+    "figure": ""
    },
    {
     "id": "2612.51110",
@@ -822,7 +850,8 @@
     ],
     "comment": "29 pages, 8 figures, 5 tables",
     "abstract": "Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraft, state transformations vary along the trajectory, so valid linearizations can report divergent frozen spectra or miss self-excited instabilities. This paper develops a post-linearization theory and procedure realizing exported linearizations in user-specified physical variables without modifying solver code. Compatibility conditions pair frozen-readout exports with cross-time fixed-chart factors and moving-readout LTV exports with direct differentiation. A row-normalized, column-equilibrated residual $ρ_{P,\\infty}$ tests reduced-subspace closure invariantly under diagonal unit scaling. Complex resolvent identities, Bauer-Fike bounds, and generalized multi-blade coordinate (MBC) relations quantify approximate closure and harmonic cancellation, with 23 declarations (17 theorems/corollaries, 6 lemmas) machine-checked in Lean 4/Mathlib4. Five implementations (INSIDES, MSC Adams 2020, MuJoCo 4.2.0, Exudyn 1.14.6, symbolic Kane/Lagrange) validate the method on a rolling disk, spinning rotors ($\\max|μ|=2.311$), the IFToMM bicycle in straight motion (0-10 m/s, error $\\le 3.97\\times 10^{-8}$ s$^{-1}$ vs. 22.2 s$^{-1}$ frozen drift) and steady turning ($κ\\in[0,0.357]$ m$^{-1}$, $p=4\\to 5$ re-closure $ρ_{P,\\infty}\\le 1.50\\times 10^{-5}$), segmented flexible blades ($O(k_{\\mathrm{bend}}^{-1})$ decay), and a 118-state (265-coordinate, nine-element 3D Timoshenko-beam) four-loop swashplate rotorcraft, capturing $+1.83$ to $+4.30$ s$^{-1}$ ground resonance across $Ω\\in[28,54]$ rad/s (confirmed at $Ω=28$ rad/s by nonlinear DAE integration and 8-slice piecewise-constant Floquet analysis) missed by raw frozen spectra.",
-    "url": "https://arxiv.org/abs/2612.51110"
+    "url": "https://arxiv.org/abs/2612.51110",
+    "figure": ""
    },
    {
     "id": "2612.51103",
@@ -847,7 +876,8 @@
     ],
     "comment": "70 pages, 16 figures, 19 tables. Short main text; Appendix A gives the experimental setup and full results, and the appendices after it carry the full record of each experiment. Main experiments pre-registered",
     "abstract": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement. When replay covered the earlier facts, forgetting fell from 50 to 94% without replay to 4 to 18% with it, on every base we tried from 7B to a 397B mixture-of-experts model (in these runs replay repeats the phase-1 training rows verbatim). On one instrument, rows rendered from the store's current facts through unseen templates held forgetting within a pre-registered 5-point margin of kept-row replay (5.0% against 3.1%) and returned the old value on 4% of changed facts against 26% when superseded rows stayed in replay. Learning a change proved harder. For renamed APIs, omitting the old name from replay did not teach the new one, so it took a stated correction. The model learned whatever pairing was written (deliberately wrong ones included) in the direction written. Trained models ranked the new call first far more often than they wrote it, so applying the change proved harder still. Of the interventions tested, only procedural code examples raised the executable pass rate, which stayed at 7 to 17% on synthesis tasks. Reading the store at question time matched or exceeded the trained weights on a 31-night stream of Wikidata edits, and a shared store carried two simulated contributors' repairs to tasks that needed both. A trained adapter did better on other contributors' single facts (95.1% against 86.9%) and on supersession probes when the store served only current rows (17 against 8 of 35). The update experiments use Llama-3.1-8B and Qwen2.5-7B at 4 bits with LoRA, pre-registered protocols and a deterministic scorer.",
-    "url": "https://arxiv.org/abs/2612.51103"
+    "url": "https://arxiv.org/abs/2612.51103",
+    "figure": "https://arxiv.org/html/2612.51103/2612.51103v1/fig-shared-pairing-two-instruments-2026-09-08.png"
    },
    {
     "id": "2612.51100",
@@ -871,7 +901,8 @@
     ],
     "comment": "8 pages, 1 figure",
     "abstract": "This paper aims to address the challenge of concurrently measuring human performance in interaction with dynamic systems of vary- ing degrees of automation by reviewing techniques for deriving meaningful performance measures from both system and human data outputs. Data requirements for these measures, assessment of their validity in representing human factors such as task load, situation awareness, and task performance, and the validity and utility of these measures are presented in a review of several laboratory experiments as well as analyses of simulation data. In addition to measuring human performance in control of dynamic system, an extended goal is to provide means for both assessment and development of human-autonomy teaming with increasingly capable machine learning and artificial intelligence applications.",
-    "url": "https://arxiv.org/abs/2612.51100"
+    "url": "https://arxiv.org/abs/2612.51100",
+    "figure": "https://arxiv.org/html/2612.51100/2612.51100v1/variables.png"
    },
    {
     "id": "2612.51096",
@@ -896,7 +927,8 @@
     ],
     "comment": "",
     "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
-    "url": "https://arxiv.org/abs/2612.51096"
+    "url": "https://arxiv.org/abs/2612.51096",
+    "figure": "https://arxiv.org/html/2612.51096/2612.51096v1/figures/fig1_training_curves.png"
    },
    {
     "id": "2612.51095",
@@ -926,7 +958,8 @@
     ],
     "comment": "Research Report",
     "abstract": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. We find that these agents can successfully complete tasks even when target coordinates are missing or systematically biased. Across all four levels of camera translation bias, models with higher clean success rates also achieved higher success rates under bias. Both Astra models outperformed SOL, especially at the largest offset. At reduced image resolutions, GPT 6.2 Astra retains much of its performance. Our analysis suggests that this robustness may stem from a strategy of approaching targets through shorter, incremental movements, allowing the agent to observe the gripper more frequently and correct its trajectory through visual feedback.",
-    "url": "https://arxiv.org/abs/2612.51095"
+    "url": "https://arxiv.org/abs/2612.51095",
+    "figure": ""
    },
    {
     "id": "2612.51093",
@@ -950,7 +983,8 @@
     ],
     "comment": "",
     "abstract": "In radio gossiping, each of $n$ stations has a message to deliver to all the others. For strongly connected directed networks of unknown topology, Qin Xin gave recently a deterministic $n^{1+o(1)}$-round algorithm for polynomially bounded labels. For distinct labels from a range of size $O(n)$, we improve Xin's explicit upper bound to $O(n\\log^4 n)$ rounds, reducing the overhead over linear time to a polylogarithmic factor. Stations start together, know $n$ and the label range, and use unrestricted packets and local computation. There is no collision detection or sender feedback. By a common deadline every station learns all the messages and the labelled graph. The algorithm builds two directed spanning trees by merging groups of stations. It doubles a size threshold while ensuring that every cycle between groups meets a group of at least that size.",
-    "url": "https://arxiv.org/abs/2612.51093"
+    "url": "https://arxiv.org/abs/2612.51093",
+    "figure": ""
    },
    {
     "id": "2612.51092",
@@ -976,7 +1010,8 @@
     ],
     "comment": "",
     "abstract": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
-    "url": "https://arxiv.org/abs/2612.51092"
+    "url": "https://arxiv.org/abs/2612.51092",
+    "figure": ""
    },
    {
     "id": "2612.51084",
@@ -1002,7 +1037,8 @@
     ],
     "comment": "",
     "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
-    "url": "https://arxiv.org/abs/2612.51084"
+    "url": "https://arxiv.org/abs/2612.51084",
+    "figure": ""
    },
    {
     "id": "2612.51082",
@@ -1032,7 +1068,8 @@
     ],
     "comment": "12 pages, 3 figures. Project page: https://nvlabs.github.io/USDCraft/woi-rua/ Code: https://github.com/NVlabs/USDCraft/tree/woi-rua",
     "abstract": "Large language models (LLMs) are a promising path to general robots: as robot-use agents (RUAs), they take on new tasks without any robot-specific training. The capable ones, however, are very large. DeepSeek V4.1 Flash 1214 has 763 billion parameters, and even its 1-bit version needs 140 GB of GPU memory, too much for a workstation GPU. We argue that this size is needed for training, not for deployment: once a large model is trained well, a single task such as operating a robot uses only a part of it, and the rest can be deleted. We test this on Mixture-of-Experts (MoE) models. We record which experts a model selects while it controls a robot, and delete the rarely selected ones without any retraining. We call the pruned model WoI-RUA: the Weight of Intelligence (WoI) model for robot-use agents. Without two thirds of its experts, DeepSeek operates the robot almost as well as before: its success rate over 500 simulated episodes goes from 57.6% to 56.0%. It now needs only 51 GB of GPU memory. Across six open models and more than 10,000 simulated episodes, at least half of the experts can be deleted. The pruned DeepSeek also works in another simulator and on a real robot. Finally, the pruned 1-bit DeepSeek runs on a single 32 GB RTX 5090 at 60 tokens per second, which brings large models within reach as local robot-use agents.",
-    "url": "https://arxiv.org/abs/2612.51082"
+    "url": "https://arxiv.org/abs/2612.51082",
+    "figure": ""
    },
    {
     "id": "2612.51081",
@@ -1058,7 +1095,8 @@
     ],
     "comment": "",
     "abstract": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retraining. The geometry is coded first. The encoder and the decoder then build the same octree from the decoded triangles, and the appearance is transformed on this octree, which is never stored. On 13 scenes with one fixed setting, the files are on average 21.2 times smaller than the trained models, at a mean PSNR drop of 0.28 dB. At matched PSNR, the interpolated file sizes are on average 47.7% below those of our image-based JPEG XL baseline. Compared with GoDe, which removes triangles and needs the training images, our files are smaller on 4 scenes, those of GoDe are smaller on 4, and GoDe does not reach the target PSNR on 5. On average, a simpler hierarchical transform that pairs the triangles in Morton order retains 92% of the appearance saving of the octree, and its complete files are only 2.1% larger.",
-    "url": "https://arxiv.org/abs/2612.51081"
+    "url": "https://arxiv.org/abs/2612.51081",
+    "figure": "https://arxiv.org/html/2612.51081/2612.51081v1/panel_garden.png"
    },
    {
     "id": "2612.51079",
@@ -1084,7 +1122,8 @@
     ],
     "comment": "18 pages, 4 figures, 10 tables. Code and data: https://github.com/SanthoshAshish/delta-crdt-mobile-sync",
     "abstract": "Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based controller (BW-$δ$Sync) that reads bandwidth, connectivity, battery, pending size and urgency, and an agent on each device that learns its own period. A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty battery, and senders learn a receiver's state only from acknowledgements and received data. Under the same compression policy, the rules saved no bytes over immediate synchronization. In four scenarios they used 9-13% less modelled energy per delivered megabyte without compression and 15-23% less with it, but in every scenario some fixed period delivered as much within 30 ticks (to within two points) without the rules being measurably cheaper. Most of the saving came from starting fewer transmissions. In a follow-up experiment on new seeds, the learning agent, which replays its own log to find the period that would have worked best, improved on the rules in all five scenarios and on average stayed within two points of the best fixed period's delivery without knowing the scenario. A random choice of period did about as well where contacts were frequent; learning changed the outcome mainly where they were rare. Adaptivity should therefore be tested against simple and random baselines before it is credited. The findings are limited to this simulator, whose links never fail, and make no claim about deployed systems.",
-    "url": "https://arxiv.org/abs/2612.51079"
+    "url": "https://arxiv.org/abs/2612.51079",
+    "figure": ""
    },
    {
     "id": "2612.51078",
@@ -1112,7 +1151,8 @@
     ],
     "comment": "28 pages, 7 figures, 1 table",
     "abstract": "Schur-Weyl duality pairs the action of the unitary group on $n$ qudits with the permutations of the qudits, and the quantum Schur transform is the change of basis that separates them. This transform is a foundational primitive in quantum information and quantum algorithms. We study the analogous duality for the symmetric group $S_d$ that permutes the $d$ basis states of every qudit simultaneously, whose commutant on $(\\mathbb{C}^d)^{\\otimes n}$ is the image of the partition algebra $P_n(d)$. Our first result is a quantum Clebsch-Gordan transform that couples any irreducible representation of $S_d$ to its defining representation on $\\mathbb{C}^d$. It labels multiplicities by removable cells of the input Young diagram and uses $\\widetilde{O}(d^{3/2})$ gates. Our second result is the Schur transform for $S_d$ and $P_n(d)$, which maps a word of $n$ letters to a standard Young tableau, on which $S_d$ acts, and a vacillating tableau, on which $P_n(d)$ acts. A cascade of Clebsch-Gordan transforms implements it with $\\widetilde{O}(nd^{3/2})$ gates, and for large alphabets a second circuit on compressed tableaux uses $\\widetilde{O}(n^3)$ gates, where $\\widetilde{O}$ hides polylogarithmic factors.",
-    "url": "https://arxiv.org/abs/2612.51078"
+    "url": "https://arxiv.org/abs/2612.51078",
+    "figure": ""
    },
    {
     "id": "2612.51075",
@@ -1137,7 +1177,8 @@
     ],
     "comment": "13 pages, 11 figures, 3 tables, 1 algorithm. 89 theorems verified across 19 zero-dependency Lean 4.37.1 modules; accompanied by a 14-page technical supplement",
     "abstract": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projections geometrically, and prunes empty tiles using the rays the camera actually samples. Across twelve static 4K SciArt views, CATCH matches its own unpruned reference pixel for pixel in both a research and a production renderer. In the research renderer, it sorts fewer splat-tile pairs than UT (93.67M vs. 94.18M), whose image differs at 25.7M pixels. Under 4K rolling shutter, CATCH matches the swept reference across all 99.53M pixels, while UT omits 2,139,459 splat-tile pairs with a valid hit. These misses come from sampling seven points, not from a slow implementation: speeding UT up left its static images unchanged. CATCH can be both more correct and faster than a highly optimized UT: in the research renderer, against the fastest UT variant we built, it had lower median and p95 frame times in all eight static 4K tests on L40S and A10G GPUs, with 3-12% faster culling and tile emission. We also machine-check 89 algebraic and discrete statements in Lean 4 and test the continuous and floating-point steps separately.",
-    "url": "https://arxiv.org/abs/2612.51075"
+    "url": "https://arxiv.org/abs/2612.51075",
+    "figure": "https://arxiv.org/html/2612.51075/2612.51075v1/catch_plate.png"
    },
    {
     "id": "2612.51073",
@@ -1169,7 +1210,8 @@
     ],
     "comment": "Homepage: https://personalosworld.github.io",
     "abstract": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions without artificial memory shortcuts. Agents operate directly over real graphical interfaces while interacting with a realistic, non-omniscient user simulator that models clarification, delayed owner availability, and social pressure to bypass standing household or financial rules. Evaluation assesses both partial progress (Subtask Pass Rate) and strict full-task resolution (Overall Pass Rate) under fail-closed authorization and safety vetoes. Across 8 frontier multimodal models, even the strongest system (GPT-6.3 Astra) reaches 64.7% Subtask Pass Rate and only 24.5% Overall Pass Rate, exposing a steep safety-capability cliff where authorization lapses and sycophancy under owner pressure separate trustworthy personal stewards from raw GUI executors.",
-    "url": "https://arxiv.org/abs/2612.51073"
+    "url": "https://arxiv.org/abs/2612.51073",
+    "figure": "https://arxiv.org/html/2612.51073/2612.51073v1/fig1_overview.png"
    },
    {
     "id": "2612.51072",
@@ -1194,7 +1236,8 @@
     ],
     "comment": "29 pages (8 pages main text), 8 figures, 33 tables",
     "abstract": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answering (QA) accuracy, which entangles stages, we measure candidate-pool and final-delivery completeness on fixed upstream inputs alongside QA. With this distinction, redesigning HippoRAG 2 and SimpleMem through RED exposes attribution errors while surpassing both native systems in QA and cutting build-and-query API cost by over 92%. Across 18 single-pass cross-system combinations, R, E, and D main effects explain 88.8% of delivery variance, with ReFind-style expansion consistently beating deeper retrieval on multi-hop queries. Comparing pointwise rerankers, SetR-style prompting, and decision models inside D guides two systems: RED-Compose for multi-hop-heavy settings and RED-Direct when multi-hop queries are less common. Both surpass all three native baselines on the 469-question suite; on an expanded 997-question LoCoMo evaluation, RED-Compose leads all native baselines on both readers, cutting SimpleMem's frontier-reader cost by 56% overall and gaining +5.7-8.2 pp on all 280 multi-hop items. In designing memory access, the central question is no longer how to build a whole system from scratch, but how to design, advance, and compose R, E, and D.",
-    "url": "https://arxiv.org/abs/2612.51072"
+    "url": "https://arxiv.org/abs/2612.51072",
+    "figure": ""
    },
    {
     "id": "2612.51071",
@@ -1228,7 +1271,8 @@
     ],
     "comment": "",
     "abstract": "General-purpose multimodal large language models (MLLMs) offer spatial reasoning for manipulation beyond task demonstrations, unlocking new opportunities to generalize the fine-grained control capabilities of learned tactile policies. However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified. We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its execution through tactile feedback. Our goal-conditioned coordination mechanism enables the execution model to adapt MLLM-generated end-effector goals according to their confidence and its learned manipulation skills. To ground this guidance in physical contact, we jointly predict actions and future contact changes, using tactile feedback to refine actions as contact evolves. Across five tactile-dependent real-world tasks involving fragile objects, liquids, and tools, TANDEM achieves 58% average success under out-of-distribution conditions, compared with 32% for direct MLLM control and 2% for the strongest non-MLLM baseline. It also achieves the highest average in-distribution success of 80%, ranking first or jointly first on four of five tasks. Ablation studies on fine-grained tool manipulation show that TANDEM achieves 60% task success compared with 30% for a propose-and-select strategy and 20% for either model alone. In fragile-object manipulation, online tactile feedback doubles task success from 40% to 80%.",
-    "url": "https://arxiv.org/abs/2612.51071"
+    "url": "https://arxiv.org/abs/2612.51071",
+    "figure": "https://arxiv.org/html/2612.51071/2612.51071v1/TANDEM_case_studies.png"
    },
    {
     "id": "2612.51067",
@@ -1255,7 +1299,8 @@
     ],
     "comment": "",
     "abstract": "Structural bias in multiobjective optimisation describes systematic nonuniformity in decision-space sampling that originates from the optimisation algorithm rather than the objective functions. Existing tests rely on deliberately uninformative landscapes lacking locality, potentially disrupting the search mechanisms they aim to assess. We propose a family of bi-objective test functions based on fixed-depth recursive space-filling orderings that introduce controlled locality. Standard Morton and Hilbert constructions map the decision space onto a linear Pareto front, allowing nonuniform sampling to be assessed through hypervolume (HV) and IGD$^+$. To address the observed loss of sensitivity in higher dimensionality, we introduce aggressive projected variants that prioritise a low-dimensional spatial partition while retaining the full-dimensional ordering. Experiments using symmetric Beta distributions to generate controlled boundary- and centre-concentrated sampling show that the standard constructions progressively lose sensitivity as dimensionality increases, with the response largely disappearing by $20$ dimensions. In contrast, both projected variants consistently distinguish uniform from nonuniform sampling across all tested configurations and retain a graded response up to $40$ dimensions. These results establish a basis for testing multiobjective structural bias on landscapes with controlled locality and for investigating its relationship with optimisation performance.",
-    "url": "https://arxiv.org/abs/2612.51067"
+    "url": "https://arxiv.org/abs/2612.51067",
+    "figure": "https://arxiv.org/html/2612.51067/2612.51067v1/figs/standard_vs_prefix_hilbert.png"
    },
    {
     "id": "2612.51064",
@@ -1280,7 +1325,8 @@
     ],
     "comment": "44 pages, 19 figures. Lean 4 formalization and the programs of Section 8 at https://github.com/jbaggett/bounded-compositions-lean (tag arxiv-v1)",
     "abstract": "A bounded-composition graph has as vertices the placements of a fixed number of indistinguishable balls in labeled bins of prescribed positive capacities, equivalently the combinations of a given size of a multiset. An edge moves one ball between bins. We prove the conjecture of Ruskey and Savage that every nonempty bounded-composition graph other than a path has a Hamilton cycle. With at least four bins, every pair of distinct vertices is joined by paths of every length from its distance to the order of the graph minus one. This strengthens a Hamilton-connectedness assertion of Knuth. With three bins, the pairs that cannot be the ends of a Hamilton path are precisely the pairs whose deletion disconnects the graph and nine specified pairs on four small graphs, together with their copies obtained by permuting the bins, exchanging balls with empty places and shifting coordinates. For any number of bins the attainable path lengths between fixed ends form an interval. Consequently, with at least three bins and a number of balls strictly between zero and the total capacity, every vertex lies on cycles of every length from three to the order of the graph; for three bins this is a theorem of Gordon, Orlovich and Werner. The theorems are also formalized in Lean 4.",
-    "url": "https://arxiv.org/abs/2612.51064"
+    "url": "https://arxiv.org/abs/2612.51064",
+    "figure": ""
    },
    {
     "id": "2612.51062",
@@ -1306,7 +1352,8 @@
     ],
     "comment": "",
     "abstract": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local reinforcement learning-based whole-body controllers track the resulting commands. Experiments on two Unitree G1 humanoids demonstrate undisturbed payload tracking with mean horizontal errors below 2.5 cm, recovery from strong pushes, and transportation over, under, and around obstacles without a path planner. The NMPC achieves a success rate of 75% over 20 random obstacle layouts in simulation, compared with 10% for a one-step CBF-based quadratic program, with an 89% reduction in average RMS payload position error. Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms. The formulation also extends to three humanoids in simulation.",
-    "url": "https://arxiv.org/abs/2612.51062"
+    "url": "https://arxiv.org/abs/2612.51062",
+    "figure": "https://arxiv.org/html/2612.51062/2612.51062v1/experiments.png"
    },
    {
     "id": "2612.51061",
@@ -1331,7 +1378,8 @@
     ],
     "comment": "",
     "abstract": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/",
-    "url": "https://arxiv.org/abs/2612.51061"
+    "url": "https://arxiv.org/abs/2612.51061",
+    "figure": "https://arxiv.org/html/2612.51061/2612.51061v1/fig_02.png"
    },
    {
     "id": "2612.51060",
@@ -1357,7 +1405,8 @@
     ],
     "comment": "",
     "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
-    "url": "https://arxiv.org/abs/2612.51060"
+    "url": "https://arxiv.org/abs/2612.51060",
+    "figure_tries": 1
    },
    {
     "id": "2612.51058",
@@ -1415,7 +1464,8 @@
     ],
     "comment": "59 pages, 15 figures, 2 tables. Website: https://generalization-surprise.pages.dev",
     "abstract": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise can identify AI systems that generalize better than others, even if they appear indistinguishable based on standard benchmark scores. Second, our metric can penalize inflated performance that cannot generalize (e.g., reward hacking, overfitting to the test set). Third, generalization surprise provides a scalable approach to identifying surprising failure patterns. We create SurpriseBench, a collection of problems on which frontier AI systems score at most 22% and fail in ways not apparent from frontier evaluations. Fourth, our metric exposes gaps in frontier model cards and identifies improvements to reduce surprise. We hope these contributions advance the frontier of AI evaluation toward generalized AI systems that match human expectations.",
-    "url": "https://arxiv.org/abs/2612.51058"
+    "url": "https://arxiv.org/abs/2612.51058",
+    "figure": "https://arxiv.org/html/2612.51058/2612.51058v1/2D_toy_figure_geometric_intuition.png"
    },
    {
     "id": "2612.51054",
@@ -1440,7 +1490,8 @@
     ],
     "comment": "16 pages, 13 figures, 8 tables, 1 algorithm. Accompanied by companion Lean 4 proofs and a 49-page technical supplement",
     "abstract": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block and stops where it needs, so the longest request contains all shorter ones. In four-camera tests, PrefixSplat lowered mean perceptual error relative to block-matched PRoGS in all nine combinations of three scenes and three lens groups at equal per-block counts. Sharing one range needed 25.7--29.8% fewer distinct original records than separate per-level copies. Across eight public scenes (57.2M splats), replacing eight fitted coarse splats with sixteen originals raised near-view error by 53--156%; a four-byte lower-convex-hull summary per block guides when upgrading pays off. In offline tests at an equal tile limit, its color-and-coverage rule had lower mean error than screen density, discrete levels, and offline error curves in all 35 eligible conditions. Against screen density, the average reduction was 25.9% on standard scenes and 12.8% on cities. On one NVIDIA L40S at native resolution, one lightweight visibility pass lowered foreground error in all six multi-camera rigs against screen-density selection at matched GPU time (10.1% on average). Eleven synchronized native 4K cameras (91.2M pixels per step) ran at a median 51--52 FPS from one shared scene.",
-    "url": "https://arxiv.org/abs/2612.51054"
+    "url": "https://arxiv.org/abs/2612.51054",
+    "figure": "https://arxiv.org/html/2612.51054/2612.51054v1/garden.png"
    },
    {
     "id": "2612.51048",
@@ -1470,7 +1521,8 @@
     ],
     "comment": "42 pages, 8 figures, 18 tables. Accepted by ICLR 2027",
     "abstract": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both properties at scale. Many $\\operatorname{SE}(n)$-invariant geometric networks are limited by geometric Weisfeiler--Leman expressivity and capture chirality only locally, while popular topological directional transforms, such as the persistent homology transform (PHT), are injective (can distinguish any shape), but therefore not $\\operatorname{SE}(n)$-complete. In this work, we propose \\emph{Circular Topological Transforms} (CIRCUiT), a principled methodology that turns admissible injective directional transforms such as the PHT to be both $\\operatorname{SE}(n)$-complete and chirality-aware on shape classes admitting an equivariant frame. Our construction organizes directional information into ordered circular scans invariant to proper rotations, whereas reflections reverse the scan on appropriate discretizations. We also show that two naive approaches (group averaging and best-directions canonicalization) to symmetrizing directional transforms will fail to detect chirality. Applying our methodology to the PHT, \\textsc{Circ-PHT} achieves perfect chirality-sensitive retrieval on multiple molecular benchmarks and captures long-range chirality across all tested graph distances without the increase in graph density required by the evaluated equivariant transformer. Code is available at https://github.com/Aalto-QuML/Circuit",
-    "url": "https://arxiv.org/abs/2612.51048"
+    "url": "https://arxiv.org/abs/2612.51048",
+    "figure": "https://arxiv.org/html/2612.51048/2612.51048v1/fig_chirality.png"
    },
    {
     "id": "2612.51045",
@@ -1495,7 +1547,8 @@
     ],
     "comment": "38 pages, 0 figures, including appendices. Revised version of the Hexagon preprint at https://hexagonmath.org/2612.09068v1",
     "abstract": "A hidden permutation tensor stores a permutation at its control sites and a word and its permuted copy at its two data sites. We compute the asymptotic logarithmic price over every field for every ordinary normalized tensor spectral point and fixed alphabet size $D\\ge 2$. After subtracting the price of the permutation label and dividing by $n\\ln D$, the limit is a capacity over families of controlled matrices of unrestricted rank. For two controls at positive distance, in any compatible spectral realization containing a geodesic segment between them, the limit is the minimum sum of distances from the two data sites to a single point on that segment. This gives the two-control case of Chessa's detour conjecture in such a realization, with no common-projection or flatness assumption. The minimum can be strictly larger than the sum of the two separate distances to the segment. For finitely many data lines sharing one permutation, the excess prices add. For two controls convergence is uniform at each fixed alphabet size.",
-    "url": "https://arxiv.org/abs/2612.51045"
+    "url": "https://arxiv.org/abs/2612.51045",
+    "figure": ""
    },
    {
     "id": "2612.51042",
@@ -1520,7 +1573,8 @@
     ],
     "comment": "14 pages, 9 figures",
     "abstract": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec guides an agent to discover an expert-level compressor. The Multi-Session Recursive Self-Improvement (MS-RSI) workflow enables efficient accumulation of knowledge without ever-growing input context. Our evaluation spanning nine datasets, five rate-fidelity specifications, and four agents shows that Peacodec's best compressors outperform the strongest baseline on every task, in 3 h runs costing about $10 each. They reduce NMSE by 6.5-27.9 dB on sensing data and bitrate by 13.5-75.8% on scientific data, and surpass expert-designed media codecs such as JPEG XL and the Opus Audio Codec. We envision Peacodec helping researchers with future dataset exchange at scale, compressor design, and agent benchmarking. The code and website are at https://peacodec-site.pages.dev/.",
-    "url": "https://arxiv.org/abs/2612.51042"
+    "url": "https://arxiv.org/abs/2612.51042",
+    "figure": "https://arxiv.org/html/2612.51042/2612.51042v1/teaser.png"
    },
    {
     "id": "2612.51038",
@@ -1560,7 +1614,8 @@
     ],
     "comment": "",
     "abstract": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set of inputs to the score and the survival curve that is estimated. These constraints exclude informative features and may limit performance when the underlying assumptions do not hold. We introduce COronary heart Disease risk Evaluation with Transformers (CODET), a score built by relaxing the expert-imposed constraints. CODET uses an expanded input space with features that are available in the electronic health record (EHR) from typical patient-provider interactions, which avoids additional screening burden. CODET uses deep survival analysis powered by the SetTransformer++ architecture, which relaxes the distributional assumptions made by previous CHD risk scores. At both a large metropolitan hospital system where CODET is trained and a similarly large external system, CODET is well-calibrated and consistently outperforms expert-recommended scores at discriminating risk levels, with gains that persist across race, sex, and ethnicity strata. These results position CODET as a viable alternative to existing CHD risk scores, operating without changing clinical workflows.",
-    "url": "https://arxiv.org/abs/2612.51038"
+    "url": "https://arxiv.org/abs/2612.51038",
+    "figure": "https://arxiv.org/html/2612.51038/2612.51038v1/main-figure.png"
    },
    {
     "id": "2612.51037",
@@ -1596,7 +1651,8 @@
     ],
     "comment": "",
     "abstract": "World action models generate robot actions together with future video, conditioning both on a language instruction. We ask where released models use the instruction. For the Cosmos 3 policy post-trained on DROID (Nano), we combine attention measurements on 26,747 inference calls with controlled interventions on the 120 tasks of RoboLab. Removing the instruction, or replacing it with a task-neutral sentence, drops success below 2%. Padding the default instruction to the length of a more specific one leaves success unchanged while the specific instruction raises it. In Nano, attention mass averaged over heads is a poor guide to where the instruction is used. Action and video queries attend to the instruction mostly in layers 0 to 6, yet hiding the instruction tokens there leaves success unchanged, whereas hiding the template that follows them drops it from 35% to 6%. Hiding the instruction tokens in layers 7 to 13 cuts success to 13%, and masking all text after layer 13 has no detectable effect. In layers 7 to 13, hiding it from the video queries alone cuts success to 11%, while hiding it from the action queries alone leaves it at 40%. FLUX 3 Action and Praxis-1 show the same split in their second window of depth. An instruction switched to another task mid-episode is followed, and hiding it in layers 7 to 13 lowers success on the new task from 57% to 11%. Replacing the video states after layer 13 with those computed under another instruction makes the policy perform the other task, and the same interchange gives Praxis-1 the success of the other instruction and FLUX 3 most of it. The instruction thus reaches the action through the video representations. Raising Nano's attention on the instruction in layers 7 to 13 does not raise success. Interventions on what each layer can read, not head-averaged attention maps, locate where a world action model uses its instruction.",
-    "url": "https://arxiv.org/abs/2612.51037"
+    "url": "https://arxiv.org/abs/2612.51037",
+    "figure": "https://arxiv.org/html/2612.51037/2612.51037v1/fig_app_pertask.png"
    },
    {
     "id": "2612.51036",
@@ -1622,7 +1678,8 @@
     ],
     "comment": "",
     "abstract": "This paper introduces an online weighted matching problem under adversarial inputs on a graph with k nested classes of offline resource vertices, motivated by applications such as parcel delivery through automated lockers. Each arriving demand vertex must be rejected or assigned to a resource vertex of the same or a higher class. Assignment profits are positive, depend only on the class of the arriving vertex, and strictly increase with the class level. Lower and upper bounds on the optimal competitive ratio are derived using a greedy first-fit policy and adversarial capacity-saturating arrival sequences, respectively. Deterministic and randomized cumulative-threshold (CT) policies are considered. Deterministic CT policies are proved optimal among all deterministic online algorithms. An MILP model based on a shortest-path analysis is developed to find optimal deterministic policies. Its LP relaxation's optimal value coincides with the upper bound, while its integrality gap quantifies the improvement in the competitive ratio achievable through randomization. There is an optimal randomized CT policy that selects one of at most k predetermined threshold matrices before arrivals begin. When all resource vertices belong to the highest class, the problem reduces to the classical single-leg revenue management. It is shown that the randomized procedure by Lan et al. (2008) may yield strictly suboptimal policies, and cannot be directly extended to our problem. For a fixed total resource capacity, the minimum optimal competitive ratio occurs when all resource vertices belong to the highest class. Finally, a general model and logic-based Benders decomposition method are developed for arbitrary positive profits, with the general and compact models being equivalent under strictly increasing profits. Optimal CT policies and their dynamic counterparts are evaluated under various stochastic scenarios.",
-    "url": "https://arxiv.org/abs/2612.51036"
+    "url": "https://arxiv.org/abs/2612.51036",
+    "figure_tries": 1
    },
    {
     "id": "2612.51032",
@@ -1649,7 +1706,8 @@
     ],
     "comment": "6 pages, 10 figures, 5 tables. Lean proof and Python scripts included as ancillary files",
     "abstract": "Place the vertices of a tree on a line, one per position, so that the total length of the edges is as large as possible. How hard is this problem? For trees the question was open. We prove that the decision version is NP-complete, even for trees without weights whose diameter is six. The reduction starts from a balancing problem: give each element of a set system a sign so that every set has sum zero. Each element becomes a branch of the tree, and vertex degrees record which sets contain it. Long arrangements must direct each branch almost entirely one way, and these directions give back the signs. The reduction also shows that the optimum is hard to approximate within any fixed multiple of the number of vertices. In contrast, a polynomial-time approximation scheme exists for trees. Lean checks the equivalence at the heart of the reduction.",
-    "url": "https://arxiv.org/abs/2612.51032"
+    "url": "https://arxiv.org/abs/2612.51032",
+    "figure": ""
    },
    {
     "id": "2612.51029",
@@ -1676,7 +1734,8 @@
     ],
     "comment": "11 pages, 6 figures, 4 tables",
     "abstract": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.",
-    "url": "https://arxiv.org/abs/2612.51029"
+    "url": "https://arxiv.org/abs/2612.51029",
+    "figure": "https://arxiv.org/html/2612.51029/2612.51029v1/fig02a.png"
    },
    {
     "id": "2612.51025",
@@ -1702,7 +1761,8 @@
     ],
     "comment": "42 pages, 11 figures. Programs and data: https://doi.org/10.5281/zenodo.25841629",
     "abstract": "Soto Sánchez, Weyrich, Medeiros e Sá and de Figueiredo have represented the periodic edge-to-edge tilings of the plane by regular polygons through small matrices of integers. The first two rows of such a matrix are translations that preserve the tiling, and the other rows are vertices, called seeds. We answer two questions about this representation. First, we determine which pairs of translations occur, by showing that one linear equation and five inequalities between the minors of the first two rows are necessary and sufficient. The proof constructs a tiling by triangles and squares with the prescribed translations. The number of seeds of such a tiling is a linear function of the minors. Second, we define a normal form of a matrix, which decides whether two matrices represent equivalent tilings, that is, tilings which differ by a similarity. If the matrix has $n$ seeds and entries of absolute value at most $M$, then the normal form is computed in $O(n\\log n + \\log M)$ operations with integers. The algorithm also decides whether a matrix represents a tiling and finds all symmetries of the tiling. An implementation with exact arithmetic was applied to $97648$ tilings.",
-    "url": "https://arxiv.org/abs/2612.51025"
+    "url": "https://arxiv.org/abs/2612.51025",
+    "figure": ""
    },
    {
     "id": "2612.51023",
@@ -1726,7 +1786,8 @@
     ],
     "comment": "10 pages, 10 figures, 8 tables",
     "abstract": "An FPGA prototype lets researchers measure the hardware cost of a microarchitectural change alongside its effect on program execution. A wide out-of-order core can consume much of the device before the researcher adds caches, memory controllers or a second core. We present Zhima Lake, a configurable family of four-wide out-of-order 32-bit LoongArch processors. One SpinalHDL generator produces four configurations, from a single hardware thread to two coherent cores with two-way simultaneous multithreading (SMT). The single-thread processor occupies 56,461 lookup tables including a 512 KiB L2 cache. Across ten short integer workloads, its geometric mean throughput per cycle falls between BOOM Medium and Large in both generations tested and exceeds OpenC910 by 9.2%. Combining simulated cycle counts with processor-only routed clocks yields a projected task rate 2.01 times that of BOOM v3 Medium. All four configurations run Linux on an Artix-7 XC7A200T board with 8 MiB of SRAM, at 120 MHz for the single-thread system and 80 MHz for the four-thread system. On the latter, four workers running a local CoreMark port under Linux deliver 2.68 times the measured aggregate throughput of one worker on the same hardware.",
-    "url": "https://arxiv.org/abs/2612.51023"
+    "url": "https://arxiv.org/abs/2612.51023",
+    "figure": ""
    },
    {
     "id": "2612.51021",
@@ -1756,7 +1817,8 @@
     ],
     "comment": "",
     "abstract": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \\method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction as negative guidance (damped where positive data dominates), and that test-time gain depends on how much failure probability the positive policy still retains. Across seven RoboTwin tasks at fixed guidance scale 2.0, failed rollouts alone (0\\% teleoperation) lift \\method{} by +7.50pp over SFT, mainly on early-error tasks. At 25\\% teleoperation, expanding failures beyond 1:1 pairing raises mean success from 75.29\\% to 78.14\\%, beating HG-DAgger (71.79\\%) and RECAP (70.14\\%). At the 100\\% teleoperation ceiling, this residual failure probability nearly vanishes and \\method{} matches HG-DAgger (87.86\\% vs.\\ 87.29\\%), where single-branch imitation suffices. On three physical dual-arm tasks (12.5\\% teleoperation), \\method{} mirrors this trend, reaching 66.7\\% mean success vs.\\ 53.3\\% for HG-DAgger and 46.7\\% for RECAP.",
-    "url": "https://arxiv.org/abs/2612.51021"
+    "url": "https://arxiv.org/abs/2612.51021",
+    "figure": "https://arxiv.org/html/2612.51021/2612.51021v1/cfg-dagger-overview.png"
    },
    {
     "id": "2612.51019",
@@ -1780,7 +1842,8 @@
     ],
     "comment": "42 pages, 0 figures, including appendices. Revised version of the Hexagon preprint at https://hexagonmath.org/2612.09072v1",
     "abstract": "Alman, Li, and Pratt asked whether Strassen's upper and lower support functionals agree on the boundary of the weight simplex. We give a counterexample to Conjecture 8.14 of arXiv:2604.01386v2. One integer array of format $3\\times 8\\times 3$ gives a counterexample over every algebraically closed field, and the same formulas hold over arbitrary fields. At weights $(ρ,1-ρ,0)$ its upper value is $3^ρ8^{1-ρ}$ and its lower value is $2^ρ5^{1-ρ}+3^{1-ρ}$. The gap is strict for every $0<ρ<1$. By Proposition 8.15 of the same paper, regularization closes the gap over algebraically closed fields. We characterize single-copy equality for a fixed tensor and determine the sharp lower-functional bound in rectangular formats. Every tensor with at most two slices satisfies equality. With three or more slices, we give a divisibility criterion for a generic gap over algebraically closed fields. In the square semistable case, a perfect matching exists for every prescribed order of the slices.",
-    "url": "https://arxiv.org/abs/2612.51019"
+    "url": "https://arxiv.org/abs/2612.51019",
+    "figure": ""
    },
    {
     "id": "2612.51015",
@@ -1807,7 +1870,8 @@
     ],
     "comment": "",
     "abstract": "Testing deep neural networks (DNNs) with label-only access presents a fundamental challenge: the available supervision comes from the potentially faulty model itself. Existing test input prioritization techniques predominantly rely on model internals or softmax probabilities, limiting their applicability under restricted access. We present LBT, a learning-based testing approach that trains two behavioral models using unlabeled seed inputs and predictions of the model under test (MUT), ranking test inputs by their disagreement with the MUT's predicted label. We evaluate LBT across ten MUTs, five datasets, and 87 candidate sets, including held-out studies on adversarial inputs and natural corruptions. LBT detects significantly more faults than 11 equal-access comparators, although its advantage over the strongest comparator is modest (fault detection rate: 0.891 vs. 0.875 on attacks, 0.864 vs. 0.839 on corruptions). Compared with ten greater-access techniques, LBT performs better on adversarial inputs, particularly gradient-based attacks, but shows no significant advantage over the strongest techniques on natural corruptions, where PRIMA (white-box, using labeled data) performs better. Our analysis reveals that disagreement with the MUT is more informative than uncertainty within the behavioral models. Ground-truth supervision improves fault detection by 0.02-0.03 on average, with larger gains for inaccurate MUTs, revealing the risk of inheriting their errors. Furthermore, effective prioritization does not necessarily imply accurate fault-count estimation. Because we simplified the original approach after examining the held-out results, the final evaluation is post hoc. These findings demonstrate the potential and limitations of learning from a black box's own predictions to guide testing without human-labeled training data.",
-    "url": "https://arxiv.org/abs/2612.51015"
+    "url": "https://arxiv.org/abs/2612.51015",
+    "figure": ""
    },
    {
     "id": "2612.51010",
@@ -1832,7 +1896,8 @@
     ],
     "comment": "",
     "abstract": "Resolving local flow paths across a continental flood domain can require billions of grid cells. We present GeoSWE, an open-source model that solves the full shallow-water equations on graphics processing units (GPUs). GeoSWE packs a prescribed set of raster cells and a narrow border of neighboring cells into one-dimensional arrays. Compact offsets retain the connections between cells. This flat layout and the conventional dense raster use the same finite-volume scheme. We separate the effects of implementation and domain selection in a standing-tide benchmark of Pinellas County, Florida, at 3 m resolution. On the same 214.4 million cells, the optimized flat implementation is 1.50 times faster per step than the dense implementation on one GPU. The root-mean-square difference in maximum depth is below 0.01 cm. Retaining 59 % of the cells gives a further speedup of 1.54, with a root-mean-square difference of about 1 cm on land. Of the four models tested, GeoSWE with this restricted domain uses the least memory per GPU and takes the least time per step. Despite close agreement on flood extent, the models differ in their ability to reproduce steady sheet flow on a slope, where GeoSWE's mean absolute relative depth error is below 1 %. We use radar rainfall and observed coastal water levels to simulate 72 h of Hurricane Helene (2024) over Pinellas County at 3 m, Florida at 10 m, and the conterminous United States at 30 m. The two larger runs use about 50 bytes of GPU memory per active cell. In the continental capacity test, one eight-GPU node completes the 72 h with 8.88 billion active cells in 8.9 h, including output. In separate synthetic tests, weak-scaling efficiency is about 99 % on 32 NVIDIA GPUs and 97 % on 1,024 AMD GPUs with 1.02 trillion cells.",
-    "url": "https://arxiv.org/abs/2612.51010"
+    "url": "https://arxiv.org/abs/2612.51010",
+    "figure": "https://arxiv.org/html/2612.51010/2612.51010v1/fig01.png"
    },
    {
     "id": "2612.51009",
@@ -1857,7 +1922,8 @@
     ],
     "comment": "",
     "abstract": "Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet. Our results reveal distinct representational dynamics: geometric components become decodable from early vision encoder layers, whereas most logical components reach peak decodability in intermediate language model layers. Logical components exhibiting consistent visual and spatial patterns constitute notable exceptions to this dichotomy. We further investigate layout signals under visual and spatial perturbations, revealing distinct sensitivities across modules and suggesting different underlying representational cues. As a complementary study, we use sparse autoencoders to investigate whether small sets of latent features can be associated with specific layout signals. Through targeted activation interventions, we identify small sets of latent features whose activations can be modulated to steer layout probe logits toward specific layout classes. Together, these findings provide insights into the internal organization, representational dynamics, and steerability of semantic layout signals in VLMs. They lay the groundwork for further interpretability studies in visual document understanding and could inform the design of more layout-aware architectures and targeted layout-level interventions.",
-    "url": "https://arxiv.org/abs/2612.51009"
+    "url": "https://arxiv.org/abs/2612.51009",
+    "figure": "https://arxiv.org/html/2612.51009/2612.51009v1/figures/section_4_1/llavaonevision_geo_vs_logical_doclaynet.png"
    },
    {
     "id": "2612.51008",
@@ -1886,7 +1952,8 @@
     ],
     "comment": "16 pages, 5 figures",
     "abstract": "Dense multilingual retrievers often prefer documents in the language of the query, and corrections for this bias are often tested on translated collections, where every language holds a copy of the answer. We ask how much a result on such data depends on the copies. Our probe is a classic baseline without parameters: rank each language separately and merge the lists in turn. Across seven encoders, this merge improves nDCG@20 over cosine on two fully translated pools, where it is also significantly ahead of the best tuned correction in nine of 14 cases, but it loses to the best correction by 6 to 15 points on two pools of parliamentary speeches. We then delete translated copies from the two translated pools and change nothing else. With one copy left, the merge falls behind the best correction in all 14 cases. Its gain over cosine shrinks in all 14 too, but it falls below cosine in only two, where we had predicted at least ten. A softer merge that uses scores depends much less on the copies. Papers on language bias should therefore report this baseline, how many languages hold an answer, and results with a single copy.",
-    "url": "https://arxiv.org/abs/2612.51008"
+    "url": "https://arxiv.org/abs/2612.51008",
+    "figure": ""
    },
    {
     "id": "2612.51007",
@@ -1918,7 +1985,8 @@
     ],
     "comment": "",
     "abstract": "Satellites increasingly run deep networks onboard, yet these models cannot tell when their own predictions are wrong. Uncertainty quantification (UQ) can flag such errors, but most methods multiply inference cost, while onboard compute, energy, and processing time are constrained by the mission. We introduce a deployment-oriented framework that evaluates UQ methods jointly on uncertainty quality and measured onboard cost, and retains those that preserve task performance within a mission budget. We apply it to cloud segmentation of thermal infrared imagery from a commercial satellite constellation, comparing eight UQ methods on a Jetson Xavier NX across PyTorch and TensorRT FP32/FP16 backends. Within this framework, we adapt the evidential transformation network (ETN) to dense prediction and find that it gives the best error detection of all methods (AUROC 0.88, against 0.83 for the next best) at less than half the latency of that runner-up. Finally, we demonstrate that selected UQ methods can identify difficult samples for active fine-tuning, with gains over random selection. In our cloud segmentation use case, these include samples with low surface-cloud radiance contrast or from cold regions. Our findings show that trustworthy uncertainty is affordable on flight-class hardware, paving the way for more autonomous and reliable Earth-observation missions.",
-    "url": "https://arxiv.org/abs/2612.51007"
+    "url": "https://arxiv.org/abs/2612.51007",
+    "figure": "https://arxiv.org/html/2612.51007/2612.51007v1/figs/paretopixel.png"
    },
    {
     "id": "2612.51005",
@@ -1948,7 +2016,8 @@
     ],
     "comment": "",
     "abstract": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
-    "url": "https://arxiv.org/abs/2612.51005"
+    "url": "https://arxiv.org/abs/2612.51005",
+    "figure": "https://arxiv.org/html/2612.51005/2612.51005v1/dataset_opt.png"
    },
    {
     "id": "2612.51004",
@@ -1975,7 +2044,8 @@
     ],
     "comment": "40 pages, 5 figures, 23 tables, including appendices",
     "abstract": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairwise comparisons from 41 studies. After excluding pairs in which exactly one variant is the study's proposed method, we find that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average across 26 studies (95% CI: 66-84%). Mean concordance falls to 70% when averaged over eligible metric combinations. For prediction gaps below ten percentage points, it is 57% across 17 studies (95% CI: 45-69%). In a separate analysis of 14 studies with at least three eligible variants, selecting the variant with the best prediction score identifies the best-performing variant in 46% of cases, compared with 26% under random selection. Drawing on these findings and intervention studies, we propose four hypotheses about when forecasts improve decisions and six recommendations for evaluation and reporting. The results suggest that model selection should account for which prediction errors change the agent's actions and how those changes affect downstream performance.",
-    "url": "https://arxiv.org/abs/2612.51004"
+    "url": "https://arxiv.org/abs/2612.51004",
+    "figure": ""
    },
    {
     "id": "2612.51000",
@@ -2005,7 +2075,8 @@
     ],
     "comment": "Accepted by ICLR 2027 main conference",
     "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
-    "url": "https://arxiv.org/abs/2612.51000"
+    "url": "https://arxiv.org/abs/2612.51000",
+    "figure": "https://arxiv.org/html/2612.51000/2612.51000v1/fig1_overview.png"
    },
    {
     "id": "2612.50997",
@@ -2030,7 +2101,8 @@
     ],
     "comment": "9 pages, 1 figure, 7 tables. Ancillary files: fixture corpus, harness, pinned environments, raw results and analysis scripts; no model API calls",
     "abstract": "When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on the way to the tool, and by whatever governance layer checks the call against a policy. If the two decodes differ, the policy is evaluated over a different call from the one that runs. Concurrent work has named this problem and studied it at the level of individual parsers; we measure it at the level of whole agent stacks and the places where real guards attach. We serve 101 tool-call argument strings in 11 classes (duplicate keys, integers beyond 2^53, non-finite numbers, prototype keys, Unicode escapes and lone surrogates, lenient JSON, type coercion, key variants, deep nesting) from a local mock model to 14 agent stacks. In 4,242 recorded runs, with no network model calls, we compare the value each tool function received with what each documented pre-execution hook carried, with what three bare JSON parsers would see at a gateway, and with the decisions of eight configurations of four governance libraries, one of them the author's own. Frameworks accept between 36 and 75 of the 101 strings and disagree on the executed value for 24, of which 6 change a reference policy's decision. Across 14 hook positions, 502 of 746 observations equal the executed value; the differences come from reading before schema coercion and from prototype keys. A reference policy evaluated on a JavaScript parse in front of a Python tool allows 9 calls whose executed account is not allow-listed, because 2^54+1 rounds to 2^54. Among the guards, the only bypasses (9) come from an integration whose argument filter reads an attribute the framework never sets; the author's own system produced no bypasses but denies 43 calls the policy allows on the executed values. We attribute every non-agreeing cell to a cause and release the corpus, harness and raw results.",
-    "url": "https://arxiv.org/abs/2612.50997"
+    "url": "https://arxiv.org/abs/2612.50997",
+    "figure": "https://arxiv.org/html/2612.50997/2612.50997v1/executed_by_class.png"
    },
    {
     "id": "2612.50995",
@@ -2059,7 +2131,8 @@
     ],
     "comment": "",
     "abstract": "Despite the rapid proliferation of virtual reality (VR) applications, automated VR testing remains underexplored. Compared with traditional software, VR applications feature larger exploration spaces and more diverse interaction modalities. Existing VR testing tools suffer from poor interaction coverage or require labor-intensive manual scene configurations. We present VRAGENT, an automated framework for dependency-guided interaction plan generation and execution in VR testing. VRAGENT introduces the Test-Oriented Dependency Graph (TODG), a novel abstraction integrating Unity scene structure with C# behavioral logic to capture cross-object interactions, relevant entities, program facts, and dependencies. Guided by TODG, an LLM-based planner generates hierarchical dependency-aware interaction plans specifying targets and actions. To resolve symbolic references, VRAGENT employs Hierarchical Action Units (HAUs) and Adapted Action Units (AAUs) to bind runtime objects and execute plans as Unity interactions. We evaluate VRAGENT on 13 VR projects across diverse application domains using four LLM planner implementations and compare it with state-of-the-art baselines (VRGuide and VRExplorer). VRAGENT achieves the best test-plan quality and effectiveness, attaining an average method coverage of 90.4% (evaluated via GPT-5), outperforming VRGuide (60.6%) and VRExplorer (84.4%). A focused runtime study shows that 82.3% of planned actions execute successfully. Independent reference scenarios further demonstrate the coverage and effectiveness of TODG-guided interaction plans. VRAGENT also exposes five real-world failures across four applications, including two undetected by the baselines. These results demonstrate the effectiveness of dependency-guided interaction plan generation and execution for automated VR testing.",
-    "url": "https://arxiv.org/abs/2612.50995"
+    "url": "https://arxiv.org/abs/2612.50995",
+    "figure": "https://arxiv.org/html/2612.50995/2612.50995v1/Framework_new.png"
    },
    {
     "id": "2612.50993",
@@ -2084,7 +2157,8 @@
     ],
     "comment": "12 pages, 7 figures, 5 tables",
     "abstract": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome manual tuning. Further, the processing power of headsets varies, and the computational budget depends strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize the enhancement applied across these system constraints. Finally, several excellent situation-specific tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each tool exists, install it as a separate application, and switch to it whenever the situation comes up. To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select and configure enhancements for each environment. The framework uses a fast loop for latency-critical functions such as collision detection and a slow loop for heavier modules such as optical character recognition. Each enhancement is represented as a \"module\" with metadata describing its parameters, latency, and requirements. Further, situation-specific tools can be implemented as a \"module\" in this framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation with ten patients and everyday first-person video, presets fitted to each patient cut the time that the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These presets were found by trying candidates in the simulator. Plans written directly by a small LLM left 42% unusable, more than simple hand-written rules did (36%).",
-    "url": "https://arxiv.org/abs/2612.50993"
+    "url": "https://arxiv.org/abs/2612.50993",
+    "figure": "https://arxiv.org/html/2612.50993/2612.50993v1/teaser_noscores.png"
    },
    {
     "id": "2612.50992",
@@ -2115,7 +2189,8 @@
     ],
     "comment": "Accepted by ICLR 2027 main conference",
     "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
-    "url": "https://arxiv.org/abs/2612.50992"
+    "url": "https://arxiv.org/abs/2612.50992",
+    "figure": "https://arxiv.org/html/2612.50992/2612.50992v1/rq5_credit.png"
    },
    {
     "id": "2612.50988",
@@ -2145,7 +2220,8 @@
     ],
     "comment": "33 pages, 10 figures, 5 tables. Extended version of the paper accepted at the Workshop on Security and Artificial Intelligence (SECAI 2026), held in conjunction with ESORICS 2026",
     "abstract": "Security Orchestration, Automation, and Response (SOAR) platforms increasingly rely on machine-readable incident response playbooks. However, playbook generation and incident-time selection are commonly treated as separate tasks, leaving their relationship with attack modelling, defensive knowledge, and repository management insufficiently specified. We present a dual-phase framework that connects these tasks. First, attack-graph-derived incidents are transformed into provenance-rich records and exported as normalised machine-readable playbooks. The generated playbooks are then integrated with heterogeneous community playbooks in an ontology-backed repository linking MITRE ATT&CK techniques, CVE evidence, digital artefacts, and MITRE D3FEND defensive knowledge. Second, incident-time candidate retrieval combines direct attack provenance, precomputed Sentence-BERT links, and ontology-mediated associations. Candidates are ranked using transparent multi-criteria decision-making and coverage-aware objectives. We evaluate the framework at the technical and construct levels using a bounded benchmark of industrial control system profiles and a heterogeneous community playbook corpus. The evaluation covers deterministic generation, repository reduction, semantic integration, candidate retrieval, and reproducible ranking. Repository enrichment significantly increases the ATT&CK coverage reachable through the candidate pool. Coverage-primary ranking improves the use of this additional coverage, while compact multi-playbook portfolios recover nearly all reachable coverage. The framework therefore provides a reproducible basis for provenance-aware playbook decision support. Operational correctness, actionability, and expert validation remain outside the scope of this evaluation.",
-    "url": "https://arxiv.org/abs/2612.50988"
+    "url": "https://arxiv.org/abs/2612.50988",
+    "figure": ""
    },
    {
     "id": "2612.50987",
@@ -2175,7 +2251,8 @@
     ],
     "comment": "22 pages, 14 figures, 13 tables",
     "abstract": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and complementary token selection under one final visual-token budget. The pixel stage adjusts resolution to image detail before contextual encoding, so redundancy is reduced before visual information mixes across regions. The feature stage weights regional features along their leading local direction and retains complementary original tokens to preserve details that aggregation can obscure. Both stages operate on the current input and frozen features, without attention maps, class-token scores, or access to the opposite retrieval input. Experiments on MMEBv2 subsets demonstrate a better balance between token reduction and embedding accuracy across visual retrieval, localization, question answering, and document tasks.",
-    "url": "https://arxiv.org/abs/2612.50987"
+    "url": "https://arxiv.org/abs/2612.50987",
+    "figure": "https://arxiv.org/html/2612.50987/2612.50987v1/motivation-1.png"
    },
    {
     "id": "2612.50986",
@@ -2200,7 +2277,8 @@
     ],
     "comment": "81 pages, 2 figures",
     "abstract": "For any positive integer n, an n-column array is quasi-uniform if, in every projection onto a nonempty set of columns, all tuples that occur have the same multiplicity. A profile prescribes the number of distinct tuples in each such projection. It is realizable if some quasi-uniform array has exactly these counts. We characterize realizability for three columns in terms of coverings of biregular bipartite graphs and give explicit constructions. For arbitrary alphabet sizes, the coordinatewise logarithm of every three-column profile satisfying the elementary divisibility and size conditions is the entropy function of three finite-valued random variables. Consequently, information inequalities cannot rule out any such profile. When the alphabet sizes are pairwise coprime (type A), exactly one profile is realizable. The distinct rows of every realization form the full Cartesian product. For alphabet sizes pq, pr, qr with p, q, r pairwise coprime (type B), we classify all profiles with at most 3pqr distinct rows. Among profiles in this range that satisfy the elementary conditions, exactly five are unrealizable up to column permutation. For equal alphabet sizes (type C), we classify all admissible profiles with common alphabet size at most nine. We also give an eventual divisibility criterion for realizability when all profile entries except the first alphabet size are scaled together.",
-    "url": "https://arxiv.org/abs/2612.50986"
+    "url": "https://arxiv.org/abs/2612.50986",
+    "figure_tries": 1
    },
    {
     "id": "2612.50985",
@@ -2230,7 +2308,8 @@
     ],
     "comment": "",
     "abstract": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation. NSP produces sparse circuits that can be audited before simulation: from raw compiled weights alone, an independent LLM pinpoints which neurons and synapses drive specific memories and behaviors in 92.0% of passing networks, identifying causal targets without running the system. Because each behavior maps to an identifiable subcircuit, these compiled networks work like modular hardware: direct edits in weight space alter a single behavior, add a new one without rebuilding, or transplant modules across independent systems without retraining. NSP extends weight-space programming to continuous-time, closed-loop systems, turning plain-language specifications into inspectable, reusable neural circuits.",
-    "url": "https://arxiv.org/abs/2612.50985"
+    "url": "https://arxiv.org/abs/2612.50985",
+    "figure": ""
    },
    {
     "id": "2612.50984",
@@ -2256,7 +2335,8 @@
     ],
     "comment": "20 pages, 4 figures, 9 tables",
     "abstract": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests can persist as the benchmark grows. In each of three archives, the mean power of the exact McNemar test exceeds the two-score upper bound. Across 74 non-tied SWE-bench Verified pairs, matching the mean power of our monotone paired test (Mono) on 160 tasks requires at least 287 tasks with the totals alone. We recommend reporting one disagreement count per planned pair.",
-    "url": "https://arxiv.org/abs/2612.50984"
+    "url": "https://arxiv.org/abs/2612.50984",
+    "figure": ""
    },
    {
     "id": "2612.50983",
@@ -2283,7 +2363,8 @@
     ],
     "comment": "18 pages, 4 figures, submitted to IEEE Transactions on Robotics",
     "abstract": "A prominent dynamic modeling paradigm for soft and continuum robots is based on parameterizing the Cosserat strain variables in terms of basis functions (known as the geometric variable-strain (GVS) approach). With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space. In this paper, we show that the same variable-strain dynamic model arises using only the Euler-Lagrange equation, and that the continuous Newton-Euler form is recovered by applying the adjoint method to calculate the Euler-Lagrange terms. In the process, we correct a published formula for the Jacobian time derivative and discuss methods for efficient integration of model terms, including continuum analogs of leading methods in rigid-body dynamics, facilitated again by the adjoint method. We further explore Coriolis factorizations for GVS models. We show that the main published form of the Coriolis matrix does not satisfy the passivity property, and we characterize the set of admissible factorizations which do. We then provide the unique Christoffel-consistent Coriolis matrix which has additional desirable properties in control and simulation. We illustrate the benefit of using the Christoffel-consistent Coriolis matrix in a passivity-based control example. This set of developments unifies and enhances the current understanding of continuum robot dynamics, makes simulating them more accessible and efficient, and paves the way for advanced control schemes.",
-    "url": "https://arxiv.org/abs/2612.50983"
+    "url": "https://arxiv.org/abs/2612.50983",
+    "figure": "https://arxiv.org/html/2612.50983/2612.50983v1/Q.jpeg"
    },
    {
     "id": "2612.50982",
@@ -2309,7 +2390,8 @@
     ],
     "comment": "",
     "abstract": "Fault-tolerant quantum computers could threaten public-key cryptography based on integer factorisation and discrete logarithms. Grover's algorithm could reduce exhaustive-search complexity against symmetric-key and hash-based schemes. Organisations need to identify cryptographic implementations, assess quantum risks, and plan migration. This paper presents PQ-Forge, a Python prototype integrating source-code analysis, quantum-risk classification, migration recommendations, verification, cryptographic bill of materials (CBOM) generation, and continuous integration (CI) enforcement. Its detector combines abstract syntax tree features and manual rules with TF-IDF, singular value decomposition, and logistic regression. Detected uses are assigned to four categories: vulnerable to Shor-type attacks, classically deprecated, weakened under the Grover query model, and provisionally acceptable under stated assumptions. The prototype creates migration tasks and applies syntax checks, rescanning, structural validation, and sandbox self-tests. Small Qiskit demonstrations of order finding for N = 15 and Grover search over 2 to 10-bit spaces illustrate algorithmic behaviour and simplified depolarising noise; they are not cryptographic-scale attacks. On 800 synthetic entries, the hybrid classifier achieved 0.936 accuracy and 0.931 macro-F1, compared with 0.904 and 0.902 for rules alone. Since labels were derived using the rule layer, these results do not establish generalisation to real-world repositories. In a 70-line demonstration file, nine reported threats passed template-migration checks. This demonstrates end-to-end execution, not general migration correctness. The contribution is an integrated prototype for cryptographic detection, quantum-risk reporting, migration, verification, and CBOM and CI outputs.Further, independent evaluation on annotated repositories and behavioural tests are needed.",
-    "url": "https://arxiv.org/abs/2612.50982"
+    "url": "https://arxiv.org/abs/2612.50982",
+    "figure_tries": 1
    },
    {
     "id": "2612.50981",
@@ -2333,7 +2415,8 @@
     ],
     "comment": "10 pages, 9 tables. Data collected 10-12 December 2026. Coded data, TLS probe and key-graph checker (26 tests) are included as ancillary files",
     "abstract": "Password managers now advertise \"post-quantum\" protection, but a vault has many cryptographic surfaces and an announcement rarely says which one it covers. We define a benchmark for such claims and report a first baseline. The benchmark fixes what to measure: two passive capture sources (a recorder of traffic and a thief of the server's store), ten vault surfaces, a key-graph model that says what each source obtains once classical private keys can be computed from public keys, a coding rubric with evidence grades, and a vocabulary that names the surface a claim covers. A reference implementation re-runs it: a checker that tests the model's propositions and every pattern it relies on (26 tests, including 3,000 random graphs per proposition, and a fault-injection check), builds a key graph per product from the coded evidence, and generates the product lists and counts used in this paper; and a TLS probe. The December 2026 baseline covers 18 products. Hybrid key exchange is accepted by 27 of 28 probed endpoints of the coded products, often without any vendor claim. Private vault keys are reached through a classical public key in the designs of 1Password, Proton Pass, NordPass, Passbolt, Padloc and Apple (the NordPass entry rests on grade-C evidence), so a stolen store is exposed whatever the master password. Of seven products that keep private vaults on a server under symmetric keys only, five still document or implement such a path for recovery (two of them by inference). A post-quantum wrapping added beside a classical one protects nothing, and nothing done later protects data already captured.",
-    "url": "https://arxiv.org/abs/2612.50981"
+    "url": "https://arxiv.org/abs/2612.50981",
+    "figure": ""
    },
    {
     "id": "2612.50978",
@@ -2358,7 +2441,8 @@
     ],
     "comment": "",
     "abstract": "A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary. The corridor is usually drawn for new tiles. A tile that has flown has spent part of its life, and its surface may have changed so that the same flow heats it more. This paper defines the allowable heating ratio, the largest factor by which the heat flux on a used tile may exceed that on a new tile before the corridor closes. One formula combines the instantaneous limit with the accumulated history of the tile, and the ratio reached in flight can be measured from the surface temperature after every flight. Heat fluxes recorded on the Space Shuttle indicate that the heating of used tiles near the nose settles at about 1.2 times its early value. Such an increase does not close the corridor if the peak temperature of a new tile stays about 80 °C below the temperature limit. Tile life then decides the number of flights, and one flight of a used tile consumes as much life as about eight flights of a new one. On four return missions of a large reusable spacecraft, one set of tiles would last about 30 to 350 flights. The number follows from two quantities that a single flight of a new tile provides, so measurements on one vehicle can inform the design of another. Holding the heating increase to 5% would multiply the number of flights by about 4.5, whereas a higher temperature limit for a single flight would not raise it. The reentry corridor of a reusable spacecraft can thus be treated as a state that is measured after each flight, updated, and restored where the tile surface can be renewed.",
-    "url": "https://arxiv.org/abs/2612.50978"
+    "url": "https://arxiv.org/abs/2612.50978",
+    "figure_tries": 1
    },
    {
     "id": "2612.50977",
@@ -2387,7 +2471,8 @@
     ],
     "comment": "27 pages, 9 figures, 16 tables",
     "abstract": "Which weights should a model change while preserving its scores on selected old examples? We compare two update spaces at equal weight displacement. On handwritten digits, replacing one of eight protected images reverses the optimal new training loss ranking in 2,337 of 8,960 comparisons at distance 0.2. Across reversals, the smaller of the two winning margins has median 0.00257 nat. The median relative margin is 9.4%. For linear update spaces, affine scores and convex loss we bound the gain difference throughout an interval. A three-line test identifies 1,676 persistent reversals over [0.2, 1.0]. Adaptive numerical checks raise the total to 2,011. The comparisons share 40 fitted models. In 153 reversals both margins exceed 0.01 nat throughout. All 153 retain the cross-entropy ordering on held-out images at five distances, but only six retain a strict accuracy advantage at every comparison. On Qwen3-8B, a limit on target-token log-probability drift can hold on protected articles and fail on unseen ones.",
-    "url": "https://arxiv.org/abs/2612.50977"
+    "url": "https://arxiv.org/abs/2612.50977",
+    "figure": "https://arxiv.org/html/2612.50977/2612.50977v1/howoften.png"
    },
    {
     "id": "2612.50976",
@@ -2425,7 +2510,8 @@
     ],
     "comment": "",
     "abstract": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \\textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take over existing training pipelines without knowing whether or where they contain faults. Alongside model performance, we independently track which faults are repaired or introduced throughout optimization. Across three agent systems, we find that self-improvement does not reliably lead to self-correction. On pipelines with ten injected faults, increasing the trial budget from zero to ten raises the mean held-out score by 14.9 points but lowers the repair rate from 89.5\\% to 75.3\\%. Over half of the faults left unrepaired at submission were already fixed in earlier trials, only to be lost later in the search. Even when agents select higher-scoring models, they discard valid repairs and retain newly introduced faults. Evaluating progress toward robust RSI therefore requires looking beyond model scores to whether agents actually correct the training pipelines they pass on.",
-    "url": "https://arxiv.org/abs/2612.50976"
+    "url": "https://arxiv.org/abs/2612.50976",
+    "figure": ""
    },
    {
     "id": "2612.50975",
@@ -2468,7 +2554,8 @@
     ],
     "comment": "",
     "abstract": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performance, overlooking how agents improve and whether prior experience facilitates further improvement. In this paper, we introduce Physical RSI Gym, a unified framework that decouples physical RSI methods from their supporting infrastructure. This decoupling enables us to integrate seven physical RSI methods and three robotic benchmarks into Physical RSI Gym while preserving each method's native execution and self-improvement logic. We further establish a unified evaluation protocol to characterize the gain, sustainability, and instability of self-improvement. Across tasks, we evaluate capability retention and distinguish the effects of prior experience on initial performance and subsequent improvement. Our empirical study reveals that agents with similar improvement gains differ substantially in sustaining further progress. Moreover, 66.7\\% of multi-update trajectories experience performance regressions. Across tasks, forgetting is 2.6 times as prevalent as overfitting. In 83.0\\% of cases with positive capability transfer, the initial advantage shrinks during target-task adaptation. These findings highlight the gap between task-specific improvement and continual capability accumulation in physical RSI.",
-    "url": "https://arxiv.org/abs/2612.50975"
+    "url": "https://arxiv.org/abs/2612.50975",
+    "figure": "https://arxiv.org/html/2612.50975/2612.50975v1/arxiv_Figure/overview_arxiv.png"
    },
    {
     "id": "2612.50973",
@@ -2494,7 +2581,8 @@
     ],
     "comment": "",
     "abstract": "Self-evolving agents update themselves from experience, but doing so presupposes a signal (e.g., a reward, test, or evaluator) that already states what the agent should improve. This signal is harder to obtain when an agent serves a group rather than a single user: evidence for a shortfall is often distributed across several people and conversations, so no single turn or complaint reveals it in full. We study the resulting problem of discovering this target from a group's activity itself, which we call group-level gap detection. We address it by learning a gap definition, a readable, revisable criterion for what counts as an agent-addressable shortfall, directly from group activity: an insight extractor and refiner revise the definition from conversations and any available feedback, under an update policy that decides when a revision is proposed and whether it is adopted. We evaluate the framework on a controlled synthetic corpus with gold-labeled gaps and on real production conversations with only weak supervision. Across four detector models, learning the definition increases mean recall by 14.8% on synthetic data and by 38.2% on production data. These results suggest that learning what counts as a gap makes unmet group needs substantially easier to detect.",
-    "url": "https://arxiv.org/abs/2612.50973"
+    "url": "https://arxiv.org/abs/2612.50973",
+    "figure": "https://arxiv.org/html/2612.50973/2612.50973v1/pipeline.png"
    },
    {
     "id": "2612.50972",
@@ -2521,7 +2609,8 @@
     ],
     "comment": "Preprint. 28 pages",
     "abstract": "A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails. Moving the threshold changes which verdicts are wrong and when errors enter the risk-coverage curve. At a smooth Bayes crossing, the direct penalty in area under this curve (AURC) is cubic in the displacement. Under stronger regularity, reordering has a linear effect whenever the two tails differ in weighted Bayes error. Reordering accounts for 79.5%--98.3% of the observed AURC reduction from fitting outcome verifiers on two model families. The initial comparison with process verifiers found no AURC gap large enough to declare a winner. Training on 1,024 PRM800K traces raises minimum-step AUROC by +0.1402 on Gemma and +0.0118 on Qwen. Even then, fitting the cut reduces selective risk in both families. Reordering accounts for most of the estimated gain, although only Qwen's interval excludes an equal split. Adding log length lowers accuracy on both.",
-    "url": "https://arxiv.org/abs/2612.50972"
+    "url": "https://arxiv.org/abs/2612.50972",
+    "figure": ""
    },
    {
     "id": "2612.50971",
@@ -2545,7 +2634,8 @@
     ],
     "comment": "16 pages, 2 figures, 6 tables",
     "abstract": "In vertical scrolling rhythm games (VSRGs), a difficult chart played mostly by experts may have a higher mean score than an easier chart. How can we rank new charts before they attract any scores? We study osu!mania by comparing the best accuracies attained by the same player on two charts in the same 180-day period. From these comparisons we train a convolutional network with self-attention to rate charts from their note sequences and timing tolerances. A chart-specific threshold selects the positions that contribute to each rating. For four-key charts we withhold both accounts and chart sets from training and calibration. On 788,061 retrospective comparisons from 4,266 accounts, a three-network ensemble achieves 77.29\\% weighted pair accuracy, compared with 74.74\\% for Sunny. On the 787,673 comparisons covered by Columnist, the ensemble achieves 77.29\\% and Columnist 71.41\\%. In a separate validation study we train the model from scratch for each of two layouts. With seven keys it achieves 80.13\\%, compared with 70.50\\% for the official star rating and 78.12\\% for Sunny.",
-    "url": "https://arxiv.org/abs/2612.50971"
+    "url": "https://arxiv.org/abs/2612.50971",
+    "figure": ""
    },
    {
     "id": "2612.50970",
@@ -2571,7 +2661,8 @@
     ],
     "comment": "",
     "abstract": "Text-guided image editing requires modifying an input image according to complex textual instructions while faithfully preserving unedited regions and subject identity. In this paper, we present \\textbf{Forgedit-XL}, a unified diffusion editing framework built on Stable Diffusion XL (SDXL) that resolves the tension between reconstruction fidelity and editability. Rather than fine-tuning the full denoising backbone or sampling from uninformative Gaussian noise, Forgedit-XL learns lightweight reference cross-attention projections across all cross-attention layers of a frozen SDXL UNet, then applies selective cross-attention forgetting at inference by pruning deep intermediate blocks while retaining asymmetric weights across shallow encoder and decoder layers. During reverse diffusion, trajectories are initialized from a noised latent of the source image to anchor spatial layout and steered via per-token vector interpolation between source and target text embeddings. Comprehensive evaluations on TEdBench demonstrate that Forgedit-XL delivers faithful identity retention, precise prompt adherence across various image editing tasks.",
-    "url": "https://arxiv.org/abs/2612.50970"
+    "url": "https://arxiv.org/abs/2612.50970",
+    "figure": "https://arxiv.org/html/2612.50970/2612.50970v1/forgedit-xl.jpeg"
    },
    {
     "id": "2612.50967",
@@ -2599,7 +2690,8 @@
     ],
     "comment": "57 pages",
     "abstract": "Given samples from a mixture of $k$ linear regressions, the goal is to learn the joint distribution of covariates and labels in total variation distance. The covariates are standard Gaussian in $\\mathbb{R}^d$, and the Gaussian noise has an unknown common standard deviation $σ\\geq0$. We give an algorithm that, with probability at least $9/10$, outputs a sampler with error at most $ε$ using $(dk/ε)^{O(1)}$ samples and real-arithmetic operations. This removes the dependence on $σ$ from the $\\mathrm{poly}(d,k)(1/ε)^{O(σ^{-2})}$ sample bound of Diakonikolas and Kane (FOCS 2025), resolving their open question. Their bound assumes that $σ$ is known and that the slopes have norm at most one. Fitting examples with small residuals can reduce the distance to a target slope by an arbitrarily large factor. For the remaining scales we estimate high-order moments using a bounded Gaussian weight and compressed linear measurements. When $σ=0$ and every mixing weight is at least a given $α>0$, we recover all distinct slopes exactly with high probability in $\\mathrm{poly}(d,k,1/α)$ time, regardless of their separation.",
-    "url": "https://arxiv.org/abs/2612.50967"
+    "url": "https://arxiv.org/abs/2612.50967",
+    "figure": ""
    },
    {
     "id": "2612.50966",
@@ -2623,7 +2715,8 @@
     ],
     "comment": "6 pages, 1 figure, 1 table. IEEEtran journal format",
     "abstract": "We study small-erasure expansions of cycle-balanced dual bounds for the binary erasure channel under the $(1,\\infty)$ runlength constraint. Explicit output-history test distributions give locally analytic branches at every finite memory. We prove that every memory at least two matches the known capacity value and first derivative, and that every memory at least three shares one quadratic coefficient, in closed form. With an explicit first-order Markov input this bounds the limiting second-order behaviour of capacity by exact expressions, with no second-order capacity expansion assumed. Ten coefficients are computed, with numerical evidence for a stabilisation conjecture.",
-    "url": "https://arxiv.org/abs/2612.50966"
+    "url": "https://arxiv.org/abs/2612.50966",
+    "figure": ""
    },
    {
     "id": "2612.50965",
@@ -2652,7 +2745,8 @@
     ],
     "comment": "24 pages, 24 figures, 11 tables. Code: https://github.com/CASL-UMD-CS/tangra",
     "abstract": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches forfeit latency savings for two reasons: first, the forward and return directions exhibit asymmetric tolerance to quantization error; second, boundary payload sizes fluctuate by up to 32$\\times$ between decode-only steps and mixed steps. We present Tangra, an AFD serving system that dynamically selects boundary precision per direction and per serving step. Tangra comprises Riptide, a bidirectional boundary codec, and an online, step-bucketed rate controller. Riptide independently configures forward and return precisions, fuses attention-side encoding and decoding into existing residual-addition and RMSNorm kernels, and applies a Hadamard rotation whose inverse is folded into the FFN input weights once at load time, enabling per-step precision switching with no measurable overhead. During serving, the rate controller profiles latency per step bucket and selects precision pairs that minimize latency within a user-specified quality budget. Fixed-precision Riptide reduces median time per output token (TPOT) by up to 2.2$\\times$ and increases output-token throughput by up to 2.03$\\times$ relative to BF16, with no statistically significant degradation in end-to-end accuracy in most settings. Compared to DeepEP's forward-only FP8 codec, Riptide reduces median TPOT by up to 1.42$\\times$ at 8 bits and 1.76$\\times$ at 6 bits. On a production conversation trace with DS-MoE-16B, the rate controller stays within 4% of the latency of fixed 6-bit transfers while reducing calibrated quality cost by 7.8$\\times$.",
-    "url": "https://arxiv.org/abs/2612.50965"
+    "url": "https://arxiv.org/abs/2612.50965",
+    "figure": "https://arxiv.org/html/2612.50965/2612.50965v1/eval_tpot_main.png"
    },
    {
     "id": "2612.50961",
@@ -2678,7 +2772,8 @@
     ],
     "comment": "28 pages, 5 figures, 20 tables. Code and saved replies: https://doi.org/10.5281/zenodo.25840404",
     "abstract": "Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway. We test what six local programs do with an overlong prompt, and measure what the cut does to rule following in small models. With default settings, Ollama 0.40.26 silently removes every system-prompt rule when one message is too long, for models packaged like its library downloads. KoboldCpp 1.127.1 also removes them silently. llama.cpp, LM Studio, llama-cpp-python and vLLM return an error. Across eight chat models (3 to 14 billion parameters), twelve rules and real documents, Ollama's cut raises the rate of broken rules from 45% to 93%, a rise of 48 points (95% interval 33 to 63). The missing rules explain the rise: with the same surviving text and the rules put back, models break them 35% of the time. Harmless requests are still answered correctly 96% of the time, so nothing looks wrong. One existing setting, or a small wrapper that shortens the document instead of the rules, removes the loss. Two related failures need separate care. Llama Guard 3 keeps flagging harmful requests after the cut but labels nearly all of them with the first category on its list. Gemma 2 9B loses its rules with nothing cut, once they fall outside its 4,096-token attention window.",
-    "url": "https://arxiv.org/abs/2612.50961"
+    "url": "https://arxiv.org/abs/2612.50961",
+    "figure": "https://arxiv.org/html/2612.50961/2612.50961v1/heatmap.png"
    },
    {
     "id": "2612.50958",
@@ -2703,7 +2798,8 @@
     ],
     "comment": "",
     "abstract": "In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noise. In Gaussian and Bernoulli restless bandits, the same reward process can admit a continuum of decompositions that divide reward variability between volatility, changes in the latent mean, and stochasticity, the noise around it. We show that the choice of decomposition can affect how much and how often the latent mean changes, as well as the variance and shape of its posterior, while leaving its posterior mean unchanged. In two-armed Gaussian bandits with independent noise, changing the decomposition of the same reward process can make Thompson sampling explore more and an upper confidence bound (UCB) algorithm explore less. In Bernoulli bandits, even when each arm's noise variance is held fixed, the choice of decomposition can change the behavior of Thompson sampling alone, UCB alone, both, or neither. Conversely, different exploration rules under different decompositions can induce the same joint distribution of actions and observed rewards, limiting what researchers can infer about human exploration.",
-    "url": "https://arxiv.org/abs/2612.50958"
+    "url": "https://arxiv.org/abs/2612.50958",
+    "figure": ""
    },
    {
     "id": "2612.50957",
@@ -2729,7 +2825,8 @@
     ],
     "comment": "12 pages, 1 table, no figures",
     "abstract": "A post-quantum/traditional hybrid KEM $Γ[Π_{\\mathrm{PQ}},Π_{\\mathrm{T}}]$ applies a combiner $Γ$ to a pair of component KEMs, and combiners are compared by what they cost and what they leave to an adversary. Such a comparison is always made at some pair. If changing the pair can reverse which combiner is larger, the comparison is about that pair rather than about the combiners. We state that requirement for the concatenation combiner of RFC 10024 and the LAMPS composite ML-KEM combiner at the three pairs both specify. The requirement is that the difference keep one sign across the pairs. We prove that if the pair moves the difference by less than twice the smallest absolute difference, then changing the pair cannot reverse the ranking. The constant 2 is sharp. The same ranking holds after every strictly monotone recalibration of the quantity, even one that differs per pair. The pair leaves the difference unchanged exactly when the quantity is additive in pair and combiner. Since the LAMPS output is a function of the concatenation and the public values, every quantity that cannot grow under such post-processing ranks the two combiners the same way at every pair. This holds against adversaries with quantum side information. The remaining quantities are settled by measurement. Emitted length passes with margin, free context bits pass narrowly, and the Keccak permutation count passes with its ratio exactly at the sharp threshold.",
-    "url": "https://arxiv.org/abs/2612.50957"
+    "url": "https://arxiv.org/abs/2612.50957",
+    "figure": ""
    },
    {
     "id": "2612.50950",
@@ -2754,7 +2851,8 @@
     ],
     "comment": "",
     "abstract": "We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open question asked in several prior works including Nissim et al. (2026).",
-    "url": "https://arxiv.org/abs/2612.50950"
+    "url": "https://arxiv.org/abs/2612.50950",
+    "figure": ""
    },
    {
     "id": "2612.50946",
@@ -2779,7 +2877,8 @@
     ],
     "comment": "40 pages, extended version of a submission to ISIT 2027",
     "abstract": "A self-contained analysis is given for nested symmetric codes on binary memoryless symmetric channels. For Reed-Muller (RM) codes, it establishes vanishing block error probability up to capacity without using Fourier analysis, hypercontractivity, list decoding, or bounds on the weight enumerator. Like previous work, the idea is to combine many weak estimates of a target bit. The difference is better control of the dependence between these estimates. Each estimate is defined by puncturing the code down to a subset of indices containing the target bit and computing the target's extrinsic probability given channel observations of all other bits in the subset. Finner's inequality, which is an improved version of Hölder's inequality, then proves that combining all of these estimates results in a bit-error probability for the target that is much smaller than in previous approaches. For RM codes, one can choose the subsets to be affine subspaces of the binary index space that contain the target coordinate. In addition, this argument extends to camellia codes and to generalized Reed-Muller codes over non-binary fields on symmetric non-binary channels.",
-    "url": "https://arxiv.org/abs/2612.50946"
+    "url": "https://arxiv.org/abs/2612.50946",
+    "figure": ""
    },
    {
     "id": "2612.50941",
@@ -2808,7 +2907,8 @@
     ],
     "comment": "22 pages, 6 figures, 13 tables. Blog: https://bbsngg.github.io/blogs/hackable-agent-benchmarks/ Code: https://github.com/bbsngg/verifier2",
     "abstract": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and agent runs and reports grading flaws, which a second model then upholds or rejects. We first measure how many flaws it finds among those that maintainers and reviewers have already documented, so that its reports on other benchmarks can be interpreted. It finds 70% of the known flaws in our test split, against 51% for the same model with a one-sentence prompt. We then audit 15 benchmarks that AI labs cite in model releases. Depending on the benchmark, between 17% and 96% of tasks have an upheld serious flaw. On eight leaderboards, flipping the outcomes that our model judge considers misgraded would move average scores by -5.0 to +9.7 points. On three of them, re-grading the same submissions with a changed verifier changes 0.7% to 4.4% of outcomes but does not confirm these shifts. Removing the flagged tasks, a common robustness check, reorders models no more than removing random tasks in our main analysis. In simulations, however, this check reaches 80% power only once flaws cost half of the models 9 to 16 points on average, and on three of the eight boards it never does.",
-    "url": "https://arxiv.org/abs/2612.50941"
+    "url": "https://arxiv.org/abs/2612.50941",
+    "figure": ""
    },
    {
     "id": "2612.50938",
